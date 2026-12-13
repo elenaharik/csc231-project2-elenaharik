@@ -29,7 +29,8 @@ public class AudioManager : MonoBehaviour
 
     private AudioSource sfxSource;
     private AudioSource musicSource;
-    private float masterVolume = 1f;
+    private float musicSetting = 1f;   // what the player chose on the sliders, 0 to 1
+    private float effectsSetting = 1f;
     private bool muted;
 
     void Awake()
@@ -49,7 +50,8 @@ public class AudioManager : MonoBehaviour
         musicSource.clip = music;
 
         // load the saved settings
-        masterVolume = PlayerPrefs.GetFloat("volume", 1f);
+        musicSetting = PlayerPrefs.GetFloat("musicVolume", 1f);
+        effectsSetting = PlayerPrefs.GetFloat("effectsVolume", 1f);
         muted = PlayerPrefs.GetInt("muted", 0) == 1;
         ApplyVolume();
 
@@ -126,18 +128,26 @@ public class AudioManager : MonoBehaviour
         }
     }
 
-    // ----- volume (the pause menu slider calls SetVolume) -----
+    // ----- volume (the sliders call SetVolume) -----
 
-    public void SetVolume(float volume)
+    public void SetVolume(VolumeType type, float volume)
     {
-        masterVolume = volume;
-        PlayerPrefs.SetFloat("volume", volume);
+        if (type == VolumeType.Music)
+        {
+            musicSetting = volume;
+            PlayerPrefs.SetFloat("musicVolume", volume);
+        }
+        else
+        {
+            effectsSetting = volume;
+            PlayerPrefs.SetFloat("effectsVolume", volume);
+        }
         ApplyVolume();
     }
 
-    public float GetVolume()
+    public float GetVolume(VolumeType type)
     {
-        return masterVolume;
+        return type == VolumeType.Music ? musicSetting : effectsSetting;
     }
 
     public void ToggleMute()
@@ -149,8 +159,7 @@ public class AudioManager : MonoBehaviour
 
     void ApplyVolume()
     {
-        float v = muted ? 0f : masterVolume;
-        sfxSource.volume = v;
-        musicSource.volume = v * musicVolume;
+        sfxSource.volume = muted ? 0f : effectsSetting;
+        musicSource.volume = muted ? 0f : musicSetting * musicVolume;
     }
 }

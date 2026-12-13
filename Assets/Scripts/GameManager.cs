@@ -4,7 +4,7 @@ using UnityEngine.SceneManagement;
 
 // Keeps track of the game: herbs collected, winning and losing.
 // There is only one GameManager, and any script can reach it with GameManager.instance
-// The buttons on the win and game over screens call RestartLevel() and LoadMainMenu().
+// The buttons on the win and game over screens call NextLevel(), RestartLevel() and LoadMainMenu().
 public class GameManager : MonoBehaviour
 {
     public static GameManager instance;
@@ -13,6 +13,7 @@ public class GameManager : MonoBehaviour
     public GameObject winScreen;       // "Level Complete" panel
     public GameObject gameOverScreen;  // "Game Over" panel
     public TMP_Text winHerbsText;      // text on the win screen, e.g. "Herbs: 8 / 10"
+    public GameObject nextLevelButton; // on the win screen, hidden when there is no next level
 
     [Header("Scenes")]
     public string mainMenuScene = "MainMenu";
@@ -20,6 +21,7 @@ public class GameManager : MonoBehaviour
     private int herbsCollected;
     private int totalHerbs;
     private bool levelDone;
+    private int levelNumber;           // 0 = first level
 
     void Awake()
     {
@@ -30,6 +32,7 @@ public class GameManager : MonoBehaviour
     {
         Time.timeScale = 1f; // make sure the game is running (after a restart)
         AudioManager.StartMusic();
+        levelNumber = SaveData.IndexOf(SceneManager.GetActiveScene().name);
 
         if (winScreen != null)
         {
@@ -60,10 +63,15 @@ public class GameManager : MonoBehaviour
 
         AudioManager.StopMusic();
         AudioManager.Play(Sound.Win);
+        SaveData.CompleteLevel(levelNumber, herbsCollected); // unlocks the next level
 
         if (winHerbsText != null)
         {
             winHerbsText.text = "Herbs: " + herbsCollected + " / " + totalHerbs;
+        }
+        if (nextLevelButton != null)
+        {
+            nextLevelButton.SetActive(SaveData.LevelExists(levelNumber + 1));
         }
         if (winScreen != null)
         {
@@ -91,6 +99,12 @@ public class GameManager : MonoBehaviour
     }
 
     // ----- buttons -----
+
+    public void NextLevel()
+    {
+        Time.timeScale = 1f;
+        SceneManager.LoadScene(SaveData.LevelScenes[levelNumber + 1]);
+    }
 
     public void RestartLevel()
     {

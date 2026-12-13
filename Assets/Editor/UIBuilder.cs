@@ -1,4 +1,3 @@
-using System.Collections.Generic;
 using System.Linq;
 using TMPro;
 using UnityEditor;
@@ -11,16 +10,13 @@ using UnityEngine.InputSystem.UI;
 using UnityEngine.UI;
 
 // Editor tool (only runs inside Unity, not in the game).
-// Adds two menu items:
+// Adds menu items under Tools, for example:
 //   Tools > Build Level UI       -> HUD, pause, win and game over screens in the open level
-//   Tools > Build Main Menu Scene -> a title screen scene with Play and Quit
 // Everything is plain on purpose: change the fonts, colors and text afterwards.
 public static class UIBuilder
 {
     const string HpFramePath = "Assets/Assets/GandalfHardcore Hp bar/GandalfHardcore Hp bar/Hp bar.png";
     const string HpFillPath = "Assets/Assets/GandalfHardcore Hp bar/GandalfHardcore Hp bar/red bar.png";
-    const string MenuBackgroundPath = "Assets/Assets/GandalfHardcore FREE Platformer Assets/GandalfHardcore FREE Platformer Assets/GandalfHardcore Background layers/Normal BG/GandalfHardcore Background layers_layer 1.png";
-    const string MenuScenePath = "Assets/Scenes/MainMenu.unity";
 
     static readonly Color PanelColor = new Color(0f, 0f, 0f, 0.75f);
     static readonly Color ButtonColor = new Color(0.25f, 0.18f, 0.35f, 1f);
@@ -477,88 +473,6 @@ public static class UIBuilder
         // put the box right before the text so the text is drawn on top
         box.transform.SetSiblingIndex(text.transform.GetSiblingIndex());
         return true;
-    }
-
-    // =====================================================================
-    // MAIN MENU SCENE
-    // =====================================================================
-
-    [MenuItem("Tools/Build Main Menu Scene")]
-    static void BuildMainMenuScene()
-    {
-        if (!TextMeshProReady())
-        {
-            return;
-        }
-
-        // the level is the scene that is open right now
-        if (!EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo())
-        {
-            return;
-        }
-        var levelScene = EditorSceneManager.GetActiveScene();
-        if (string.IsNullOrEmpty(levelScene.path) || levelScene.path == MenuScenePath)
-        {
-            EditorUtility.DisplayDialog("Build Main Menu", "Open your level scene first, then run this again.", "OK");
-            return;
-        }
-        string levelPath = levelScene.path;
-        string levelName = levelScene.name;
-
-        if (AssetDatabase.LoadAssetAtPath<SceneAsset>(MenuScenePath) != null)
-        {
-            if (!EditorUtility.DisplayDialog("Build Main Menu", "MainMenu scene already exists. Replace it?", "Replace", "Cancel"))
-            {
-                return;
-            }
-        }
-
-        var menuScene = EditorSceneManager.NewScene(NewSceneSetup.DefaultGameObjects, NewSceneMode.Single);
-        EnsureEventSystem();
-
-        GameObject canvasObject = MakeCanvas("MenuUI");
-        Transform canvas = canvasObject.transform;
-
-        // background picture
-        Sprite background = AssetDatabase.LoadAllAssetsAtPath(MenuBackgroundPath).OfType<Sprite>().FirstOrDefault();
-        GameObject bgObject = MakeUI("Background", canvas);
-        Stretch(bgObject);
-        Image bgImage = bgObject.AddComponent<Image>();
-        if (background != null)
-        {
-            bgImage.sprite = background;
-        }
-        else
-        {
-            bgImage.color = new Color(0.15f, 0.25f, 0.2f);
-        }
-
-        MainMenu menu = canvasObject.AddComponent<MainMenu>();
-        menu.levelScene = levelName;
-
-        MakeText(canvas, "Title", "Your Game Title", 130,
-            new Vector2(0.5f, 0.5f), new Vector2(0, 250), new Vector2(1600, 200), TextAlignmentOptions.Center);
-        UnityEventTools.AddPersistentListener(MakeButton(canvas, "Play", new Vector2(0, -20)).onClick, new UnityAction(menu.PlayGame));
-        UnityEventTools.AddPersistentListener(MakeButton(canvas, "Quit", new Vector2(0, -150)).onClick, new UnityAction(menu.QuitGame));
-
-        EditorSceneManager.SaveScene(menuScene, MenuScenePath);
-
-        // build list: MainMenu first, then the level, then anything else that was there
-        var scenes = new List<EditorBuildSettingsScene>
-        {
-            new EditorBuildSettingsScene(MenuScenePath, true),
-            new EditorBuildSettingsScene(levelPath, true)
-        };
-        foreach (var s in EditorBuildSettings.scenes)
-        {
-            if (s.path != MenuScenePath && s.path != levelPath)
-            {
-                scenes.Add(s);
-            }
-        }
-        EditorBuildSettings.scenes = scenes.ToArray();
-
-        EditorUtility.DisplayDialog("Build Main Menu", "Done! The MainMenu scene is open.\nChange \"Your Game Title\" to your game's name, then Ctrl+S.\n\nMainMenu and " + levelName + " were added to the build list.", "OK");
     }
 
     // =====================================================================
