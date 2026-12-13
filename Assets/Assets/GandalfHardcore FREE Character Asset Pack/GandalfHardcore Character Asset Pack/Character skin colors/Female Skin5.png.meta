@@ -169,7 +169,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -183,7 +183,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -204,10 +204,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -261,19 +261,19 @@ TextureImporter:
       name: Female Skin5_0
       rect:
         serializedVersion: 2
-        x: 32
-        y: 383
-        width: 17
-        height: 44
+        x: 0
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6ba5bb8db62604640800000000000000
+      spriteID: 543a395b5cb89a84483a0676145c475d
       internalID: 5062154196501617334
       vertices: []
       indices: 
@@ -283,19 +283,19 @@ TextureImporter:
       name: Female Skin5_1
       rect:
         serializedVersion: 2
-        x: 112
-        y: 383
-        width: 17
-        height: 44
+        x: 80
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a49c7261842a8a380800000000000000
+      spriteID: 7179c95be70cb1442a288ff16fdaf718
       internalID: -8959733028160550582
       vertices: []
       indices: 
@@ -305,19 +305,19 @@ TextureImporter:
       name: Female Skin5_2
       rect:
         serializedVersion: 2
-        x: 192
-        y: 383
-        width: 17
-        height: 45
+        x: 160
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 18b822036bffcc620800000000000000
+      spriteID: a9076eb6f4f2a514383901b426332b7c
       internalID: 2795890626646936449
       vertices: []
       indices: 
@@ -327,19 +327,19 @@ TextureImporter:
       name: Female Skin5_3
       rect:
         serializedVersion: 2
-        x: 272
-        y: 383
-        width: 17
-        height: 45
+        x: 240
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5832b3f5d31b8c290800000000000000
+      spriteID: d8b5372d482904c4aa61a932f5a78a5e
       internalID: -7869845471681109115
       vertices: []
       indices: 
@@ -349,130 +349,20 @@ TextureImporter:
       name: Female Skin5_4
       rect:
         serializedVersion: 2
-        x: 352
-        y: 383
-        width: 17
-        height: 45
+        x: 320
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e0b678fe786339750800000000000000
+      spriteID: ad1ef4b7f0ab1e248a8ab1668211ee2f
       internalID: 6310447460343311118
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Female Skin5_5
-      rect:
-        serializedVersion: 2
-        x: 31
-        y: 319
-        width: 18
-        height: 44
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 84c6c58894fd9f150800000000000000
-      internalID: 5906997893186481224
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Female Skin5_6
-      rect:
-        serializedVersion: 2
-        x: 109
-        y: 319
-        width: 21
-        height: 44
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b0e4dafc177e9b720800000000000000
-      internalID: 2862573514172222987
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Female Skin5_7
-      rect:
-        serializedVersion: 2
-        x: 192
-        y: 319
-        width: 18
-        height: 45
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: fe5ec9344d3303390800000000000000
-      internalID: -7840709964491594257
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Female Skin5_8
-      rect:
-        serializedVersion: 2
-        x: 272
-        y: 319
-        width: 17
-        height: 45
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 576068fc162135190800000000000000
-      internalID: -7975010303840221579
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Female Skin5_9
-      rect:
-        serializedVersion: 2
-        x: 351
-        y: 319
-        width: 19
-        height: 44
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 90ccbc92334a39f50800000000000000
-      internalID: 6887028794831129609
       vertices: []
       indices: 
       edges: []
@@ -481,19 +371,19 @@ TextureImporter:
       name: Female Skin5_10
       rect:
         serializedVersion: 2
-        x: 432
-        y: 319
-        width: 20
-        height: 44
+        x: 0
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 993a31d364f4c0620800000000000000
+      spriteID: 4dd3b4fd03a84624db3624d50082b46c
       internalID: 2741653436252791705
       vertices: []
       indices: 
@@ -503,19 +393,19 @@ TextureImporter:
       name: Female Skin5_11
       rect:
         serializedVersion: 2
-        x: 512
-        y: 319
-        width: 17
-        height: 45
+        x: 80
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: dcd5ba462f11ba6c0800000000000000
+      spriteID: 04ecae6743e0903429c4c187968aa62e
       internalID: -4131188500413588019
       vertices: []
       indices: 
@@ -525,19 +415,19 @@ TextureImporter:
       name: Female Skin5_12
       rect:
         serializedVersion: 2
-        x: 592
-        y: 319
-        width: 16
-        height: 45
+        x: 160
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bd897d544cecc12e0800000000000000
+      spriteID: bf52770092303c34f83df6ef76699ec6
       internalID: -2153619179409270565
       vertices: []
       indices: 
@@ -547,19 +437,19 @@ TextureImporter:
       name: Female Skin5_13
       rect:
         serializedVersion: 2
-        x: 31
-        y: 255
-        width: 19
-        height: 45
+        x: 240
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ba3fc61e52418b330800000000000000
+      spriteID: 3bfccf618c415c5409b3ec881a404b87
       internalID: 3726750844577444779
       vertices: []
       indices: 
@@ -569,19 +459,19 @@ TextureImporter:
       name: Female Skin5_14
       rect:
         serializedVersion: 2
-        x: 109
-        y: 255
-        width: 22
-        height: 44
+        x: 320
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: db5ceef3fba014c10800000000000000
+      spriteID: 58271da06b105224880371b7581d58e7
       internalID: 2035920323075818941
       vertices: []
       indices: 
@@ -591,19 +481,19 @@ TextureImporter:
       name: Female Skin5_15
       rect:
         serializedVersion: 2
-        x: 191
-        y: 255
-        width: 19
-        height: 45
+        x: 400
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2803a9ec7880fba90800000000000000
+      spriteID: 5271b65f0a47ea4438971f69747a26e6
       internalID: -7296103491937095550
       vertices: []
       indices: 
@@ -613,19 +503,19 @@ TextureImporter:
       name: Female Skin5_16
       rect:
         serializedVersion: 2
-        x: 271
-        y: 255
-        width: 17
-        height: 45
+        x: 480
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b5438c5d67ac8c640800000000000000
+      spriteID: 95f8f200fce9e8e49964bb7a04f3c55b
       internalID: 5100549189738706011
       vertices: []
       indices: 
@@ -635,64 +525,20 @@ TextureImporter:
       name: Female Skin5_17
       rect:
         serializedVersion: 2
-        x: 349
-        y: 255
-        width: 21
-        height: 45
+        x: 560
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 03acd9eb06f939300800000000000000
+      spriteID: 74267a462b9b99541ad09f087783d4cb
       internalID: 257724841553938992
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Female Skin5_18
-      rect:
-        serializedVersion: 2
-        x: 431
-        y: 255
-        width: 21
-        height: 44
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 317f8d51768c4f1d0800000000000000
-      internalID: -3317806680391485677
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Female Skin5_19
-      rect:
-        serializedVersion: 2
-        x: 511
-        y: 255
-        width: 18
-        height: 45
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ca497d068ba40ec90800000000000000
-      internalID: -7142626853250427732
       vertices: []
       indices: 
       edges: []
@@ -701,19 +547,19 @@ TextureImporter:
       name: Female Skin5_20
       rect:
         serializedVersion: 2
-        x: 591
-        y: 255
-        width: 16
-        height: 45
+        x: 0
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ceecc53421c40a670800000000000000
+      spriteID: 0a65951361feb1c469ba8e58caa815e8
       internalID: 8547915734072479468
       vertices: []
       indices: 
@@ -723,19 +569,19 @@ TextureImporter:
       name: Female Skin5_21
       rect:
         serializedVersion: 2
-        x: 26
-        y: 195
-        width: 28
-        height: 44
+        x: 80
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 20cf0d0b5cefccb50800000000000000
+      spriteID: bc74cf8ff513bc549950ddb7b9857250
       internalID: 6614942077728914434
       vertices: []
       indices: 
@@ -745,19 +591,19 @@ TextureImporter:
       name: Female Skin5_22
       rect:
         serializedVersion: 2
-        x: 106
-        y: 195
-        width: 28
-        height: 44
+        x: 160
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 90d1fba0b86867d20800000000000000
+      spriteID: a1142c768170a6f4d90d55ae4258df9c
       internalID: 3275953710697487625
       vertices: []
       indices: 
@@ -767,19 +613,19 @@ TextureImporter:
       name: Female Skin5_23
       rect:
         serializedVersion: 2
-        x: 186
-        y: 195
-        width: 28
-        height: 44
+        x: 240
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b09d65993f1570f30800000000000000
+      spriteID: 97cd95731720e894296bb1deb3a46c08
       internalID: 4541688855917943051
       vertices: []
       indices: 
@@ -789,19 +635,19 @@ TextureImporter:
       name: Female Skin5_24
       rect:
         serializedVersion: 2
-        x: 266
-        y: 195
-        width: 28
-        height: 44
+        x: 320
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 22db813d495e9b0b0800000000000000
+      spriteID: 86d4834f55bd5b34eb76f825d7d6f784
       internalID: -5712282224983229150
       vertices: []
       indices: 
@@ -811,19 +657,19 @@ TextureImporter:
       name: Female Skin5_25
       rect:
         serializedVersion: 2
-        x: 27
-        y: 128
-        width: 23
-        height: 46
+        x: 400
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6dd080059486ee350800000000000000
+      spriteID: bc2c5b73948dda941bea5f7c6261415a
       internalID: 6047886013689761238
       vertices: []
       indices: 
@@ -833,19 +679,19 @@ TextureImporter:
       name: Female Skin5_26
       rect:
         serializedVersion: 2
-        x: 107
-        y: 128
-        width: 23
-        height: 46
+        x: 480
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 59ce8dbc6bf80fc80800000000000000
+      spriteID: 5f696811d77a3774d8776ad4af19efaf
       internalID: -8290968898722272107
       vertices: []
       indices: 
@@ -855,64 +701,20 @@ TextureImporter:
       name: Female Skin5_27
       rect:
         serializedVersion: 2
-        x: 187
-        y: 128
-        width: 23
-        height: 46
+        x: 560
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b3e26e7efd00c2070800000000000000
+      spriteID: 5ac9226dd62edbf4d961c4cadd7943cb
       internalID: 8082836392891526715
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Female Skin5_28
-      rect:
-        serializedVersion: 2
-        x: 267
-        y: 128
-        width: 23
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9efffa05f149d9540800000000000000
-      internalID: 5016328422179209193
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Female Skin5_29
-      rect:
-        serializedVersion: 2
-        x: 32
-        y: 63
-        width: 17
-        height: 44
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 510f07b797d8bc0b0800000000000000
-      internalID: -5707312549860413419
       vertices: []
       indices: 
       edges: []
@@ -921,19 +723,19 @@ TextureImporter:
       name: Female Skin5_30
       rect:
         serializedVersion: 2
-        x: 110
-        y: 63
-        width: 23
-        height: 45
+        x: 0
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7e45d47f1d39ae4e0800000000000000
+      spriteID: 81b930d9f6661734ab13c5bc76d3dc90
       internalID: -1951584958505200409
       vertices: []
       indices: 
@@ -943,19 +745,19 @@ TextureImporter:
       name: Female Skin5_31
       rect:
         serializedVersion: 2
-        x: 192
-        y: 63
-        width: 25
-        height: 46
+        x: 80
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 98d4a03aef009ef30800000000000000
+      spriteID: 86aa1408ce31d094c89e0d73659976d9
       internalID: 4605213187620097417
       vertices: []
       indices: 
@@ -965,19 +767,19 @@ TextureImporter:
       name: Female Skin5_32
       rect:
         serializedVersion: 2
-        x: 272
-        y: 63
-        width: 26
-        height: 46
+        x: 160
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3f1e7f4ee0ff0e970800000000000000
+      spriteID: db8f6eb2a954cee46b72852ec97b7fcb
       internalID: 8782299712808542707
       vertices: []
       indices: 
@@ -987,152 +789,20 @@ TextureImporter:
       name: Female Skin5_33
       rect:
         serializedVersion: 2
-        x: 346
-        y: 63
-        width: 25
-        height: 43
+        x: 240
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 77f7d2dabb2982980800000000000000
+      spriteID: c1cde41383bbd3b48a816800f0ec64bc
       internalID: -8563433356683018377
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Female Skin5_34
-      rect:
-        serializedVersion: 2
-        x: 431
-        y: 63
-        width: 19
-        height: 44
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1e6adea537b752f90800000000000000
-      internalID: -6979036312163735839
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Female Skin5_35
-      rect:
-        serializedVersion: 2
-        x: 32
-        y: 0
-        width: 17
-        height: 43
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a8ee77bcdc5b1a6f0800000000000000
-      internalID: -675058573642305910
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Female Skin5_36
-      rect:
-        serializedVersion: 2
-        x: 110
-        y: 0
-        width: 19
-        height: 41
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4013be809c34ada70800000000000000
-      internalID: 8852462548267249924
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Female Skin5_37
-      rect:
-        serializedVersion: 2
-        x: 187
-        y: 0
-        width: 23
-        height: 35
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 49f60232e25498cb0800000000000000
-      internalID: -4861278258309599340
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Female Skin5_38
-      rect:
-        serializedVersion: 2
-        x: 267
-        y: 0
-        width: 23
-        height: 34
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 92f4e04dad6ed7a70800000000000000
-      internalID: 8826464672251006761
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Female Skin5_39
-      rect:
-        serializedVersion: 2
-        x: 347
-        y: 0
-        width: 23
-        height: 35
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c29a4fd5d425d2c10800000000000000
-      internalID: 2030369499256236332
       vertices: []
       indices: 
       edges: []
@@ -1141,19 +811,19 @@ TextureImporter:
       name: Female Skin5_40
       rect:
         serializedVersion: 2
-        x: 424
-        y: 0
-        width: 26
-        height: 34
+        x: 0
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c64b02ebc67c7f630800000000000000
+      spriteID: 1606371ffe8bc594da866457b8c28fa7
       internalID: 3960853667155850348
       vertices: []
       indices: 
@@ -1163,19 +833,19 @@ TextureImporter:
       name: Female Skin5_41
       rect:
         serializedVersion: 2
-        x: 502
-        y: 0
-        width: 28
-        height: 34
+        x: 80
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6842620025e012c40800000000000000
+      spriteID: 04fafd063c9110842937a466d7437e1c
       internalID: 5485681566466581638
       vertices: []
       indices: 
@@ -1185,19 +855,19 @@ TextureImporter:
       name: Female Skin5_42
       rect:
         serializedVersion: 2
-        x: 563
-        y: 0
-        width: 46
-        height: 22
+        x: 160
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 119db3e52c9795ae0800000000000000
+      spriteID: 4836afb1441d17a4d82a7139a4fd0063
       internalID: -1560081920195569391
       vertices: []
       indices: 
@@ -1207,42 +877,372 @@ TextureImporter:
       name: Female Skin5_43
       rect:
         serializedVersion: 2
-        x: 643
-        y: 0
-        width: 46
-        height: 11
+        x: 240
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 37fc89506631a6c70800000000000000
+      spriteID: ba636bfd60a69324290514a5eb71f6e6
       internalID: 8964999337135886195
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Female Skin5_44
+      name: Female Skin5_50
       rect:
         serializedVersion: 2
-        x: 723
-        y: 0
-        width: 46
-        height: 12
+        x: 0
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 249bff3f3fdc554d0800000000000000
-      internalID: -3146382316994053822
+      spriteID: 82db6cf54a36170499bae0f72ea7d65a
+      internalID: -1064992637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Skin5_51
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efc682eb547838848b4d73f4f200b37c
+      internalID: 1574248156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Skin5_52
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a47938d79e04b54a875cfed5cb5c77c
+      internalID: -1445027807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Skin5_53
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8656c908e8c936f4abd729b783254c0c
+      internalID: -1395123940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Skin5_54
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df6e2db96630f1048865428e87a622cc
+      internalID: 277816583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Skin5_55
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50427a693143c4047b9a3f97ca81d0e0
+      internalID: 1737220437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Skin5_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3516809fb9357c24fad3929c7e88eef9
+      internalID: 1046922768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Skin5_61
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1619246c2fbf8aa49ae386bce4474e2e
+      internalID: 1248972220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Skin5_62
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c543d2304c71fba4ba335348b862c8e6
+      internalID: 1412397964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Skin5_63
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8dd3a051f8120df40993b6aaa8cb5833
+      internalID: 321855573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Skin5_64
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f84b6738eb14ec4b806e05f02a17b2f
+      internalID: 1355312956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Skin5_65
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e9d97755b5a41e4391d4f0eb575ef23
+      internalID: -517494399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Skin5_66
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ee142d9d0acd4b4f96b087f962b6f89
+      internalID: -586519014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Skin5_67
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4481084b488fa8541a79fc0aca970e56
+      internalID: -218198159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Skin5_68
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b7984c4328d6c74c9b9560d05979422
+      internalID: -562093185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Skin5_69
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1840db1591e9be94980fb8acb5d060ec
+      internalID: -286055694
       vertices: []
       indices: 
       edges: []
@@ -1251,7 +1251,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 7e5d9c7351bfdfc47901004bb3480e88
     internalID: 0
     vertices: []
     indices: 
@@ -1271,8 +1271,6 @@ TextureImporter:
       Female Skin5_15: -7296103491937095550
       Female Skin5_16: 5100549189738706011
       Female Skin5_17: 257724841553938992
-      Female Skin5_18: -3317806680391485677
-      Female Skin5_19: -7142626853250427732
       Female Skin5_2: 2795890626646936449
       Female Skin5_20: 8547915734072479468
       Female Skin5_21: 6614942077728914434
@@ -1282,30 +1280,32 @@ TextureImporter:
       Female Skin5_25: 6047886013689761238
       Female Skin5_26: -8290968898722272107
       Female Skin5_27: 8082836392891526715
-      Female Skin5_28: 5016328422179209193
-      Female Skin5_29: -5707312549860413419
       Female Skin5_3: -7869845471681109115
       Female Skin5_30: -1951584958505200409
       Female Skin5_31: 4605213187620097417
       Female Skin5_32: 8782299712808542707
       Female Skin5_33: -8563433356683018377
-      Female Skin5_34: -6979036312163735839
-      Female Skin5_35: -675058573642305910
-      Female Skin5_36: 8852462548267249924
-      Female Skin5_37: -4861278258309599340
-      Female Skin5_38: 8826464672251006761
-      Female Skin5_39: 2030369499256236332
       Female Skin5_4: 6310447460343311118
       Female Skin5_40: 3960853667155850348
       Female Skin5_41: 5485681566466581638
       Female Skin5_42: -1560081920195569391
       Female Skin5_43: 8964999337135886195
-      Female Skin5_44: -3146382316994053822
-      Female Skin5_5: 5906997893186481224
-      Female Skin5_6: 2862573514172222987
-      Female Skin5_7: -7840709964491594257
-      Female Skin5_8: -7975010303840221579
-      Female Skin5_9: 6887028794831129609
+      Female Skin5_50: -1064992637
+      Female Skin5_51: 1574248156
+      Female Skin5_52: -1445027807
+      Female Skin5_53: -1395123940
+      Female Skin5_54: 277816583
+      Female Skin5_55: 1737220437
+      Female Skin5_60: 1046922768
+      Female Skin5_61: 1248972220
+      Female Skin5_62: 1412397964
+      Female Skin5_63: 321855573
+      Female Skin5_64: 1355312956
+      Female Skin5_65: -517494399
+      Female Skin5_66: -586519014
+      Female Skin5_67: -218198159
+      Female Skin5_68: -562093185
+      Female Skin5_69: -286055694
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

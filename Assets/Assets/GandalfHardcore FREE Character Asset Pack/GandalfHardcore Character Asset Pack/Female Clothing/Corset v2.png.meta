@@ -196,7 +196,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -210,7 +210,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -231,10 +231,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -288,19 +288,19 @@ TextureImporter:
       name: Corset v2_0
       rect:
         serializedVersion: 2
-        x: 33
-        y: 398
-        width: 15
-        height: 15
+        x: 0
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e2d289a6fc44d55f0800000000000000
+      spriteID: d474011e09531fb4f9016fb43e7f81a1
       internalID: -766380703945839314
       vertices: []
       indices: 
@@ -310,19 +310,19 @@ TextureImporter:
       name: Corset v2_1
       rect:
         serializedVersion: 2
-        x: 113
-        y: 398
-        width: 15
-        height: 15
+        x: 80
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 32dd7df9729622a10800000000000000
+      spriteID: e891dc764803e6941b69642c84f3e531
       internalID: 1883183213100653859
       vertices: []
       indices: 
@@ -332,19 +332,19 @@ TextureImporter:
       name: Corset v2_2
       rect:
         serializedVersion: 2
-        x: 193
-        y: 398
-        width: 15
-        height: 16
+        x: 160
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bca1d96e2a58e7fa0800000000000000
+      spriteID: de3f44c8dd4a58d4ba6f9ed96c95b27d
       internalID: -5801052335306368309
       vertices: []
       indices: 
@@ -354,19 +354,19 @@ TextureImporter:
       name: Corset v2_3
       rect:
         serializedVersion: 2
-        x: 273
-        y: 398
-        width: 15
-        height: 16
+        x: 240
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bde5e8ee110e45400800000000000000
+      spriteID: 0a1f6a7c6a455d2488898ab680e583c0
       internalID: 312120641816780507
       vertices: []
       indices: 
@@ -376,130 +376,20 @@ TextureImporter:
       name: Corset v2_4
       rect:
         serializedVersion: 2
-        x: 353
-        y: 398
-        width: 15
-        height: 16
+        x: 320
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c14db145b9b0fd0f0800000000000000
+      spriteID: 667e7496f80aa4e46afb20f57d563b80
       internalID: -1090139823041424356
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Corset v2_5
-      rect:
-        serializedVersion: 2
-        x: 33
-        y: 334
-        width: 15
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f93cd52ece2bcc3e0800000000000000
-      internalID: -2032052601371114593
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Corset v2_6
-      rect:
-        serializedVersion: 2
-        x: 113
-        y: 334
-        width: 15
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b281934e360199da0800000000000000
-      internalID: -5937696612494534613
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Corset v2_7
-      rect:
-        serializedVersion: 2
-        x: 193
-        y: 334
-        width: 16
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a0e74d62ea7c5ca90800000000000000
-      internalID: -7294204470666953206
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Corset v2_8
-      rect:
-        serializedVersion: 2
-        x: 273
-        y: 335
-        width: 16
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 48e23d9df2f5c6ac0800000000000000
-      internalID: -3860606121440760188
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Corset v2_9
-      rect:
-        serializedVersion: 2
-        x: 353
-        y: 334
-        width: 17
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c59f57efd46d93e70800000000000000
-      internalID: 9095536552921397596
       vertices: []
       indices: 
       edges: []
@@ -508,19 +398,19 @@ TextureImporter:
       name: Corset v2_10
       rect:
         serializedVersion: 2
-        x: 433
-        y: 334
-        width: 16
-        height: 15
+        x: 0
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: dfae49d750dbd6ab0800000000000000
+      spriteID: 17bc5dd442ef5814db7fb49266036eac
       internalID: -5013142978914096387
       vertices: []
       indices: 
@@ -530,19 +420,19 @@ TextureImporter:
       name: Corset v2_11
       rect:
         serializedVersion: 2
-        x: 513
-        y: 334
-        width: 16
-        height: 15
+        x: 80
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4bfc0204c5030bb70800000000000000
+      spriteID: 1cf64101f5b9924458a244f8158a0d88
       internalID: 8912676835337228212
       vertices: []
       indices: 
@@ -552,19 +442,19 @@ TextureImporter:
       name: Corset v2_12
       rect:
         serializedVersion: 2
-        x: 593
-        y: 335
-        width: 16
-        height: 15
+        x: 160
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c8c5420294275b470800000000000000
+      spriteID: 36a8648ad3b05e74cb59d730b6461b59
       internalID: 8409753537581702284
       vertices: []
       indices: 
@@ -574,19 +464,19 @@ TextureImporter:
       name: Corset v2_13
       rect:
         serializedVersion: 2
-        x: 32
-        y: 278
-        width: 15
-        height: 8
+        x: 240
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e3e350248565d8040800000000000000
+      spriteID: 52bf24ea332acfd44ad43dd5a19500e6
       internalID: 4651468927208341054
       vertices: []
       indices: 
@@ -596,19 +486,19 @@ TextureImporter:
       name: Corset v2_14
       rect:
         serializedVersion: 2
-        x: 35
-        y: 271
-        width: 9
-        height: 7
+        x: 320
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 57e34b26f7cd25670800000000000000
+      spriteID: 61b54f20b10480d4eb532359149812c5
       internalID: 8526119484240707189
       vertices: []
       indices: 
@@ -618,19 +508,19 @@ TextureImporter:
       name: Corset v2_15
       rect:
         serializedVersion: 2
-        x: 112
-        y: 273
-        width: 15
-        height: 12
+        x: 400
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7ed74e3ba52b88d70800000000000000
+      spriteID: f82f751a54ed5cd428d2ed1db9de6378
       internalID: 9045675954208538087
       vertices: []
       indices: 
@@ -640,19 +530,19 @@ TextureImporter:
       name: Corset v2_16
       rect:
         serializedVersion: 2
-        x: 192
-        y: 270
-        width: 16
-        height: 15
+        x: 480
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ef44668e2b23e98e0800000000000000
+      spriteID: 5b5e24309f391c74bab9c31cfde2ce86
       internalID: -1684853466605402882
       vertices: []
       indices: 
@@ -662,64 +552,20 @@ TextureImporter:
       name: Corset v2_17
       rect:
         serializedVersion: 2
-        x: 272
-        y: 271
-        width: 16
-        height: 15
+        x: 560
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0d6c2367a038c4160800000000000000
+      spriteID: 2ad849774631836479db12b925088287
       internalID: 7011122800864970448
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Corset v2_18
-      rect:
-        serializedVersion: 2
-        x: 352
-        y: 271
-        width: 17
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bf42531a6725b3060800000000000000
-      internalID: 6934226720731243771
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Corset v2_19
-      rect:
-        serializedVersion: 2
-        x: 432
-        y: 270
-        width: 16
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: dc87ff2400ae45510800000000000000
-      internalID: 1537110659685120205
       vertices: []
       indices: 
       edges: []
@@ -728,19 +574,19 @@ TextureImporter:
       name: Corset v2_20
       rect:
         serializedVersion: 2
-        x: 512
-        y: 270
-        width: 16
-        height: 15
+        x: 0
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e4b099304e49a3ec0800000000000000
+      spriteID: 2e8b53d4f6bb86e4f94a485be5e6cc5c
       internalID: -3586390446213362866
       vertices: []
       indices: 
@@ -750,19 +596,19 @@ TextureImporter:
       name: Corset v2_21
       rect:
         serializedVersion: 2
-        x: 592
-        y: 272
-        width: 16
-        height: 14
+        x: 80
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 64e3707a979500a30800000000000000
+      spriteID: 1bfcc2f52411b6b43ba1ca668959362b
       internalID: 4179438833228004934
       vertices: []
       indices: 
@@ -772,19 +618,19 @@ TextureImporter:
       name: Corset v2_22
       rect:
         serializedVersion: 2
-        x: 32
-        y: 209
-        width: 15
-        height: 16
+        x: 160
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3b520783673a5b560800000000000000
+      spriteID: a50dc7406fc43494a93ab87bbe55a551
       internalID: 7328943696763692467
       vertices: []
       indices: 
@@ -794,19 +640,19 @@ TextureImporter:
       name: Corset v2_23
       rect:
         serializedVersion: 2
-        x: 112
-        y: 209
-        width: 15
-        height: 16
+        x: 240
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9af5582f26c60f160800000000000000
+      spriteID: 343deac1bc4dfb7418263fe3abe7972b
       internalID: 7057259788320989097
       vertices: []
       indices: 
@@ -816,19 +662,19 @@ TextureImporter:
       name: Corset v2_24
       rect:
         serializedVersion: 2
-        x: 192
-        y: 209
-        width: 15
-        height: 16
+        x: 320
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7a2a819ad6ab2b300800000000000000
+      spriteID: 55e35fa55af168146a735394a9de1ab2
       internalID: 266480308119446183
       vertices: []
       indices: 
@@ -838,19 +684,19 @@ TextureImporter:
       name: Corset v2_25
       rect:
         serializedVersion: 2
-        x: 272
-        y: 209
-        width: 15
-        height: 16
+        x: 400
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ae33159f9b401a060800000000000000
+      spriteID: 736b3733578c19544b38beaa20dda1ef
       internalID: 6962851695689806826
       vertices: []
       indices: 
@@ -860,19 +706,19 @@ TextureImporter:
       name: Corset v2_26
       rect:
         serializedVersion: 2
-        x: 29
-        y: 157
-        width: 6
-        height: 7
+        x: 480
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a49e886a4164bff30800000000000000
+      spriteID: b00d97a7034c79e42908ffcb88562e43
       internalID: 4610355698051115338
       vertices: []
       indices: 
@@ -882,64 +728,20 @@ TextureImporter:
       name: Corset v2_27
       rect:
         serializedVersion: 2
-        x: 31
-        y: 143
-        width: 16
-        height: 22
+        x: 560
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7da1fac89dfbfcfe0800000000000000
+      spriteID: c4988c68ea8eb444f9e920ea4fc070b1
       internalID: -1166502837376574761
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Corset v2_28
-      rect:
-        serializedVersion: 2
-        x: 109
-        y: 157
-        width: 6
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c6c62eede44835fc0800000000000000
-      internalID: -3507314210509788052
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Corset v2_29
-      rect:
-        serializedVersion: 2
-        x: 111
-        y: 143
-        width: 16
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4364363a0dbd98aa0800000000000000
-      internalID: -6158149326311569868
       vertices: []
       indices: 
       edges: []
@@ -948,19 +750,19 @@ TextureImporter:
       name: Corset v2_30
       rect:
         serializedVersion: 2
-        x: 189
-        y: 157
-        width: 6
-        height: 7
+        x: 0
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e534bc96569f9c8b0800000000000000
+      spriteID: 541e769040fbb4144aa0e29f29662427
       internalID: -5131296086450027682
       vertices: []
       indices: 
@@ -970,19 +772,19 @@ TextureImporter:
       name: Corset v2_31
       rect:
         serializedVersion: 2
-        x: 191
-        y: 143
-        width: 16
-        height: 22
+        x: 80
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f54033946da73e490800000000000000
+      spriteID: 121f96d8ae45fc94689e3ea06f9ff33e
       internalID: -7718190275613227937
       vertices: []
       indices: 
@@ -992,19 +794,19 @@ TextureImporter:
       name: Corset v2_32
       rect:
         serializedVersion: 2
-        x: 269
-        y: 157
-        width: 6
-        height: 7
+        x: 160
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8e0c61f09075f2c40800000000000000
+      spriteID: 1a0fba304c580644e996ad9f7506007b
       internalID: 5489702167207395560
       vertices: []
       indices: 
@@ -1014,152 +816,20 @@ TextureImporter:
       name: Corset v2_33
       rect:
         serializedVersion: 2
-        x: 271
-        y: 143
-        width: 16
-        height: 22
+        x: 240
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a452c6dd9c3bfbda0800000000000000
+      spriteID: ed546aaf8fce7fa4496f4ade8b955f9e
       internalID: -5926820905011632822
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Corset v2_34
-      rect:
-        serializedVersion: 2
-        x: 33
-        y: 78
-        width: 15
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4cc8b9aafe31e33a0800000000000000
-      internalID: -6683882876890805052
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Corset v2_35
-      rect:
-        serializedVersion: 2
-        x: 115
-        y: 78
-        width: 16
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8b86679da07210290800000000000000
-      internalID: -7926010941643790152
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Corset v2_36
-      rect:
-        serializedVersion: 2
-        x: 198
-        y: 79
-        width: 17
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c7d8824cebb04d8e0800000000000000
-      internalID: -1669696647884927620
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Corset v2_37
-      rect:
-        serializedVersion: 2
-        x: 278
-        y: 79
-        width: 17
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9c9eba18fa2da0730800000000000000
-      internalID: 3966214073089780169
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Corset v2_38
-      rect:
-        serializedVersion: 2
-        x: 352
-        y: 78
-        width: 13
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 939b63ea55bc074d0800000000000000
-      internalID: -3138785371421755079
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Corset v2_39
-      rect:
-        serializedVersion: 2
-        x: 432
-        y: 84
-        width: 13
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9db910fa492893bb0800000000000000
-      internalID: -4955786339841631271
       vertices: []
       indices: 
       edges: []
@@ -1168,19 +838,19 @@ TextureImporter:
       name: Corset v2_40
       rect:
         serializedVersion: 2
-        x: 435
-        y: 78
-        width: 10
-        height: 7
+        x: 0
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: cb366ee07c8db5080800000000000000
+      spriteID: 80b1dceeb7f47574ebd98660019c2746
       internalID: -9197519464514034756
       vertices: []
       indices: 
@@ -1190,19 +860,19 @@ TextureImporter:
       name: Corset v2_41
       rect:
         serializedVersion: 2
-        x: 33
-        y: 14
-        width: 15
-        height: 15
+        x: 80
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: be4bf87d14fb3a750800000000000000
+      spriteID: fbba31e3034ef2542a5e46b306cbc427
       internalID: 6315101392013866219
       vertices: []
       indices: 
@@ -1212,19 +882,19 @@ TextureImporter:
       name: Corset v2_42
       rect:
         serializedVersion: 2
-        x: 111
-        y: 12
-        width: 15
-        height: 15
+        x: 160
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c75a68706dc95fd60800000000000000
+      spriteID: 3e673b5cb7e9e4b45ac904fb0a896f45
       internalID: 7923411562491454844
       vertices: []
       indices: 
@@ -1234,152 +904,20 @@ TextureImporter:
       name: Corset v2_43
       rect:
         serializedVersion: 2
-        x: 188
-        y: 6
-        width: 16
-        height: 15
+        x: 240
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 63395be82e2a18340800000000000000
+      spriteID: 355559d503d08be4690e556d9619f45a
       internalID: 4864348166477419318
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Corset v2_44
-      rect:
-        serializedVersion: 2
-        x: 268
-        y: 5
-        width: 15
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4c393201d91ed99c0800000000000000
-      internalID: -3918728036045581372
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Corset v2_45
-      rect:
-        serializedVersion: 2
-        x: 348
-        y: 6
-        width: 15
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1ca9d13a2876f21d0800000000000000
-      internalID: -3373363785097176383
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Corset v2_46
-      rect:
-        serializedVersion: 2
-        x: 425
-        y: 5
-        width: 15
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 008af16a7314f4fc0800000000000000
-      internalID: -3508513877432227840
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Corset v2_47
-      rect:
-        serializedVersion: 2
-        x: 503
-        y: 4
-        width: 15
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a115ccee5c4e5e3b0800000000000000
-      internalID: -5483725432487653094
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Corset v2_48
-      rect:
-        serializedVersion: 2
-        x: 579
-        y: 1
-        width: 9
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 339236cc1f24e6600800000000000000
-      internalID: 463381417949342003
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Corset v2_49
-      rect:
-        serializedVersion: 2
-        x: 584
-        y: 0
-        width: 11
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 48dab223797c7f840800000000000000
-      internalID: 5257890542174055812
       vertices: []
       indices: 
       edges: []
@@ -1388,19 +926,19 @@ TextureImporter:
       name: Corset v2_50
       rect:
         serializedVersion: 2
-        x: 659
-        y: 1
-        width: 9
-        height: 9
+        x: 0
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b66415c2b1420c190800000000000000
+      spriteID: 70b6ff16e33472b42981c39598f6ba40
       internalID: -7944310043555314069
       vertices: []
       indices: 
@@ -1410,19 +948,19 @@ TextureImporter:
       name: Corset v2_51
       rect:
         serializedVersion: 2
-        x: 664
-        y: 0
-        width: 11
-        height: 8
+        x: 80
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2fe88cd33da43c570800000000000000
+      spriteID: e478b37e1c0cad24c8ccf6f3084aeeb6
       internalID: 8485708394031255282
       vertices: []
       indices: 
@@ -1432,19 +970,19 @@ TextureImporter:
       name: Corset v2_52
       rect:
         serializedVersion: 2
-        x: 739
-        y: 1
-        width: 9
-        height: 10
+        x: 160
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c8149e84539b68eb0800000000000000
+      spriteID: d6edf06ef03b5ab498024cdec5b77372
       internalID: -4717879921116364404
       vertices: []
       indices: 
@@ -1454,20 +992,284 @@ TextureImporter:
       name: Corset v2_53
       rect:
         serializedVersion: 2
-        x: 744
-        y: 0
-        width: 11
-        height: 8
+        x: 240
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a3e789329735cde70800000000000000
+      spriteID: 554bbd2508e43434697b18f7bf2c485b
       internalID: 9141273123408608826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset v2_54
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 318c5c275c8548c4c956694b1f05a562
+      internalID: -259825553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset v2_55
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28f28254e603f694fa0da9cc43d50359
+      internalID: 1450321403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset v2_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 917ffdda54a3f5b4d839d8bc3f2aa21a
+      internalID: -920846118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset v2_61
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6063ecf86ae8084da31f76a7103c914
+      internalID: 1780135170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset v2_62
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17536c6e2bdba7d438be1824ceb8f3ef
+      internalID: -105039956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset v2_63
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6275019e24a2b5e4cac710b1f698ab9b
+      internalID: -1807246145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset v2_64
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddd81d6d6213aca48a438a3c12d1f36a
+      internalID: -809644450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset v2_65
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab4136ca79040d844915921175c01b5d
+      internalID: 155388646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset v2_66
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f7a6567b6c513948bf8a4deabf4a5d9
+      internalID: 1393641876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset v2_67
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e89882b1165a6f749b62c0c172f2e1a6
+      internalID: 377746445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset v2_68
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bd55b8167dde6c47a5fefe7ddd61d4a
+      internalID: 394339451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset v2_69
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f83b5a666928384aadb6b5843f5466e
+      internalID: -1303748258
       vertices: []
       indices: 
       edges: []
@@ -1476,7 +1278,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: b7e575c9bece97d40963b355aa90808d
     internalID: 0
     vertices: []
     indices: 
@@ -1496,8 +1298,6 @@ TextureImporter:
       Corset v2_15: 9045675954208538087
       Corset v2_16: -1684853466605402882
       Corset v2_17: 7011122800864970448
-      Corset v2_18: 6934226720731243771
-      Corset v2_19: 1537110659685120205
       Corset v2_2: -5801052335306368309
       Corset v2_20: -3586390446213362866
       Corset v2_21: 4179438833228004934
@@ -1507,39 +1307,32 @@ TextureImporter:
       Corset v2_25: 6962851695689806826
       Corset v2_26: 4610355698051115338
       Corset v2_27: -1166502837376574761
-      Corset v2_28: -3507314210509788052
-      Corset v2_29: -6158149326311569868
       Corset v2_3: 312120641816780507
       Corset v2_30: -5131296086450027682
       Corset v2_31: -7718190275613227937
       Corset v2_32: 5489702167207395560
       Corset v2_33: -5926820905011632822
-      Corset v2_34: -6683882876890805052
-      Corset v2_35: -7926010941643790152
-      Corset v2_36: -1669696647884927620
-      Corset v2_37: 3966214073089780169
-      Corset v2_38: -3138785371421755079
-      Corset v2_39: -4955786339841631271
       Corset v2_4: -1090139823041424356
       Corset v2_40: -9197519464514034756
       Corset v2_41: 6315101392013866219
       Corset v2_42: 7923411562491454844
       Corset v2_43: 4864348166477419318
-      Corset v2_44: -3918728036045581372
-      Corset v2_45: -3373363785097176383
-      Corset v2_46: -3508513877432227840
-      Corset v2_47: -5483725432487653094
-      Corset v2_48: 463381417949342003
-      Corset v2_49: 5257890542174055812
-      Corset v2_5: -2032052601371114593
       Corset v2_50: -7944310043555314069
       Corset v2_51: 8485708394031255282
       Corset v2_52: -4717879921116364404
       Corset v2_53: 9141273123408608826
-      Corset v2_6: -5937696612494534613
-      Corset v2_7: -7294204470666953206
-      Corset v2_8: -3860606121440760188
-      Corset v2_9: 9095536552921397596
+      Corset v2_54: -259825553
+      Corset v2_55: 1450321403
+      Corset v2_60: -920846118
+      Corset v2_61: 1780135170
+      Corset v2_62: -105039956
+      Corset v2_63: -1807246145
+      Corset v2_64: -809644450
+      Corset v2_65: 155388646
+      Corset v2_66: 1393641876
+      Corset v2_67: 377746445
+      Corset v2_68: 394339451
+      Corset v2_69: -1303748258
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

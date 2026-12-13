@@ -58,7 +58,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -72,7 +72,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -93,10 +93,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -150,19 +150,19 @@ TextureImporter:
       name: Enemy3-SmashEnd_0
       rect:
         serializedVersion: 2
-        x: 10
+        x: 0
         y: 0
-        width: 43
-        height: 49
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b8b2e1a0269fcb5c0800000000000000
+      spriteID: c133cb30e0c46af489ef86524cc8591f
       internalID: -4198206553144284277
       vertices: []
       indices: 
@@ -172,19 +172,19 @@ TextureImporter:
       name: Enemy3-SmashEnd_1
       rect:
         serializedVersion: 2
-        x: 71
+        x: 64
         y: 0
-        width: 49
-        height: 36
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8c7b9820d1c38bec0800000000000000
+      spriteID: dd1f1a3d6ad785e4ea9c535285eac4d5
       internalID: -3551022210887338040
       vertices: []
       indices: 
@@ -194,19 +194,19 @@ TextureImporter:
       name: Enemy3-SmashEnd_2
       rect:
         serializedVersion: 2
-        x: 137
+        x: 128
         y: 0
-        width: 45
-        height: 35
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6d0956d5492fd9a50800000000000000
+      spriteID: 4011435e4e3a3624cb13369b50ac6126
       internalID: 6529641753793106134
       vertices: []
       indices: 
@@ -216,19 +216,19 @@ TextureImporter:
       name: Enemy3-SmashEnd_3
       rect:
         serializedVersion: 2
-        x: 201
+        x: 192
         y: 0
-        width: 45
-        height: 40
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0b8ba1607ede75ec0800000000000000
+      spriteID: 95166cf93d6360f42b05cf8ecd55d770
       internalID: -3578129802426926928
       vertices: []
       indices: 
@@ -238,19 +238,19 @@ TextureImporter:
       name: Enemy3-SmashEnd_4
       rect:
         serializedVersion: 2
-        x: 265
+        x: 256
         y: 0
-        width: 45
-        height: 42
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3fa44ee306296dae0800000000000000
+      spriteID: 79d86ed585e695f4695108c46ec0db60
       internalID: -1524870481748669709
       vertices: []
       indices: 
@@ -260,19 +260,19 @@ TextureImporter:
       name: Enemy3-SmashEnd_5
       rect:
         serializedVersion: 2
-        x: 330
+        x: 320
         y: 0
-        width: 43
-        height: 46
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a3479117a5005ed30800000000000000
+      spriteID: 25ed3428f3c97954fa4685f4610d3851
       internalID: 4459971394424894522
       vertices: []
       indices: 
@@ -282,19 +282,19 @@ TextureImporter:
       name: Enemy3-SmashEnd_6
       rect:
         serializedVersion: 2
-        x: 394
+        x: 384
         y: 0
-        width: 43
-        height: 53
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 22cd2c193e146bb70800000000000000
+      spriteID: b9d4f6b0fc7e5d9499d5f29471e5a5d4
       internalID: 8914384958085323810
       vertices: []
       indices: 
@@ -304,19 +304,19 @@ TextureImporter:
       name: Enemy3-SmashEnd_7
       rect:
         serializedVersion: 2
-        x: 458
-        y: 6
-        width: 43
-        height: 55
+        x: 448
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8c60dd6a60d65aff0800000000000000
+      spriteID: 4381078057b452c43a1ad6257f258683
       internalID: -25494347543935288
       vertices: []
       indices: 
@@ -326,7 +326,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 364dcc0dae44747449a949b3045d7522
     internalID: 0
     vertices: []
     indices: 

@@ -40,7 +40,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -54,7 +54,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -75,10 +75,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -129,45 +129,45 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: House Tiles_0
+      name: House1
       rect:
         serializedVersion: 2
-        x: 19
+        x: 20
         y: 0
-        width: 186
+        width: 184
         height: 224
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a47616de06e61e120800000000000000
-      internalID: 2441353835590018890
+      spriteID: 2ab3383ce8d9ce9429dde88f8b08cee7
+      internalID: -312358397
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: House Tiles_1
+      name: House2
       rect:
         serializedVersion: 2
-        x: 243
+        x: 244
         y: 0
-        width: 186
+        width: 184
         height: 224
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: dbcc0cfb44b5a1450800000000000000
-      internalID: 6060256599413411005
+      spriteID: 87823bfb14995db438ab50f38d75a083
+      internalID: 1330859689
       vertices: []
       indices: 
       edges: []
@@ -176,7 +176,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 0004d430188f62c439e5bc13f250a86c
     internalID: 0
     vertices: []
     indices: 
@@ -186,8 +186,8 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      House Tiles_0: 2441353835590018890
-      House Tiles_1: 6060256599413411005
+      House1: -312358397
+      House2: 1330859689
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

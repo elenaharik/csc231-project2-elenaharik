@@ -58,7 +58,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -72,7 +72,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -93,10 +93,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -150,19 +150,19 @@ TextureImporter:
       name: Mushroom-Run_0
       rect:
         serializedVersion: 2
-        x: 23
+        x: 0
         y: 0
-        width: 32
-        height: 35
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0169454567c17fe20800000000000000
+      spriteID: 2f241ea0c19c287489cb8dbfd7fc0e1c
       internalID: 3384204939538765328
       vertices: []
       indices: 
@@ -172,19 +172,19 @@ TextureImporter:
       name: Mushroom-Run_1
       rect:
         serializedVersion: 2
-        x: 103
+        x: 80
         y: 0
-        width: 32
-        height: 32
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b0946d4901c3af3c0800000000000000
+      spriteID: c652b6647de825246a5185921b878f50
       internalID: -4325078450221725429
       vertices: []
       indices: 
@@ -194,19 +194,19 @@ TextureImporter:
       name: Mushroom-Run_2
       rect:
         serializedVersion: 2
-        x: 183
+        x: 160
         y: 0
-        width: 32
-        height: 34
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 44d466235d79b07f0800000000000000
+      spriteID: 5b79ef0db5d8fc2439720d344630c3ec
       internalID: -645255179668140732
       vertices: []
       indices: 
@@ -216,19 +216,19 @@ TextureImporter:
       name: Mushroom-Run_3
       rect:
         serializedVersion: 2
-        x: 263
-        y: 2
-        width: 32
-        height: 34
+        x: 240
+        y: 0
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 93a5d4ee46968c2f0800000000000000
+      spriteID: d43876c89eb21e344862df9f80fdc817
       internalID: -952395438973167047
       vertices: []
       indices: 
@@ -238,19 +238,19 @@ TextureImporter:
       name: Mushroom-Run_4
       rect:
         serializedVersion: 2
-        x: 343
+        x: 320
         y: 0
-        width: 32
-        height: 35
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e47aa488dce597400800000000000000
+      spriteID: f66f224c8b7b7cd4c905783e4830988a
       internalID: 322393085181601614
       vertices: []
       indices: 
@@ -260,19 +260,19 @@ TextureImporter:
       name: Mushroom-Run_5
       rect:
         serializedVersion: 2
-        x: 423
+        x: 400
         y: 0
-        width: 32
-        height: 32
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9a74eacb5d6152150800000000000000
+      spriteID: 70d75ada41e4c0d4baca33262995c10c
       internalID: 5847104798459840425
       vertices: []
       indices: 
@@ -282,19 +282,19 @@ TextureImporter:
       name: Mushroom-Run_6
       rect:
         serializedVersion: 2
-        x: 503
+        x: 480
         y: 0
-        width: 32
-        height: 34
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2a3f5bcda50702610800000000000000
+      spriteID: 5c58ab03f97a19d4ea1574171d1e9297
       internalID: 1594397803641435042
       vertices: []
       indices: 
@@ -304,19 +304,19 @@ TextureImporter:
       name: Mushroom-Run_7
       rect:
         serializedVersion: 2
-        x: 583
-        y: 2
-        width: 32
-        height: 34
+        x: 560
+        y: 0
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5326aaf707b824120800000000000000
+      spriteID: e347dfb7e0d991548ba1e560d87be8a6
       internalID: 2396631267008995893
       vertices: []
       indices: 
@@ -326,7 +326,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 3af54a05d7fcefb48862c029ca06e111
     internalID: 0
     vertices: []
     indices: 

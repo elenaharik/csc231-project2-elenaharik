@@ -169,7 +169,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -183,7 +183,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -204,10 +204,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -261,19 +261,19 @@ TextureImporter:
       name: Male Skin1_0
       rect:
         serializedVersion: 2
-        x: 30
-        y: 383
-        width: 19
-        height: 45
+        x: 0
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ce629eab7de656070800000000000000
+      spriteID: 1b6f98758a66b1a4289da21ebd3045dd
       internalID: 8099001377728571116
       vertices: []
       indices: 
@@ -283,19 +283,19 @@ TextureImporter:
       name: Male Skin1_1
       rect:
         serializedVersion: 2
-        x: 110
-        y: 383
-        width: 19
-        height: 45
+        x: 80
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b020641b634b8d7f0800000000000000
+      spriteID: 73668ccf6076dce4eada29d9dbcad481
       internalID: -587521604376460789
       vertices: []
       indices: 
@@ -305,19 +305,19 @@ TextureImporter:
       name: Male Skin1_2
       rect:
         serializedVersion: 2
-        x: 190
-        y: 383
-        width: 19
-        height: 46
+        x: 160
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6073db3afb67250c0800000000000000
+      spriteID: 4c2bc7864f2fd1e4a9d666bb51bef93c
       internalID: -4588474504879196410
       vertices: []
       indices: 
@@ -327,19 +327,19 @@ TextureImporter:
       name: Male Skin1_3
       rect:
         serializedVersion: 2
-        x: 270
-        y: 383
-        width: 19
-        height: 46
+        x: 240
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: da3e94580c6ed11e0800000000000000
+      spriteID: a204b760f28ff4746b2374023153b28b
       internalID: -2225368926306835539
       vertices: []
       indices: 
@@ -349,130 +349,20 @@ TextureImporter:
       name: Male Skin1_4
       rect:
         serializedVersion: 2
-        x: 350
-        y: 383
-        width: 19
-        height: 46
+        x: 320
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 82e4762132a832190800000000000000
+      spriteID: 101f4bd149f74d44888ee129bf52b3c8
       internalID: -7988389430787879384
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Male Skin1_5
-      rect:
-        serializedVersion: 2
-        x: 30
-        y: 319
-        width: 21
-        height: 45
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 69abe81635cbaeb10800000000000000
-      internalID: 2011627249879399062
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Male Skin1_6
-      rect:
-        serializedVersion: 2
-        x: 111
-        y: 319
-        width: 18
-        height: 45
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c6402e363a0df53d0800000000000000
-      internalID: -3215622208745241492
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Male Skin1_7
-      rect:
-        serializedVersion: 2
-        x: 192
-        y: 319
-        width: 17
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f2a611afeec2fb460800000000000000
-      internalID: 7259570529253812783
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Male Skin1_8
-      rect:
-        serializedVersion: 2
-        x: 271
-        y: 319
-        width: 18
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7b033f4a9744c1ab0800000000000000
-      internalID: -5036074994057924425
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Male Skin1_9
-      rect:
-        serializedVersion: 2
-        x: 350
-        y: 319
-        width: 20
-        height: 45
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 45dce0b93e5326970800000000000000
-      internalID: 8746612677982211412
       vertices: []
       indices: 
       edges: []
@@ -481,19 +371,19 @@ TextureImporter:
       name: Male Skin1_10
       rect:
         serializedVersion: 2
-        x: 431
-        y: 319
-        width: 18
-        height: 45
+        x: 0
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: efd42bfe5426bc460800000000000000
+      spriteID: 6f226bfe968a3974094fb61c226160be
       internalID: 7263006876578762238
       vertices: []
       indices: 
@@ -503,19 +393,19 @@ TextureImporter:
       name: Male Skin1_11
       rect:
         serializedVersion: 2
-        x: 511
-        y: 319
-        width: 18
-        height: 46
+        x: 80
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 381e1d57726a47b20800000000000000
+      spriteID: 90612a0da9129dd4291cf703341e2788
       internalID: 3131310329339961731
       vertices: []
       indices: 
@@ -525,19 +415,19 @@ TextureImporter:
       name: Male Skin1_12
       rect:
         serializedVersion: 2
-        x: 591
-        y: 319
-        width: 18
-        height: 46
+        x: 160
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4492a9f35e4a65b40800000000000000
+      spriteID: 597b7f0fd52f87940ac57018458ebefa
       internalID: 5428707705363245380
       vertices: []
       indices: 
@@ -547,19 +437,19 @@ TextureImporter:
       name: Male Skin1_13
       rect:
         serializedVersion: 2
-        x: 27
-        y: 255
-        width: 28
-        height: 46
+        x: 240
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f63b29a5176d331c0800000000000000
+      spriteID: 02637b4a1d3a43f41b3577f05db985b7
       internalID: -4525037418238004369
       vertices: []
       indices: 
@@ -569,19 +459,19 @@ TextureImporter:
       name: Male Skin1_14
       rect:
         serializedVersion: 2
-        x: 111
-        y: 255
-        width: 21
-        height: 45
+        x: 320
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1eb52b36c6ab174b0800000000000000
+      spriteID: 88224757466e1a841a410258df92d1c8
       internalID: -5444365499822351391
       vertices: []
       indices: 
@@ -591,19 +481,19 @@ TextureImporter:
       name: Male Skin1_15
       rect:
         serializedVersion: 2
-        x: 191
-        y: 255
-        width: 17
-        height: 46
+        x: 400
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 619f6960d881267c0800000000000000
+      spriteID: 111c2e8179a6e1e4593b3347362690aa
       internalID: -4079671318464235242
       vertices: []
       indices: 
@@ -613,19 +503,19 @@ TextureImporter:
       name: Male Skin1_16
       rect:
         serializedVersion: 2
-        x: 270
-        y: 255
-        width: 18
-        height: 46
+        x: 480
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b5c19e6d30e313b40800000000000000
+      spriteID: 58b019939676c7d42b251b30070102c1
       internalID: 5418180012914842715
       vertices: []
       indices: 
@@ -635,64 +525,20 @@ TextureImporter:
       name: Male Skin1_17
       rect:
         serializedVersion: 2
-        x: 347
-        y: 255
-        width: 26
-        height: 46
+        x: 560
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3220bb287b985d4c0800000000000000
+      spriteID: 8a2fe155dd4555b4c95a405cfb0988d8
       internalID: -4263350050970992093
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Male Skin1_18
-      rect:
-        serializedVersion: 2
-        x: 429
-        y: 255
-        width: 19
-        height: 45
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0b05907fbe0107a20800000000000000
-      internalID: 3057962752632508592
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Male Skin1_19
-      rect:
-        serializedVersion: 2
-        x: 510
-        y: 255
-        width: 20
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1d4d1203f60a62d60800000000000000
-      internalID: 7865150198658487505
       vertices: []
       indices: 
       edges: []
@@ -701,19 +547,19 @@ TextureImporter:
       name: Male Skin1_20
       rect:
         serializedVersion: 2
-        x: 589
+        x: 0
         y: 256
-        width: 22
-        height: 45
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: db39ae059f26b1250800000000000000
+      spriteID: df40f21957dfd854fbd591b5bbf3360d
       internalID: 5916431358425207741
       vertices: []
       indices: 
@@ -723,19 +569,19 @@ TextureImporter:
       name: Male Skin1_21
       rect:
         serializedVersion: 2
-        x: 29
-        y: 192
-        width: 21
-        height: 48
+        x: 80
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a5349ad1c73534430800000000000000
+      spriteID: c68eec91e3413524b90421a46cae11ae
       internalID: 3765945505950548826
       vertices: []
       indices: 
@@ -745,19 +591,19 @@ TextureImporter:
       name: Male Skin1_22
       rect:
         serializedVersion: 2
-        x: 109
-        y: 192
-        width: 21
-        height: 48
+        x: 160
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d316df1e9f8f4ef50800000000000000
+      spriteID: 27a4b903a139beb4ba8f058a3a99608d
       internalID: 6909921480415207741
       vertices: []
       indices: 
@@ -767,19 +613,19 @@ TextureImporter:
       name: Male Skin1_23
       rect:
         serializedVersion: 2
-        x: 189
-        y: 192
-        width: 21
-        height: 48
+        x: 240
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5662fcf4aa99b4590800000000000000
+      spriteID: ec9a6e968e323d547b7b96591029ff38
       internalID: -7688882982042524059
       vertices: []
       indices: 
@@ -789,19 +635,19 @@ TextureImporter:
       name: Male Skin1_24
       rect:
         serializedVersion: 2
-        x: 269
-        y: 192
-        width: 21
-        height: 48
+        x: 320
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 18b365de1eb104dd0800000000000000
+      spriteID: a5048cecc698f1e4e999bf1bed75476d
       internalID: -2503970735654552703
       vertices: []
       indices: 
@@ -811,19 +657,19 @@ TextureImporter:
       name: Male Skin1_25
       rect:
         serializedVersion: 2
-        x: 28
-        y: 128
-        width: 24
-        height: 48
+        x: 400
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 26a6a63aa0d4233b0800000000000000
+      spriteID: 0e070ecbf781d8c4e9c311fadae1811f
       internalID: -5534276283998246302
       vertices: []
       indices: 
@@ -833,19 +679,19 @@ TextureImporter:
       name: Male Skin1_26
       rect:
         serializedVersion: 2
-        x: 108
-        y: 128
-        width: 24
-        height: 48
+        x: 480
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2410e2e135acecaf0800000000000000
+      spriteID: 7e20fc8d59b0e0e45869bb6fa799bd8b
       internalID: -374139260687744702
       vertices: []
       indices: 
@@ -855,64 +701,20 @@ TextureImporter:
       name: Male Skin1_27
       rect:
         serializedVersion: 2
-        x: 188
-        y: 128
-        width: 24
-        height: 48
+        x: 560
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2ebb9aac194d65a40800000000000000
+      spriteID: a142ea54906fb3445bc70481e948cdda
       internalID: 5356702529439251426
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Male Skin1_28
-      rect:
-        serializedVersion: 2
-        x: 268
-        y: 128
-        width: 24
-        height: 48
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f8d5b01c3a34f5e50800000000000000
-      internalID: 6800228332950216079
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Male Skin1_29
-      rect:
-        serializedVersion: 2
-        x: 30
-        y: 63
-        width: 19
-        height: 45
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8c0850f7cda95e600800000000000000
-      internalID: 496973605708857544
       vertices: []
       indices: 
       edges: []
@@ -921,19 +723,19 @@ TextureImporter:
       name: Male Skin1_30
       rect:
         serializedVersion: 2
-        x: 108
-        y: 63
-        width: 26
-        height: 45
+        x: 0
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5959ecfd9eb6f4c40800000000000000
+      spriteID: 57bbefabe7010134db580ea27c4b2cb6
       internalID: 5498732322269074837
       vertices: []
       indices: 
@@ -943,19 +745,19 @@ TextureImporter:
       name: Male Skin1_31
       rect:
         serializedVersion: 2
-        x: 190
-        y: 63
-        width: 28
-        height: 46
+        x: 80
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ab8b2f6b4eb00f920800000000000000
+      spriteID: d0545e4f3bcd1a94fa799ada6c1be20f
       internalID: 3021928426915412154
       vertices: []
       indices: 
@@ -965,19 +767,19 @@ TextureImporter:
       name: Male Skin1_32
       rect:
         serializedVersion: 2
-        x: 270
-        y: 63
-        width: 29
-        height: 46
+        x: 160
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b1a31e7f7bc2fc750800000000000000
+      spriteID: 5c71cfe1a19813b43b0efe5f24eafeea
       internalID: 6327325170128206363
       vertices: []
       indices: 
@@ -987,152 +789,20 @@ TextureImporter:
       name: Male Skin1_33
       rect:
         serializedVersion: 2
-        x: 346
-        y: 63
-        width: 23
-        height: 43
+        x: 240
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 653cc4bf0dcbc80a0800000000000000
+      spriteID: 577b2ff0a8770554f9c155ad4104257a
       internalID: -6877914925146258602
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Male Skin1_34
-      rect:
-        serializedVersion: 2
-        x: 430
-        y: 63
-        width: 19
-        height: 45
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 62b5b44504a23b9d0800000000000000
-      internalID: -2759815690867483866
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Male Skin1_35
-      rect:
-        serializedVersion: 2
-        x: 30
-        y: 0
-        width: 19
-        height: 44
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f088c2d2895b79190800000000000000
-      internalID: -7955690551529142257
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Male Skin1_36
-      rect:
-        serializedVersion: 2
-        x: 108
-        y: 0
-        width: 20
-        height: 42
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3ff051e379a9114f0800000000000000
-      internalID: -859736079478747149
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Male Skin1_37
-      rect:
-        serializedVersion: 2
-        x: 184
-        y: 0
-        width: 24
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7e61f3a8b6539a120800000000000000
-      internalID: 2425528610312885991
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Male Skin1_38
-      rect:
-        serializedVersion: 2
-        x: 264
-        y: 0
-        width: 24
-        height: 36
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8edf129ddf7653800800000000000000
-      internalID: 591493266036358632
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Male Skin1_39
-      rect:
-        serializedVersion: 2
-        x: 344
-        y: 0
-        width: 24
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a994d733b3c15fe80800000000000000
-      internalID: -8145573310437176934
       vertices: []
       indices: 
       edges: []
@@ -1141,19 +811,19 @@ TextureImporter:
       name: Male Skin1_40
       rect:
         serializedVersion: 2
-        x: 423
-        y: 0
-        width: 25
-        height: 36
+        x: 0
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ceffd1586abaaa1b0800000000000000
+      spriteID: d74ae82b9b9318145901b38c38f0df2d
       internalID: -5644510451269238804
       vertices: []
       indices: 
@@ -1163,19 +833,19 @@ TextureImporter:
       name: Male Skin1_41
       rect:
         serializedVersion: 2
-        x: 500
-        y: 0
-        width: 28
-        height: 36
+        x: 80
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6aba32a46123ad2f0800000000000000
+      spriteID: 24c45b76e6bb27c438df133d455b23fa
       internalID: -947389700293547098
       vertices: []
       indices: 
@@ -1185,19 +855,19 @@ TextureImporter:
       name: Male Skin1_42
       rect:
         serializedVersion: 2
-        x: 562
-        y: 0
-        width: 48
-        height: 21
+        x: 160
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 43b87eb9bbca1b110800000000000000
+      spriteID: c386a2af4603a49488b7d42949091f3b
       internalID: 1274990091297065780
       vertices: []
       indices: 
@@ -1207,42 +877,372 @@ TextureImporter:
       name: Male Skin1_43
       rect:
         serializedVersion: 2
-        x: 642
-        y: 0
-        width: 48
-        height: 9
+        x: 240
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5185944d462620850800000000000000
+      spriteID: ca545811357c49948ab16023a62394b8
       internalID: 6341739410488907797
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Male Skin1_44
+      name: Male Skin1_50
       rect:
         serializedVersion: 2
-        x: 722
-        y: 0
-        width: 48
-        height: 10
+        x: 0
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3995851f66e08b2d0800000000000000
-      internalID: -3262842094731372141
+      spriteID: dc7662871e69c6b42bffb9f6f5a07710
+      internalID: -1045200563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Skin1_51
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56c5ad86a5755a84885cd5d2c1130bbd
+      internalID: 198796759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Skin1_52
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5144f58f40917a4a856dc09e261e763
+      internalID: -284783993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Skin1_53
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9df1f24fbf803e48b4a5b1f85281d58
+      internalID: -607600026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Skin1_54
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6321d6af5a059fd46bcb373179614858
+      internalID: 1741606466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Skin1_55
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7514685bdd62c3a4da603ee1c4769412
+      internalID: -498954181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Skin1_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf724d2036f185c49997f07e2abb1f54
+      internalID: -238423661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Skin1_61
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35df85f065697a646aba6c5f3b9f448f
+      internalID: 887136764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Skin1_62
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9db2a6afef7782c42abe222afd9af29f
+      internalID: -1408091098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Skin1_63
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c598d6018df71624bb9f0d2a0e3d94f3
+      internalID: -937872717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Skin1_64
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67a1a60d9d9990b4c9e829c946d08911
+      internalID: -2032624545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Skin1_65
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2897263a3afc3e244a1944b412496161
+      internalID: -1967178900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Skin1_66
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 552d18c5d9ad5ed4f980ab3f865cae99
+      internalID: -1841001841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Skin1_67
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2b9f887f9a0e5a439beb572cd4f7941
+      internalID: -809189224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Skin1_68
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c8aa197342f5984babe9718facac9e0
+      internalID: 1902504821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Skin1_69
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5959ea0b31ff7a54b9e8adbe53d84107
+      internalID: 1549686072
       vertices: []
       indices: 
       edges: []
@@ -1251,7 +1251,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 3b2346cf30d3611439a502292c8feffa
     internalID: 0
     vertices: []
     indices: 
@@ -1271,8 +1271,6 @@ TextureImporter:
       Male Skin1_15: -4079671318464235242
       Male Skin1_16: 5418180012914842715
       Male Skin1_17: -4263350050970992093
-      Male Skin1_18: 3057962752632508592
-      Male Skin1_19: 7865150198658487505
       Male Skin1_2: -4588474504879196410
       Male Skin1_20: 5916431358425207741
       Male Skin1_21: 3765945505950548826
@@ -1282,30 +1280,32 @@ TextureImporter:
       Male Skin1_25: -5534276283998246302
       Male Skin1_26: -374139260687744702
       Male Skin1_27: 5356702529439251426
-      Male Skin1_28: 6800228332950216079
-      Male Skin1_29: 496973605708857544
       Male Skin1_3: -2225368926306835539
       Male Skin1_30: 5498732322269074837
       Male Skin1_31: 3021928426915412154
       Male Skin1_32: 6327325170128206363
       Male Skin1_33: -6877914925146258602
-      Male Skin1_34: -2759815690867483866
-      Male Skin1_35: -7955690551529142257
-      Male Skin1_36: -859736079478747149
-      Male Skin1_37: 2425528610312885991
-      Male Skin1_38: 591493266036358632
-      Male Skin1_39: -8145573310437176934
       Male Skin1_4: -7988389430787879384
       Male Skin1_40: -5644510451269238804
       Male Skin1_41: -947389700293547098
       Male Skin1_42: 1274990091297065780
       Male Skin1_43: 6341739410488907797
-      Male Skin1_44: -3262842094731372141
-      Male Skin1_5: 2011627249879399062
-      Male Skin1_6: -3215622208745241492
-      Male Skin1_7: 7259570529253812783
-      Male Skin1_8: -5036074994057924425
-      Male Skin1_9: 8746612677982211412
+      Male Skin1_50: -1045200563
+      Male Skin1_51: 198796759
+      Male Skin1_52: -284783993
+      Male Skin1_53: -607600026
+      Male Skin1_54: 1741606466
+      Male Skin1_55: -498954181
+      Male Skin1_60: -238423661
+      Male Skin1_61: 887136764
+      Male Skin1_62: -1408091098
+      Male Skin1_63: -937872717
+      Male Skin1_64: -2032624545
+      Male Skin1_65: -1967178900
+      Male Skin1_66: -1841001841
+      Male Skin1_67: -809189224
+      Male Skin1_68: 1902504821
+      Male Skin1_69: 1549686072
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

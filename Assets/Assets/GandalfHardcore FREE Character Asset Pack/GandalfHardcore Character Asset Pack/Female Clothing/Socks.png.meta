@@ -223,7 +223,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -237,7 +237,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -258,10 +258,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -315,19 +315,19 @@ TextureImporter:
       name: Socks_0
       rect:
         serializedVersion: 2
-        x: 33
-        y: 383
-        width: 8
-        height: 9
+        x: 0
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ab49423ccbd2294e0800000000000000
+      spriteID: fb5f2d4ea0449754581de227ba21b3f3
       internalID: -1976466997711170374
       vertices: []
       indices: 
@@ -337,19 +337,19 @@ TextureImporter:
       name: Socks_1
       rect:
         serializedVersion: 2
-        x: 40
-        y: 383
-        width: 8
-        height: 9
+        x: 80
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7358fbd13ecae1ef0800000000000000
+      spriteID: 1aa7b5d4c341dc84597720aef4e5e461
       internalID: -135480847317891785
       vertices: []
       indices: 
@@ -359,19 +359,19 @@ TextureImporter:
       name: Socks_2
       rect:
         serializedVersion: 2
-        x: 113
-        y: 383
-        width: 8
-        height: 9
+        x: 160
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6f41e60f400d722c0800000000000000
+      spriteID: eac81f8f06f244048b2171c31f2bb734
       internalID: -4456364586627623690
       vertices: []
       indices: 
@@ -381,19 +381,19 @@ TextureImporter:
       name: Socks_3
       rect:
         serializedVersion: 2
-        x: 120
-        y: 383
-        width: 8
-        height: 9
+        x: 240
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f384d66eb1f468730800000000000000
+      spriteID: 80292e6a1ef5f664ebb1e636b615d3b8
       internalID: 4000972300213897279
       vertices: []
       indices: 
@@ -403,130 +403,20 @@ TextureImporter:
       name: Socks_4
       rect:
         serializedVersion: 2
-        x: 193
-        y: 383
-        width: 8
-        height: 9
+        x: 320
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4223d4cb146f15050800000000000000
+      spriteID: 401681f72a524df4aaa51faa44ab0042
       internalID: 5787677758340280868
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Socks_5
-      rect:
-        serializedVersion: 2
-        x: 200
-        y: 383
-        width: 8
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5c6471715f960ba30800000000000000
-      internalID: 4228996551476201157
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Socks_6
-      rect:
-        serializedVersion: 2
-        x: 273
-        y: 383
-        width: 8
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: be0a687c63ae1a210800000000000000
-      internalID: 1342611684929741035
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Socks_7
-      rect:
-        serializedVersion: 2
-        x: 280
-        y: 383
-        width: 8
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cdf4058431b4fae70800000000000000
-      internalID: 9128597515892969436
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Socks_8
-      rect:
-        serializedVersion: 2
-        x: 353
-        y: 383
-        width: 8
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 218f89cde45e90ea0800000000000000
-      internalID: -5905937309448472558
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Socks_9
-      rect:
-        serializedVersion: 2
-        x: 360
-        y: 383
-        width: 8
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9bdbdea929f4bb250800000000000000
-      internalID: 5961446022838074809
       vertices: []
       indices: 
       edges: []
@@ -535,19 +425,19 @@ TextureImporter:
       name: Socks_10
       rect:
         serializedVersion: 2
-        x: 33
-        y: 322
-        width: 8
-        height: 8
+        x: 0
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b47b6d40df1c2c560800000000000000
+      spriteID: 1ff00cfcfab9b71448f5f461556439d9
       internalID: 7332636435764655947
       vertices: []
       indices: 
@@ -557,19 +447,19 @@ TextureImporter:
       name: Socks_11
       rect:
         serializedVersion: 2
-        x: 40
-        y: 319
-        width: 9
-        height: 9
+        x: 80
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 68a2ef269de683b20800000000000000
+      spriteID: 0190acf5e44ff4546a95476704fa9adf
       internalID: 3114361022274480774
       vertices: []
       indices: 
@@ -579,19 +469,19 @@ TextureImporter:
       name: Socks_12
       rect:
         serializedVersion: 2
-        x: 109
-        y: 319
-        width: 9
-        height: 9
+        x: 160
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 67ee1ec8e1a55abf0800000000000000
+      spriteID: 7018471e24264bb4c94ca41500f8220d
       internalID: -313745511773245834
       vertices: []
       indices: 
@@ -601,19 +491,19 @@ TextureImporter:
       name: Socks_13
       rect:
         serializedVersion: 2
-        x: 121
-        y: 319
-        width: 9
-        height: 9
+        x: 240
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f48eb8eb908962470800000000000000
+      spriteID: 606ec482ee49fd34cb4027fbc2c95403
       internalID: 8369544125133613135
       vertices: []
       indices: 
@@ -623,19 +513,19 @@ TextureImporter:
       name: Socks_14
       rect:
         serializedVersion: 2
-        x: 195
-        y: 319
-        width: 6
-        height: 9
+        x: 320
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0c751fe9d71d01050800000000000000
+      spriteID: 2e8a9a2c5d3c1694e8a5dc079cb3d3d3
       internalID: 5769341460129339328
       vertices: []
       indices: 
@@ -645,19 +535,19 @@ TextureImporter:
       name: Socks_15
       rect:
         serializedVersion: 2
-        x: 200
-        y: 323
-        width: 10
-        height: 8
+        x: 400
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3e57bd70653469790800000000000000
+      spriteID: 5ad1425f411b5934295b39e4c00a2e54
       internalID: -7523752090697763357
       vertices: []
       indices: 
@@ -667,19 +557,19 @@ TextureImporter:
       name: Socks_16
       rect:
         serializedVersion: 2
-        x: 277
-        y: 319
-        width: 9
-        height: 13
+        x: 480
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 56bc77d19f52366c0800000000000000
+      spriteID: 57bf2203bf7451344ae0d96d4a66fa93
       internalID: -4151432679633990811
       vertices: []
       indices: 
@@ -689,64 +579,20 @@ TextureImporter:
       name: Socks_17
       rect:
         serializedVersion: 2
-        x: 351
-        y: 319
-        width: 9
-        height: 9
+        x: 560
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4f5d31cbb37373720800000000000000
+      spriteID: 2fb49d75d564e1348983d16676d66f53
       internalID: 2825788020896290292
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Socks_18
-      rect:
-        serializedVersion: 2
-        x: 361
-        y: 319
-        width: 8
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 04717f3e5471b6880800000000000000
-      internalID: -8616767873098508480
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Socks_19
-      rect:
-        serializedVersion: 2
-        x: 434
-        y: 319
-        width: 9
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 66fd20fdf333b2c80800000000000000
-      internalID: -8346521134983618714
       vertices: []
       indices: 
       edges: []
@@ -755,19 +601,19 @@ TextureImporter:
       name: Socks_20
       rect:
         serializedVersion: 2
-        x: 442
-        y: 324
-        width: 10
-        height: 7
+        x: 0
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fa65c632f97344c90800000000000000
+      spriteID: 43cfc4a7dc8911743b64008596b873eb
       internalID: -7186557948742838609
       vertices: []
       indices: 
@@ -777,19 +623,19 @@ TextureImporter:
       name: Socks_21
       rect:
         serializedVersion: 2
-        x: 518
-        y: 319
-        width: 11
-        height: 10
+        x: 80
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a269f0f783d7a72a0800000000000000
+      spriteID: 8abe50e92d04a2145bca04f8ec00ad27
       internalID: -6738936210803157462
       vertices: []
       indices: 
@@ -799,19 +645,19 @@ TextureImporter:
       name: Socks_22
       rect:
         serializedVersion: 2
-        x: 599
-        y: 319
-        width: 8
-        height: 9
+        x: 160
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6dcf41d17ae35c730800000000000000
+      spriteID: 00cc953b3ec4c4f47afd4c88de798a51
       internalID: 4018687129966410966
       vertices: []
       indices: 
@@ -821,19 +667,19 @@ TextureImporter:
       name: Socks_23
       rect:
         serializedVersion: 2
-        x: 33
-        y: 259
-        width: 8
-        height: 8
+        x: 240
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4d67e3162c04f45a0800000000000000
+      spriteID: 0cabd6b4a32193f418e5e88522fb1072
       internalID: -6534933330691983660
       vertices: []
       indices: 
@@ -843,19 +689,19 @@ TextureImporter:
       name: Socks_24
       rect:
         serializedVersion: 2
-        x: 41
-        y: 255
-        width: 9
-        height: 9
+        x: 320
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 85a187de591f3b7d0800000000000000
+      spriteID: a70b6c57d535e034ea5cd02cb6bea263
       internalID: -2903711708487345576
       vertices: []
       indices: 
@@ -865,19 +711,19 @@ TextureImporter:
       name: Socks_25
       rect:
         serializedVersion: 2
-        x: 109
-        y: 255
-        width: 9
-        height: 9
+        x: 400
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7100f7f99537b0650800000000000000
+      spriteID: ef09f7d098346bf4cb96f6386a468dd4
       internalID: 6200176140770803735
       vertices: []
       indices: 
@@ -887,19 +733,19 @@ TextureImporter:
       name: Socks_26
       rect:
         serializedVersion: 2
-        x: 122
-        y: 258
-        width: 9
-        height: 8
+        x: 480
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1ea17939fd8d85920800000000000000
+      spriteID: 9f0f25481c613da4ebc27de5af44321e
       internalID: 2979369608271043297
       vertices: []
       indices: 
@@ -909,64 +755,20 @@ TextureImporter:
       name: Socks_27
       rect:
         serializedVersion: 2
-        x: 195
-        y: 255
-        width: 6
-        height: 9
+        x: 560
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b91eedef705ec9b20800000000000000
+      spriteID: 5f761f93da6888249a360ecd2580f430
       internalID: 3142638462501314971
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Socks_28
-      rect:
-        serializedVersion: 2
-        x: 200
-        y: 259
-        width: 10
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: be5ee87281fd7d0c0800000000000000
-      internalID: -4550923603598711317
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Socks_29
-      rect:
-        serializedVersion: 2
-        x: 277
-        y: 255
-        width: 9
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 12dabde385e094110800000000000000
-      internalID: 1245542544119147809
       vertices: []
       indices: 
       edges: []
@@ -975,19 +777,19 @@ TextureImporter:
       name: Socks_30
       rect:
         serializedVersion: 2
-        x: 350
-        y: 259
-        width: 9
-        height: 11
+        x: 0
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 35a797fb937211850800000000000000
+      spriteID: e0cc1c3762341fa429bf824c39764d60
       internalID: 6345896478920768083
       vertices: []
       indices: 
@@ -997,19 +799,19 @@ TextureImporter:
       name: Socks_31
       rect:
         serializedVersion: 2
-        x: 363
-        y: 255
-        width: 7
-        height: 9
+        x: 80
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bd6f6866b78de8a50800000000000000
+      spriteID: 75f8b7492e2f97b45ac18e632af06cb0
       internalID: 6525390934619125467
       vertices: []
       indices: 
@@ -1019,19 +821,19 @@ TextureImporter:
       name: Socks_32
       rect:
         serializedVersion: 2
-        x: 434
-        y: 255
-        width: 9
-        height: 9
+        x: 160
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 45b863dd556b07c00800000000000000
+      spriteID: 31f6e78a5eb933749978238141a359ab
       internalID: 896416805746543444
       vertices: []
       indices: 
@@ -1041,152 +843,20 @@ TextureImporter:
       name: Socks_33
       rect:
         serializedVersion: 2
-        x: 442
-        y: 260
-        width: 10
-        height: 7
+        x: 240
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4c3506ebe09866c50800000000000000
+      spriteID: 6644d7ef5a96e724692bfac73f0e33af
       internalID: 6658159795530388420
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Socks_34
-      rect:
-        serializedVersion: 2
-        x: 518
-        y: 255
-        width: 11
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0da2eb9c015fa8c90800000000000000
-      internalID: -7166646404553758000
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Socks_35
-      rect:
-        serializedVersion: 2
-        x: 519
-        y: 0
-        width: 250
-        height: 264
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4a50cb31cf64bac30800000000000000
-      internalID: 4371665911769990564
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Socks_36
-      rect:
-        serializedVersion: 2
-        x: 35
-        y: 195
-        width: 12
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 87d0e2c2f78863f30800000000000000
-      internalID: 4554978152915275128
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Socks_37
-      rect:
-        serializedVersion: 2
-        x: 115
-        y: 195
-        width: 12
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c8ac81ff78c332380800000000000000
-      internalID: -8997281075758052724
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Socks_38
-      rect:
-        serializedVersion: 2
-        x: 195
-        y: 195
-        width: 12
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f18ba3f677bf57960800000000000000
-      internalID: 7599256436643379231
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Socks_39
-      rect:
-        serializedVersion: 2
-        x: 275
-        y: 195
-        width: 12
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f321cab388b56d6f0800000000000000
-      internalID: -660239654688386497
       vertices: []
       indices: 
       edges: []
@@ -1195,19 +865,19 @@ TextureImporter:
       name: Socks_40
       rect:
         serializedVersion: 2
-        x: 27
+        x: 0
         y: 128
-        width: 8
-        height: 12
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 796a02bf75b655b90800000000000000
+      spriteID: 0fffcc815875dbe4d83dfa6733d10a1e
       internalID: -7253773599190767977
       vertices: []
       indices: 
@@ -1217,19 +887,19 @@ TextureImporter:
       name: Socks_41
       rect:
         serializedVersion: 2
-        x: 39
-        y: 136
-        width: 6
-        height: 8
+        x: 80
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f9fec17331c8c4460800000000000000
+      spriteID: 15d3422d4aabcb849b560054784a9b0e
       internalID: 7227305516179713951
       vertices: []
       indices: 
@@ -1239,19 +909,19 @@ TextureImporter:
       name: Socks_42
       rect:
         serializedVersion: 2
-        x: 107
+        x: 160
         y: 128
-        width: 8
-        height: 12
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c6160cbfef4e5e1b0800000000000000
+      spriteID: 513614006cdd0c64087d3c268cdc3d64
       internalID: -5627840375533051540
       vertices: []
       indices: 
@@ -1261,152 +931,20 @@ TextureImporter:
       name: Socks_43
       rect:
         serializedVersion: 2
-        x: 119
-        y: 136
-        width: 6
-        height: 8
+        x: 240
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2e6968aa8524249d0800000000000000
+      spriteID: 8d00142c0ae124b4ca365e2acb1e8202
       internalID: -2791595870430783774
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Socks_44
-      rect:
-        serializedVersion: 2
-        x: 187
-        y: 128
-        width: 8
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 32970643ca53b4e30800000000000000
-      internalID: 4488740467334215971
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Socks_45
-      rect:
-        serializedVersion: 2
-        x: 199
-        y: 136
-        width: 6
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c6888d902af36b6c0800000000000000
-      internalID: -4128042043256043412
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Socks_46
-      rect:
-        serializedVersion: 2
-        x: 267
-        y: 128
-        width: 8
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 34f6dec4935dbc450800000000000000
-      internalID: 6110211761538690883
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Socks_47
-      rect:
-        serializedVersion: 2
-        x: 279
-        y: 136
-        width: 6
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bd2ccfdf0dbb47830800000000000000
-      internalID: 4068082869711192795
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Socks_48
-      rect:
-        serializedVersion: 2
-        x: 33
-        y: 63
-        width: 8
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ecd2d7fc940fa41d0800000000000000
-      internalID: -3365613571701658162
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Socks_49
-      rect:
-        serializedVersion: 2
-        x: 40
-        y: 63
-        width: 8
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c3ab2e2b20621ab60800000000000000
-      internalID: 7755521826341698108
       vertices: []
       indices: 
       edges: []
@@ -1415,19 +953,19 @@ TextureImporter:
       name: Socks_50
       rect:
         serializedVersion: 2
-        x: 113
-        y: 63
-        width: 8
-        height: 9
+        x: 0
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0d4bff6db6956a470800000000000000
+      spriteID: d04e8aa317a505f4f8c48e908ccbedcc
       internalID: 8405504074237064400
       vertices: []
       indices: 
@@ -1437,19 +975,19 @@ TextureImporter:
       name: Socks_51
       rect:
         serializedVersion: 2
-        x: 121
-        y: 63
-        width: 8
-        height: 9
+        x: 80
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b27ec74dca3a1a680800000000000000
+      spriteID: 09701d113bbd4314f9f4cf9f21646250
       internalID: -8745529038682134741
       vertices: []
       indices: 
@@ -1459,19 +997,19 @@ TextureImporter:
       name: Socks_52
       rect:
         serializedVersion: 2
-        x: 193
-        y: 63
-        width: 8
-        height: 9
+        x: 160
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2e1d0721f97b32210800000000000000
+      spriteID: 5164ef30b7e3a3047a51e8be3a3d7e3a
       internalID: 1307090210704642530
       vertices: []
       indices: 
@@ -1481,19 +1019,19 @@ TextureImporter:
       name: Socks_53
       rect:
         serializedVersion: 2
-        x: 200
-        y: 0
-        width: 12
-        height: 72
+        x: 240
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 22b47717089cf6850800000000000000
+      spriteID: 073e42cee9e2a7048a3d3ecb1d9d0a66
       internalID: 6372533551249181474
       vertices: []
       indices: 
@@ -1503,19 +1041,19 @@ TextureImporter:
       name: Socks_54
       rect:
         serializedVersion: 2
-        x: 273
-        y: 63
-        width: 8
-        height: 9
+        x: 320
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: cf42e3382f1876600800000000000000
+      spriteID: 8bca02e939072944ba5ab63991d67893
       internalID: 461480365412721916
       vertices: []
       indices: 
@@ -1525,108 +1063,20 @@ TextureImporter:
       name: Socks_55
       rect:
         serializedVersion: 2
-        x: 280
-        y: 0
-        width: 12
-        height: 72
+        x: 400
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 377153a35bfa51bf0800000000000000
+      spriteID: 14f1114b6270765488de4e08decf26f0
       internalID: -354183802778216589
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Socks_56
-      rect:
-        serializedVersion: 2
-        x: 353
-        y: 63
-        width: 8
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 17351f8bfeec494c0800000000000000
-      internalID: -4281569816727170191
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Socks_57
-      rect:
-        serializedVersion: 2
-        x: 360
-        y: 0
-        width: 11
-        height: 72
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3ed08aaf6f74950d0800000000000000
-      internalID: -3433634114800448029
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Socks_58
-      rect:
-        serializedVersion: 2
-        x: 433
-        y: 0
-        width: 17
-        height: 72
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b0b9eda7527f23150800000000000000
-      internalID: 5851010606254955275
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Socks_59
-      rect:
-        serializedVersion: 2
-        x: 441
-        y: 63
-        width: 9
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e6a0aadbc0cbf26f0800000000000000
-      internalID: -707139853566211474
       vertices: []
       indices: 
       edges: []
@@ -1635,19 +1085,19 @@ TextureImporter:
       name: Socks_60
       rect:
         serializedVersion: 2
-        x: 33
+        x: 0
         y: 0
-        width: 8
-        height: 8
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fbc2adb0690122f00800000000000000
+      spriteID: 85f27271159dd944e9786aa430119aa1
       internalID: 1090452296407067839
       vertices: []
       indices: 
@@ -1657,19 +1107,19 @@ TextureImporter:
       name: Socks_61
       rect:
         serializedVersion: 2
-        x: 40
+        x: 80
         y: 0
-        width: 8
-        height: 8
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b3570607841cacbb0800000000000000
+      spriteID: f9b2890c810303348945b4028dc9fc01
       internalID: -4914903526454299333
       vertices: []
       indices: 
@@ -1679,20 +1129,174 @@ TextureImporter:
       name: Socks_62
       rect:
         serializedVersion: 2
-        x: 113
+        x: 160
         y: 0
-        width: 16
-        height: 6
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 78115304b33c354a0800000000000000
+      spriteID: 946f47c67c9ebbd4f9ba631ac8e23575
       internalID: -6605721569174679161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Socks_63
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 615039f4f96216742bf56b3f03ef0554
+      internalID: 1479194627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Socks_64
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39ec5d962fd37304496ed606eda935f1
+      internalID: 701449743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Socks_65
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fe2cdcfdec70644597899d6d0b3dfb4
+      internalID: -1072267215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Socks_66
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e387e872ddc322e4fb34cc8ae70dab9e
+      internalID: -22812418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Socks_67
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd38db3d3007ab34ba541fef47dec87f
+      internalID: -1439282421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Socks_68
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a22fe98333d69934ba6a281362bf0beb
+      internalID: 292481112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Socks_69
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c7d14f27142b2e4d97a6cae960076ad
+      internalID: 1704200845
       vertices: []
       indices: 
       edges: []
@@ -1701,7 +1305,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 0fb17913a256c6348afed6505a14941d
     internalID: 0
     vertices: []
     indices: 
@@ -1721,8 +1325,6 @@ TextureImporter:
       Socks_15: -7523752090697763357
       Socks_16: -4151432679633990811
       Socks_17: 2825788020896290292
-      Socks_18: -8616767873098508480
-      Socks_19: -8346521134983618714
       Socks_2: -4456364586627623690
       Socks_20: -7186557948742838609
       Socks_21: -6738936210803157462
@@ -1732,48 +1334,32 @@ TextureImporter:
       Socks_25: 6200176140770803735
       Socks_26: 2979369608271043297
       Socks_27: 3142638462501314971
-      Socks_28: -4550923603598711317
-      Socks_29: 1245542544119147809
       Socks_3: 4000972300213897279
       Socks_30: 6345896478920768083
       Socks_31: 6525390934619125467
       Socks_32: 896416805746543444
       Socks_33: 6658159795530388420
-      Socks_34: -7166646404553758000
-      Socks_35: 4371665911769990564
-      Socks_36: 4554978152915275128
-      Socks_37: -8997281075758052724
-      Socks_38: 7599256436643379231
-      Socks_39: -660239654688386497
       Socks_4: 5787677758340280868
       Socks_40: -7253773599190767977
       Socks_41: 7227305516179713951
       Socks_42: -5627840375533051540
       Socks_43: -2791595870430783774
-      Socks_44: 4488740467334215971
-      Socks_45: -4128042043256043412
-      Socks_46: 6110211761538690883
-      Socks_47: 4068082869711192795
-      Socks_48: -3365613571701658162
-      Socks_49: 7755521826341698108
-      Socks_5: 4228996551476201157
       Socks_50: 8405504074237064400
       Socks_51: -8745529038682134741
       Socks_52: 1307090210704642530
       Socks_53: 6372533551249181474
       Socks_54: 461480365412721916
       Socks_55: -354183802778216589
-      Socks_56: -4281569816727170191
-      Socks_57: -3433634114800448029
-      Socks_58: 5851010606254955275
-      Socks_59: -707139853566211474
-      Socks_6: 1342611684929741035
       Socks_60: 1090452296407067839
       Socks_61: -4914903526454299333
       Socks_62: -6605721569174679161
-      Socks_7: 9128597515892969436
-      Socks_8: -5905937309448472558
-      Socks_9: 5961446022838074809
+      Socks_63: 1479194627
+      Socks_64: 701449743
+      Socks_65: -1072267215
+      Socks_66: -22812418
+      Socks_67: -1439282421
+      Socks_68: 292481112
+      Socks_69: 1704200845
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

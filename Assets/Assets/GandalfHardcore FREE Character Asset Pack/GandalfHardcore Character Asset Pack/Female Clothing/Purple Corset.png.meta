@@ -196,7 +196,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -210,7 +210,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -231,10 +231,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -288,19 +288,19 @@ TextureImporter:
       name: Purple Corset_0
       rect:
         serializedVersion: 2
-        x: 33
-        y: 398
-        width: 15
-        height: 15
+        x: 0
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 130abd2ffd8bda450800000000000000
+      spriteID: 19a4a6a611d47d44c897de009d94ba8e
       internalID: 6101736342148587569
       vertices: []
       indices: 
@@ -310,19 +310,19 @@ TextureImporter:
       name: Purple Corset_1
       rect:
         serializedVersion: 2
-        x: 113
-        y: 398
-        width: 15
-        height: 15
+        x: 80
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 24b4433cc1753bce0800000000000000
+      spriteID: 4a8b2728be379d4478e89d494df41db7
       internalID: -1390672078881666238
       vertices: []
       indices: 
@@ -332,19 +332,19 @@ TextureImporter:
       name: Purple Corset_2
       rect:
         serializedVersion: 2
-        x: 193
-        y: 398
-        width: 15
-        height: 16
+        x: 160
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 381764212508fcc50800000000000000
+      spriteID: 949ff1dd78ccf084cb98addbaf163ca4
       internalID: 6687705061650755971
       vertices: []
       indices: 
@@ -354,19 +354,19 @@ TextureImporter:
       name: Purple Corset_3
       rect:
         serializedVersion: 2
-        x: 273
-        y: 398
-        width: 15
-        height: 16
+        x: 240
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b7fdbb2a9fed0f2f0800000000000000
+      spriteID: 2a8ea864a3ddabb428ec9b514ba7c38c
       internalID: -941007158361989253
       vertices: []
       indices: 
@@ -376,130 +376,20 @@ TextureImporter:
       name: Purple Corset_4
       rect:
         serializedVersion: 2
-        x: 353
-        y: 398
-        width: 15
-        height: 16
+        x: 320
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: dc9f44d57f510a960800000000000000
+      spriteID: 8a35253731882f34daf58361fcb70a5e
       internalID: 7611107522422045133
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Corset_5
-      rect:
-        serializedVersion: 2
-        x: 33
-        y: 334
-        width: 15
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e67e595e8088a77a0800000000000000
-      internalID: -6378636350423963794
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Corset_6
-      rect:
-        serializedVersion: 2
-        x: 113
-        y: 334
-        width: 15
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0480ea6350c707660800000000000000
-      internalID: 7381536151094298688
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Corset_7
-      rect:
-        serializedVersion: 2
-        x: 193
-        y: 334
-        width: 16
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2fcae4ebd159fc0a0800000000000000
-      internalID: -6859099752482558734
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Corset_8
-      rect:
-        serializedVersion: 2
-        x: 273
-        y: 335
-        width: 16
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e0a70b6b452f53f10800000000000000
-      internalID: 2248970034597624334
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Corset_9
-      rect:
-        serializedVersion: 2
-        x: 353
-        y: 334
-        width: 17
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5d410165807978b90800000000000000
-      internalID: -7239651813915355947
       vertices: []
       indices: 
       edges: []
@@ -508,19 +398,19 @@ TextureImporter:
       name: Purple Corset_10
       rect:
         serializedVersion: 2
-        x: 433
-        y: 334
-        width: 16
-        height: 15
+        x: 0
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d0a372c7deb85cab0800000000000000
+      spriteID: 9dc9092264752c44d9a6c2c0198a3f51
       internalID: -4988427160136500723
       vertices: []
       indices: 
@@ -530,19 +420,19 @@ TextureImporter:
       name: Purple Corset_11
       rect:
         serializedVersion: 2
-        x: 513
-        y: 334
-        width: 16
-        height: 15
+        x: 80
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 64e5d28a1be87bd50800000000000000
+      spriteID: 39cff5b5cd0b01f41a2e477dabeaa514
       internalID: 6753023059947249222
       vertices: []
       indices: 
@@ -552,19 +442,19 @@ TextureImporter:
       name: Purple Corset_12
       rect:
         serializedVersion: 2
-        x: 593
-        y: 335
-        width: 16
-        height: 15
+        x: 160
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 56c8bc6e69e29b6c0800000000000000
+      spriteID: 1efbb942171a8f44d879ee89aed5297c
       internalID: -4127216357856277403
       vertices: []
       indices: 
@@ -574,19 +464,19 @@ TextureImporter:
       name: Purple Corset_13
       rect:
         serializedVersion: 2
-        x: 32
-        y: 278
-        width: 15
-        height: 8
+        x: 240
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4a5029ecc560793a0800000000000000
+      spriteID: b226bece785afe142a2cfea04dd7eb95
       internalID: -6658846528371554908
       vertices: []
       indices: 
@@ -596,19 +486,19 @@ TextureImporter:
       name: Purple Corset_14
       rect:
         serializedVersion: 2
-        x: 35
-        y: 271
-        width: 9
-        height: 7
+        x: 320
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f6dfab8d92b846c40800000000000000
+      spriteID: a4a8e5172931c0e4b9c4de69fdf8f050
       internalID: 5504677656399641967
       vertices: []
       indices: 
@@ -618,19 +508,19 @@ TextureImporter:
       name: Purple Corset_15
       rect:
         serializedVersion: 2
-        x: 112
-        y: 273
-        width: 15
-        height: 12
+        x: 400
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: cbeb4f5427a1faf80800000000000000
+      spriteID: 54df619a7f1bd654087277a597f45d39
       internalID: -8093220927259230532
       vertices: []
       indices: 
@@ -640,19 +530,19 @@ TextureImporter:
       name: Purple Corset_16
       rect:
         serializedVersion: 2
-        x: 192
-        y: 270
-        width: 16
-        height: 15
+        x: 480
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d4f6f947399a02560800000000000000
+      spriteID: 961e40cd9f789d84fb121deedf2a51ed
       internalID: 7287010647867354957
       vertices: []
       indices: 
@@ -662,64 +552,20 @@ TextureImporter:
       name: Purple Corset_17
       rect:
         serializedVersion: 2
-        x: 272
-        y: 271
-        width: 16
-        height: 15
+        x: 560
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fe75afd263836be40800000000000000
+      spriteID: 95dee1b09be4f024c834a6dd5be6f8e8
       internalID: 5671782586070489071
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Corset_18
-      rect:
-        serializedVersion: 2
-        x: 352
-        y: 271
-        width: 17
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d7799c209d5e280e0800000000000000
-      internalID: -2268998542023878787
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Corset_19
-      rect:
-        serializedVersion: 2
-        x: 432
-        y: 270
-        width: 16
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f62590d8d69c48240800000000000000
-      internalID: 4793177375783866991
       vertices: []
       indices: 
       edges: []
@@ -728,19 +574,19 @@ TextureImporter:
       name: Purple Corset_20
       rect:
         serializedVersion: 2
-        x: 512
-        y: 270
-        width: 16
-        height: 15
+        x: 0
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7f76c89ed888f0ed0800000000000000
+      spriteID: 93a8a36dfcdf8f04c80d78a7fe38bb7d
       internalID: -2445585929548830729
       vertices: []
       indices: 
@@ -750,19 +596,19 @@ TextureImporter:
       name: Purple Corset_21
       rect:
         serializedVersion: 2
-        x: 592
-        y: 272
-        width: 16
-        height: 14
+        x: 80
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9999f9109ba6a4740800000000000000
+      spriteID: c877620fdd366cc468d648c895e22c0c
       internalID: 5137035667798202777
       vertices: []
       indices: 
@@ -772,19 +618,19 @@ TextureImporter:
       name: Purple Corset_22
       rect:
         serializedVersion: 2
-        x: 32
-        y: 209
-        width: 15
-        height: 16
+        x: 160
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 313994c721a3d58f0800000000000000
+      spriteID: 7b3d959bba9f4eb4791487bfb17b1476
       internalID: -550219728400313581
       vertices: []
       indices: 
@@ -794,19 +640,19 @@ TextureImporter:
       name: Purple Corset_23
       rect:
         serializedVersion: 2
-        x: 112
-        y: 209
-        width: 15
-        height: 16
+        x: 240
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 606a9fe91ce797c50800000000000000
+      spriteID: 5e3e72aef718a374bbf593153ac524d5
       internalID: 6663496493732308486
       vertices: []
       indices: 
@@ -816,19 +662,19 @@ TextureImporter:
       name: Purple Corset_24
       rect:
         serializedVersion: 2
-        x: 192
-        y: 209
-        width: 15
-        height: 16
+        x: 320
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9f673adee6f237770800000000000000
+      spriteID: 4b632eea1e9b1c24fa8f2af12e8b9ea5
       internalID: 8607275466314970873
       vertices: []
       indices: 
@@ -838,19 +684,19 @@ TextureImporter:
       name: Purple Corset_25
       rect:
         serializedVersion: 2
-        x: 272
-        y: 209
-        width: 15
-        height: 16
+        x: 400
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3d97ed05b0053d5a0800000000000000
+      spriteID: dec38b088b7cbe14b8f537792e82f999
       internalID: -6497761827833873965
       vertices: []
       indices: 
@@ -860,19 +706,19 @@ TextureImporter:
       name: Purple Corset_26
       rect:
         serializedVersion: 2
-        x: 29
-        y: 157
-        width: 6
-        height: 7
+        x: 480
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d8fa4eeb434f87550800000000000000
+      spriteID: a009ac6edda6cfb4ab6313d456970d2b
       internalID: 6158940997807288205
       vertices: []
       indices: 
@@ -882,64 +728,20 @@ TextureImporter:
       name: Purple Corset_27
       rect:
         serializedVersion: 2
-        x: 31
-        y: 143
-        width: 16
-        height: 22
+        x: 560
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e844149fbc3948020800000000000000
+      spriteID: a0602d84841cd454882c2049924706f1
       internalID: 2343160210408948878
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Corset_28
-      rect:
-        serializedVersion: 2
-        x: 109
-        y: 157
-        width: 6
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8dfb3d62d53252400800000000000000
-      internalID: 298683833280348120
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Corset_29
-      rect:
-        serializedVersion: 2
-        x: 111
-        y: 143
-        width: 16
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4a7fe0c1c6543aa80800000000000000
-      internalID: -8456839344642132060
       vertices: []
       indices: 
       edges: []
@@ -948,19 +750,19 @@ TextureImporter:
       name: Purple Corset_30
       rect:
         serializedVersion: 2
-        x: 189
-        y: 157
-        width: 6
-        height: 7
+        x: 0
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9328fe40590897130800000000000000
+      spriteID: 10aab52919f675847805443c82b97c8e
       internalID: 3565021957561745977
       vertices: []
       indices: 
@@ -970,19 +772,19 @@ TextureImporter:
       name: Purple Corset_31
       rect:
         serializedVersion: 2
-        x: 191
-        y: 143
-        width: 16
-        height: 22
+        x: 80
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1863c065da47f83e0800000000000000
+      spriteID: 77713d31692d25b4da384430a3b8c3dd
       internalID: -2049291017608481151
       vertices: []
       indices: 
@@ -992,19 +794,19 @@ TextureImporter:
       name: Purple Corset_32
       rect:
         serializedVersion: 2
-        x: 269
-        y: 157
-        width: 6
-        height: 7
+        x: 160
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3db759e5ede921fe0800000000000000
+      spriteID: a73988b47c8fb1347a8a7eb40335a8a2
       internalID: -1219737871157199917
       vertices: []
       indices: 
@@ -1014,152 +816,20 @@ TextureImporter:
       name: Purple Corset_33
       rect:
         serializedVersion: 2
-        x: 271
-        y: 143
-        width: 16
-        height: 22
+        x: 240
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9de40ff99ceaab6b0800000000000000
+      spriteID: 0326edb435e11a94e8fccd51b412c6c4
       internalID: -5279715432143499559
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Corset_34
-      rect:
-        serializedVersion: 2
-        x: 33
-        y: 78
-        width: 15
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8d4477d6def16cf60800000000000000
-      internalID: 8054160088202953944
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Corset_35
-      rect:
-        serializedVersion: 2
-        x: 115
-        y: 78
-        width: 16
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 57241b4afc6be1900800000000000000
-      internalID: 657163598580236917
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Corset_36
-      rect:
-        serializedVersion: 2
-        x: 198
-        y: 79
-        width: 17
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c8bfb0a7354babb20800000000000000
-      internalID: 3151029159921974156
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Corset_37
-      rect:
-        serializedVersion: 2
-        x: 278
-        y: 79
-        width: 17
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: eb5dcbd9e33213b30800000000000000
-      internalID: 4265229073937913278
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Corset_38
-      rect:
-        serializedVersion: 2
-        x: 352
-        y: 78
-        width: 13
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0b380b36dc8f439f0800000000000000
-      internalID: -489492898452044880
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Corset_39
-      rect:
-        serializedVersion: 2
-        x: 432
-        y: 84
-        width: 13
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3636e4545b125ac30800000000000000
-      internalID: 4369936075868496739
       vertices: []
       indices: 
       edges: []
@@ -1168,19 +838,19 @@ TextureImporter:
       name: Purple Corset_40
       rect:
         serializedVersion: 2
-        x: 435
-        y: 78
-        width: 10
-        height: 7
+        x: 0
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f3c4b60292ec9cd60800000000000000
+      spriteID: d8bc13d298b75bb4397e1ddb7f5ed925
       internalID: 7911080896485870655
       vertices: []
       indices: 
@@ -1190,19 +860,19 @@ TextureImporter:
       name: Purple Corset_41
       rect:
         serializedVersion: 2
-        x: 33
-        y: 14
-        width: 15
-        height: 15
+        x: 80
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 759d1e5870238ebd0800000000000000
+      spriteID: 3077c5d895c53f54da8526fa91efcd56
       internalID: -2600773776914130601
       vertices: []
       indices: 
@@ -1212,19 +882,19 @@ TextureImporter:
       name: Purple Corset_42
       rect:
         serializedVersion: 2
-        x: 111
-        y: 12
-        width: 15
-        height: 15
+        x: 160
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 49ae09af324ead640800000000000000
+      spriteID: 7daff70d725ecb84f81553de3b8804bd
       internalID: 5105643970756668052
       vertices: []
       indices: 
@@ -1234,152 +904,20 @@ TextureImporter:
       name: Purple Corset_43
       rect:
         serializedVersion: 2
-        x: 188
-        y: 6
-        width: 16
-        height: 15
+        x: 240
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fe2899d5574e11940800000000000000
+      spriteID: c28c1643e09e7154d9cf9b653edb745c
       internalID: 5265240632105468655
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Corset_44
-      rect:
-        serializedVersion: 2
-        x: 268
-        y: 5
-        width: 15
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 84ce6cc6f7281e470800000000000000
-      internalID: 8422156261956971592
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Corset_45
-      rect:
-        serializedVersion: 2
-        x: 348
-        y: 6
-        width: 15
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e85a1cc274df8fdf0800000000000000
-      internalID: -146088505754147442
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Corset_46
-      rect:
-        serializedVersion: 2
-        x: 425
-        y: 5
-        width: 15
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7ef4cfd890308a910800000000000000
-      internalID: 1848730986607300583
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Corset_47
-      rect:
-        serializedVersion: 2
-        x: 503
-        y: 4
-        width: 15
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6342a41ccf87b8580800000000000000
-      internalID: -8823826017932401610
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Corset_48
-      rect:
-        serializedVersion: 2
-        x: 579
-        y: 1
-        width: 9
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cb6587ff6c673d830800000000000000
-      internalID: 4094747083271591612
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Corset_49
-      rect:
-        serializedVersion: 2
-        x: 584
-        y: 0
-        width: 11
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0d477fd9ca6512760800000000000000
-      internalID: 7431316159522632912
       vertices: []
       indices: 
       edges: []
@@ -1388,19 +926,19 @@ TextureImporter:
       name: Purple Corset_50
       rect:
         serializedVersion: 2
-        x: 659
-        y: 1
-        width: 9
-        height: 9
+        x: 0
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: feceb0bc0daef28f0800000000000000
+      spriteID: 2ab149e3b55032a4ab3a6bb0291eb318
       internalID: -562973245917369105
       vertices: []
       indices: 
@@ -1410,19 +948,19 @@ TextureImporter:
       name: Purple Corset_51
       rect:
         serializedVersion: 2
-        x: 664
-        y: 0
-        width: 11
-        height: 8
+        x: 80
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 88ceb527d29e27250800000000000000
+      spriteID: 18638d9da378fb24696b4b5a2d4b32bd
       internalID: 5941067239856532616
       vertices: []
       indices: 
@@ -1432,19 +970,19 @@ TextureImporter:
       name: Purple Corset_52
       rect:
         serializedVersion: 2
-        x: 739
-        y: 1
-        width: 9
-        height: 10
+        x: 160
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 556f7423023e5b770800000000000000
+      spriteID: cc3fee911c358f54894d93394201ad97
       internalID: 8626050388720088661
       vertices: []
       indices: 
@@ -1454,20 +992,284 @@ TextureImporter:
       name: Purple Corset_53
       rect:
         serializedVersion: 2
-        x: 744
-        y: 0
-        width: 11
-        height: 8
+        x: 240
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 83061e23d295ba330800000000000000
+      spriteID: 96c8a18f3c6b7b749ac271d23e049fb2
       internalID: 3723167567613878328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Corset_54
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8db622e36ba7a44cab84688dd1aa009
+      internalID: 1352767888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Corset_55
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfcd15f8ea78a7d499a34631aa0983e5
+      internalID: -620334291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Corset_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5528653c9f3a6694bb7e0b8a73edc06c
+      internalID: -20094304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Corset_61
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcb302643dde5b14ca6151203fbaf970
+      internalID: -758556107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Corset_62
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8233c7a987be7a642a868de8964d2805
+      internalID: 2018004611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Corset_63
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 729cc87f094120a4c9dc99555fa67de6
+      internalID: -640953822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Corset_64
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a09f4b365b9ea414b8ff43e31580bea3
+      internalID: 182120081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Corset_65
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e4370513dc56e54aa4888d69626b77d
+      internalID: 1551990015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Corset_66
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccb4186ec80ca8e4eb67f15395938de9
+      internalID: -711410929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Corset_67
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a94be3f5dd0a2a44ac6d28621c8a7b3
+      internalID: 1098599396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Corset_68
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e18068eb9739d442ad3a5b3a2e855c4
+      internalID: 1600003770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Corset_69
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76d905c90d5a10243bc23a2a0d2bd404
+      internalID: -1129428356
       vertices: []
       indices: 
       edges: []
@@ -1476,7 +1278,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 3bfe7f047f3cc1f49a5cf8da58228568
     internalID: 0
     vertices: []
     indices: 
@@ -1496,8 +1298,6 @@ TextureImporter:
       Purple Corset_15: -8093220927259230532
       Purple Corset_16: 7287010647867354957
       Purple Corset_17: 5671782586070489071
-      Purple Corset_18: -2268998542023878787
-      Purple Corset_19: 4793177375783866991
       Purple Corset_2: 6687705061650755971
       Purple Corset_20: -2445585929548830729
       Purple Corset_21: 5137035667798202777
@@ -1507,39 +1307,32 @@ TextureImporter:
       Purple Corset_25: -6497761827833873965
       Purple Corset_26: 6158940997807288205
       Purple Corset_27: 2343160210408948878
-      Purple Corset_28: 298683833280348120
-      Purple Corset_29: -8456839344642132060
       Purple Corset_3: -941007158361989253
       Purple Corset_30: 3565021957561745977
       Purple Corset_31: -2049291017608481151
       Purple Corset_32: -1219737871157199917
       Purple Corset_33: -5279715432143499559
-      Purple Corset_34: 8054160088202953944
-      Purple Corset_35: 657163598580236917
-      Purple Corset_36: 3151029159921974156
-      Purple Corset_37: 4265229073937913278
-      Purple Corset_38: -489492898452044880
-      Purple Corset_39: 4369936075868496739
       Purple Corset_4: 7611107522422045133
       Purple Corset_40: 7911080896485870655
       Purple Corset_41: -2600773776914130601
       Purple Corset_42: 5105643970756668052
       Purple Corset_43: 5265240632105468655
-      Purple Corset_44: 8422156261956971592
-      Purple Corset_45: -146088505754147442
-      Purple Corset_46: 1848730986607300583
-      Purple Corset_47: -8823826017932401610
-      Purple Corset_48: 4094747083271591612
-      Purple Corset_49: 7431316159522632912
-      Purple Corset_5: -6378636350423963794
       Purple Corset_50: -562973245917369105
       Purple Corset_51: 5941067239856532616
       Purple Corset_52: 8626050388720088661
       Purple Corset_53: 3723167567613878328
-      Purple Corset_6: 7381536151094298688
-      Purple Corset_7: -6859099752482558734
-      Purple Corset_8: 2248970034597624334
-      Purple Corset_9: -7239651813915355947
+      Purple Corset_54: 1352767888
+      Purple Corset_55: -620334291
+      Purple Corset_60: -20094304
+      Purple Corset_61: -758556107
+      Purple Corset_62: 2018004611
+      Purple Corset_63: -640953822
+      Purple Corset_64: 182120081
+      Purple Corset_65: 1551990015
+      Purple Corset_66: -711410929
+      Purple Corset_67: 1098599396
+      Purple Corset_68: 1600003770
+      Purple Corset_69: -1129428356
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

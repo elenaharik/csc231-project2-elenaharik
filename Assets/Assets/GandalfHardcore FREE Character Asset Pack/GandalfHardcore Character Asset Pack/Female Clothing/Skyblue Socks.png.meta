@@ -223,7 +223,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -237,7 +237,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -258,10 +258,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -315,19 +315,19 @@ TextureImporter:
       name: Skyblue Socks_0
       rect:
         serializedVersion: 2
-        x: 33
-        y: 383
-        width: 8
-        height: 9
+        x: 0
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6a52874c8cd243610800000000000000
+      spriteID: 964996d666fdac747a8542b25001ed9c
       internalID: 1599954107936286118
       vertices: []
       indices: 
@@ -337,19 +337,19 @@ TextureImporter:
       name: Skyblue Socks_1
       rect:
         serializedVersion: 2
-        x: 40
-        y: 383
-        width: 8
-        height: 9
+        x: 80
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d26ba52a50a086d50800000000000000
+      spriteID: 3cd96b0890561d749a6dd24d2a5f3966
       internalID: 6730640662420174381
       vertices: []
       indices: 
@@ -359,19 +359,19 @@ TextureImporter:
       name: Skyblue Socks_2
       rect:
         serializedVersion: 2
-        x: 113
-        y: 383
-        width: 8
-        height: 9
+        x: 160
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 26c3d35ed90ca7bd0800000000000000
+      spriteID: 4e6bd44aa5e58b5499a6c911d0b44f48
       internalID: -2631579247856239518
       vertices: []
       indices: 
@@ -381,19 +381,19 @@ TextureImporter:
       name: Skyblue Socks_3
       rect:
         serializedVersion: 2
-        x: 120
-        y: 383
-        width: 8
-        height: 9
+        x: 240
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7c3083bd0121a36c0800000000000000
+      spriteID: b0d7a935ee1537a4c8799a2230e20362
       internalID: -4162995041943944249
       vertices: []
       indices: 
@@ -403,130 +403,20 @@ TextureImporter:
       name: Skyblue Socks_4
       rect:
         serializedVersion: 2
-        x: 193
-        y: 383
-        width: 8
-        height: 9
+        x: 320
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4834f930d39154980800000000000000
+      spriteID: 15427924ca9fb8842a3e93c50b9c8d5e
       internalID: -8555404167275920508
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Socks_5
-      rect:
-        serializedVersion: 2
-        x: 200
-        y: 383
-        width: 8
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 75a8a84773e615bd0800000000000000
-      internalID: -2643210321832277417
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Socks_6
-      rect:
-        serializedVersion: 2
-        x: 273
-        y: 383
-        width: 8
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7e1288ef6f04e2f00800000000000000
-      internalID: 1093883189074076135
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Socks_7
-      rect:
-        serializedVersion: 2
-        x: 280
-        y: 383
-        width: 8
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0b0394b4de55c0ab0800000000000000
-      internalID: -5040559405275729744
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Socks_8
-      rect:
-        serializedVersion: 2
-        x: 353
-        y: 383
-        width: 8
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3ffae6bfbe2f0ae80800000000000000
-      internalID: -8169262628700508173
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Socks_9
-      rect:
-        serializedVersion: 2
-        x: 360
-        y: 383
-        width: 8
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7595b3aaa433df2c0800000000000000
-      internalID: -4396301265467123369
       vertices: []
       indices: 
       edges: []
@@ -535,19 +425,19 @@ TextureImporter:
       name: Skyblue Socks_10
       rect:
         serializedVersion: 2
-        x: 33
-        y: 322
-        width: 8
-        height: 8
+        x: 0
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 18b8fb3775a40cf10800000000000000
+      spriteID: 30cbf814055bb6b46be63bbc14535cd3
       internalID: 2287910350168755073
       vertices: []
       indices: 
@@ -557,19 +447,19 @@ TextureImporter:
       name: Skyblue Socks_11
       rect:
         serializedVersion: 2
-        x: 40
-        y: 319
-        width: 9
-        height: 9
+        x: 80
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f3a630c32d52ae090800000000000000
+      spriteID: 7039486e5721a4a40a17873d0a579913
       internalID: -8004543802817418689
       vertices: []
       indices: 
@@ -579,19 +469,19 @@ TextureImporter:
       name: Skyblue Socks_12
       rect:
         serializedVersion: 2
-        x: 109
-        y: 319
-        width: 9
-        height: 9
+        x: 160
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 08ea13ba53a9e8dc0800000000000000
+      spriteID: a57202feb759b374fb45704cb5ec1dc4
       internalID: -3634798293945307520
       vertices: []
       indices: 
@@ -601,19 +491,19 @@ TextureImporter:
       name: Skyblue Socks_13
       rect:
         serializedVersion: 2
-        x: 121
-        y: 319
-        width: 9
-        height: 9
+        x: 240
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3d1fe12956815e010800000000000000
+      spriteID: 97f569902fc3d1e49a2e91dc492d5593
       internalID: 1217406098795852243
       vertices: []
       indices: 
@@ -623,19 +513,19 @@ TextureImporter:
       name: Skyblue Socks_14
       rect:
         serializedVersion: 2
-        x: 195
-        y: 319
-        width: 6
-        height: 9
+        x: 320
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 80f2da0e160448b30800000000000000
+      spriteID: 67a8d98fd74dfa546a952b7dfd4dfedd
       internalID: 4288623534289006344
       vertices: []
       indices: 
@@ -645,19 +535,19 @@ TextureImporter:
       name: Skyblue Socks_15
       rect:
         serializedVersion: 2
-        x: 200
-        y: 323
-        width: 10
-        height: 8
+        x: 400
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 21e7a2e7599ac7db0800000000000000
+      spriteID: 03de1085902a2b440a3ef04f443c6b62
       internalID: -4792769443897115118
       vertices: []
       indices: 
@@ -667,19 +557,19 @@ TextureImporter:
       name: Skyblue Socks_16
       rect:
         serializedVersion: 2
-        x: 277
-        y: 319
-        width: 9
-        height: 13
+        x: 480
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5e1a817b8fbe66970800000000000000
+      spriteID: 64ade0fe4edd0844e8140abe8903d9c5
       internalID: 8747938779670028773
       vertices: []
       indices: 
@@ -689,64 +579,20 @@ TextureImporter:
       name: Skyblue Socks_17
       rect:
         serializedVersion: 2
-        x: 351
-        y: 319
-        width: 9
-        height: 9
+        x: 560
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: cc445380cbfc7b220800000000000000
+      spriteID: cccd26e177c64fe40ba439fc00e677ba
       internalID: 2501696524526109900
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Socks_18
-      rect:
-        serializedVersion: 2
-        x: 361
-        y: 319
-        width: 8
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 97b39f4e0f4b41a50800000000000000
-      internalID: 6491011909674417017
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Socks_19
-      rect:
-        serializedVersion: 2
-        x: 434
-        y: 319
-        width: 9
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c6da3aa848898c830800000000000000
-      internalID: 4091687956495183212
       vertices: []
       indices: 
       edges: []
@@ -755,19 +601,19 @@ TextureImporter:
       name: Skyblue Socks_20
       rect:
         serializedVersion: 2
-        x: 442
-        y: 324
-        width: 10
-        height: 7
+        x: 0
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: efeba582b71b01300800000000000000
+      spriteID: c5c6172ef074a1d46b3c128fa3025289
       internalID: 220871524257283838
       vertices: []
       indices: 
@@ -777,19 +623,19 @@ TextureImporter:
       name: Skyblue Socks_21
       rect:
         serializedVersion: 2
-        x: 518
-        y: 319
-        width: 11
-        height: 10
+        x: 80
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f9177560fa8963940800000000000000
+      spriteID: 1c3e1452c0a0fe14ca16c552ad4b5fd6
       internalID: 5275571891004207519
       vertices: []
       indices: 
@@ -799,19 +645,19 @@ TextureImporter:
       name: Skyblue Socks_22
       rect:
         serializedVersion: 2
-        x: 599
-        y: 319
-        width: 8
-        height: 9
+        x: 160
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 821a661e614a4d580800000000000000
+      spriteID: 9a04e6b251e60124b8a2df5aa0e3a9fb
       internalID: -8803230953424641752
       vertices: []
       indices: 
@@ -821,19 +667,19 @@ TextureImporter:
       name: Skyblue Socks_23
       rect:
         serializedVersion: 2
-        x: 33
-        y: 259
-        width: 8
-        height: 8
+        x: 240
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d1a52ede851f0f650800000000000000
+      spriteID: 350dc1110b67fd54492c0abbd24e4ee0
       internalID: 6264772445922810397
       vertices: []
       indices: 
@@ -843,19 +689,19 @@ TextureImporter:
       name: Skyblue Socks_24
       rect:
         serializedVersion: 2
-        x: 41
-        y: 255
-        width: 9
-        height: 9
+        x: 320
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a3bcb77bda7a2bd80800000000000000
+      spriteID: 1d122f3490b7b0d409ef0261219e79aa
       internalID: -8236336403957691590
       vertices: []
       indices: 
@@ -865,19 +711,19 @@ TextureImporter:
       name: Skyblue Socks_25
       rect:
         serializedVersion: 2
-        x: 109
-        y: 255
-        width: 9
-        height: 9
+        x: 400
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 14f9272e7accd39c0800000000000000
+      spriteID: e785df530d935b44397932caaad6c5f2
       internalID: -3945772677075919039
       vertices: []
       indices: 
@@ -887,19 +733,19 @@ TextureImporter:
       name: Skyblue Socks_26
       rect:
         serializedVersion: 2
-        x: 122
-        y: 258
-        width: 9
-        height: 8
+        x: 480
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e6628c3274710d290800000000000000
+      spriteID: 0b07b562163863d4f8dc419265274e1f
       internalID: -7867762954705820050
       vertices: []
       indices: 
@@ -909,64 +755,20 @@ TextureImporter:
       name: Skyblue Socks_27
       rect:
         serializedVersion: 2
-        x: 195
-        y: 255
-        width: 6
-        height: 9
+        x: 560
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ff5e928fd590a4c50800000000000000
+      spriteID: d7dbdfd8f8183ef4ea7f9429b7c06b8c
       internalID: 6650138098966062591
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Socks_28
-      rect:
-        serializedVersion: 2
-        x: 200
-        y: 259
-        width: 10
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d80f858089321a570800000000000000
-      internalID: 8476095109570031757
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Socks_29
-      rect:
-        serializedVersion: 2
-        x: 277
-        y: 255
-        width: 9
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 363c84e5829be9820800000000000000
-      internalID: 2926980390869058403
       vertices: []
       indices: 
       edges: []
@@ -975,19 +777,19 @@ TextureImporter:
       name: Skyblue Socks_30
       rect:
         serializedVersion: 2
-        x: 350
-        y: 259
-        width: 9
-        height: 11
+        x: 0
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fb05733edd67475f0800000000000000
+      spriteID: 155c9b5720c120a4883726ead21e1c6c
       internalID: -759851741746868033
       vertices: []
       indices: 
@@ -997,19 +799,19 @@ TextureImporter:
       name: Skyblue Socks_31
       rect:
         serializedVersion: 2
-        x: 363
-        y: 255
-        width: 7
-        height: 9
+        x: 80
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4106bc2d82f0288f0800000000000000
+      spriteID: d93648ac678018842a1185c3b9aa2e36
       internalID: -539852337321385964
       vertices: []
       indices: 
@@ -1019,19 +821,19 @@ TextureImporter:
       name: Skyblue Socks_32
       rect:
         serializedVersion: 2
-        x: 434
-        y: 255
-        width: 9
-        height: 9
+        x: 160
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ecc633ca339208f00800000000000000
+      spriteID: fecb80d4945fd204bb4ebde56416a849
       internalID: 1116938009497005262
       vertices: []
       indices: 
@@ -1041,152 +843,20 @@ TextureImporter:
       name: Skyblue Socks_33
       rect:
         serializedVersion: 2
-        x: 442
-        y: 260
-        width: 10
-        height: 7
+        x: 240
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f960e86d9ed18ef70800000000000000
+      spriteID: 10d387d541a735d43ae771db9e8252c8
       internalID: 9216649527577937567
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Socks_34
-      rect:
-        serializedVersion: 2
-        x: 518
-        y: 255
-        width: 11
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 090e9a39680925230800000000000000
-      internalID: 3626119557664071824
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Socks_35
-      rect:
-        serializedVersion: 2
-        x: 519
-        y: 0
-        width: 250
-        height: 264
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ca5d42bf935760380800000000000000
-      internalID: -9005381512993647188
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Socks_36
-      rect:
-        serializedVersion: 2
-        x: 35
-        y: 195
-        width: 12
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 68a4ee93ff08c0460800000000000000
-      internalID: 7209278937190255238
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Socks_37
-      rect:
-        serializedVersion: 2
-        x: 115
-        y: 195
-        width: 12
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b6eb1909d28cb56a0800000000000000
-      internalID: -6459349142508290453
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Socks_38
-      rect:
-        serializedVersion: 2
-        x: 195
-        y: 195
-        width: 12
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c7437c71f1bfe1200800000000000000
-      internalID: 152835548338664572
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Socks_39
-      rect:
-        serializedVersion: 2
-        x: 275
-        y: 195
-        width: 12
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 24985f04d8ffd4c20800000000000000
-      internalID: 3192488693020854594
       vertices: []
       indices: 
       edges: []
@@ -1195,19 +865,19 @@ TextureImporter:
       name: Skyblue Socks_40
       rect:
         serializedVersion: 2
-        x: 27
+        x: 0
         y: 128
-        width: 8
-        height: 12
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fce1c1ce3b661c920800000000000000
+      spriteID: 3f6ab26f029bc484599998ba2aa0b1d9
       internalID: 3008798949006646991
       vertices: []
       indices: 
@@ -1217,19 +887,19 @@ TextureImporter:
       name: Skyblue Socks_41
       rect:
         serializedVersion: 2
-        x: 39
-        y: 136
-        width: 6
-        height: 8
+        x: 80
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5bc324f547ce6fe20800000000000000
+      spriteID: a74734e33343d074ab5d343016a7a3a5
       internalID: 3384152154574044341
       vertices: []
       indices: 
@@ -1239,19 +909,19 @@ TextureImporter:
       name: Skyblue Socks_42
       rect:
         serializedVersion: 2
-        x: 107
+        x: 160
         y: 128
-        width: 8
-        height: 12
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e53ffb53cb1f777d0800000000000000
+      spriteID: 68ff8b849c79e5e419082d9a19d8258f
       internalID: -2920600042668559522
       vertices: []
       indices: 
@@ -1261,152 +931,20 @@ TextureImporter:
       name: Skyblue Socks_43
       rect:
         serializedVersion: 2
-        x: 119
-        y: 136
-        width: 6
-        height: 8
+        x: 240
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4654697d134beafe0800000000000000
+      spriteID: 1c3514272e851a441ba0fbd0bead9105
       internalID: -1175804326533773980
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Socks_44
-      rect:
-        serializedVersion: 2
-        x: 187
-        y: 128
-        width: 8
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e93ac8912b13d5290800000000000000
-      internalID: -7900103530335394914
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Socks_45
-      rect:
-        serializedVersion: 2
-        x: 199
-        y: 136
-        width: 6
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6832d58d138dcedc0800000000000000
-      internalID: -3608271492835630202
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Socks_46
-      rect:
-        serializedVersion: 2
-        x: 267
-        y: 128
-        width: 8
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4bf288873e4117f90800000000000000
-      internalID: -6957756982098382924
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Socks_47
-      rect:
-        serializedVersion: 2
-        x: 279
-        y: 136
-        width: 6
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 92489c370e2830db0800000000000000
-      internalID: -4826870475084168151
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Socks_48
-      rect:
-        serializedVersion: 2
-        x: 33
-        y: 63
-        width: 8
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f73b2d764b870a500800000000000000
-      internalID: 405456682694652799
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Socks_49
-      rect:
-        serializedVersion: 2
-        x: 40
-        y: 63
-        width: 8
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0561f1c86ed7b7300800000000000000
-      internalID: 250932633395992144
       vertices: []
       indices: 
       edges: []
@@ -1415,19 +953,19 @@ TextureImporter:
       name: Skyblue Socks_50
       rect:
         serializedVersion: 2
-        x: 113
-        y: 63
-        width: 8
-        height: 9
+        x: 0
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5f1496145cabb15d0800000000000000
+      spriteID: 636eeea49ef5b6a4f991b2a115c892e1
       internalID: -3090671362890972683
       vertices: []
       indices: 
@@ -1437,19 +975,19 @@ TextureImporter:
       name: Skyblue Socks_51
       rect:
         serializedVersion: 2
-        x: 121
-        y: 63
-        width: 8
-        height: 9
+        x: 80
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 890fa79a73cc71940800000000000000
+      spriteID: d79783658d187f64a878d052476651a4
       internalID: 5266902828671758488
       vertices: []
       indices: 
@@ -1459,19 +997,19 @@ TextureImporter:
       name: Skyblue Socks_52
       rect:
         serializedVersion: 2
-        x: 193
-        y: 63
-        width: 8
-        height: 9
+        x: 160
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3a20a7b4844f993a0800000000000000
+      spriteID: 818e7a4c3b0e4a8478a0d533853b67d9
       internalID: -6658021982749457757
       vertices: []
       indices: 
@@ -1481,19 +1019,19 @@ TextureImporter:
       name: Skyblue Socks_53
       rect:
         serializedVersion: 2
-        x: 200
-        y: 0
-        width: 12
-        height: 72
+        x: 240
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ab6ef6513267cf8e0800000000000000
+      spriteID: 74eebe5e875757b4f845af63fe22b16b
       internalID: -1658320669723597126
       vertices: []
       indices: 
@@ -1503,19 +1041,19 @@ TextureImporter:
       name: Skyblue Socks_54
       rect:
         serializedVersion: 2
-        x: 273
-        y: 63
-        width: 8
-        height: 9
+        x: 320
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9311d32516ceaf0a0800000000000000
+      spriteID: 2ed16abe887e22645b5f125ae4a1df5d
       internalID: -6846900380727701191
       vertices: []
       indices: 
@@ -1525,108 +1063,20 @@ TextureImporter:
       name: Skyblue Socks_55
       rect:
         serializedVersion: 2
-        x: 280
-        y: 0
-        width: 12
-        height: 72
+        x: 400
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 75044e4635276b860800000000000000
+      spriteID: 82e5275baf5422c4596f3f6d70511b85
       internalID: 7545343928206377047
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Socks_56
-      rect:
-        serializedVersion: 2
-        x: 353
-        y: 63
-        width: 8
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cc3a3f95e3aae8e10800000000000000
-      internalID: 2201884452604584908
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Socks_57
-      rect:
-        serializedVersion: 2
-        x: 360
-        y: 0
-        width: 11
-        height: 72
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6fc30894cf2bdab40800000000000000
-      internalID: 5453211520450182390
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Socks_58
-      rect:
-        serializedVersion: 2
-        x: 433
-        y: 0
-        width: 17
-        height: 72
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 946dddd3a8b822440800000000000000
-      internalID: 4909639969646958153
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Socks_59
-      rect:
-        serializedVersion: 2
-        x: 441
-        y: 63
-        width: 9
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: fa545e452ad9f5430800000000000000
-      internalID: 3773908333294339503
       vertices: []
       indices: 
       edges: []
@@ -1635,19 +1085,19 @@ TextureImporter:
       name: Skyblue Socks_60
       rect:
         serializedVersion: 2
-        x: 33
+        x: 0
         y: 0
-        width: 8
-        height: 8
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 13f2c8473bf6bfaa0800000000000000
+      spriteID: c3da3bb6fa49a854994e51cbbb13a111
       internalID: -6126180051562254543
       vertices: []
       indices: 
@@ -1657,19 +1107,19 @@ TextureImporter:
       name: Skyblue Socks_61
       rect:
         serializedVersion: 2
-        x: 40
+        x: 80
         y: 0
-        width: 8
-        height: 8
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 68c44dfe706575080800000000000000
+      spriteID: 531f3500c667f5948b51a5369bf76e53
       internalID: -9198789121792521082
       vertices: []
       indices: 
@@ -1679,20 +1129,174 @@ TextureImporter:
       name: Skyblue Socks_62
       rect:
         serializedVersion: 2
-        x: 113
+        x: 160
         y: 0
-        width: 16
-        height: 6
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8fdf24f7a267c5960800000000000000
+      spriteID: 7f34c8ad99d8ec74ba22f5904c9c2d55
       internalID: 7592072996735614456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skyblue Socks_63
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e387a5441f6eac41beba3ac25a616bb
+      internalID: 1498995253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skyblue Socks_64
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1363bf7424e145442b501f13f6f80a27
+      internalID: -303945374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skyblue Socks_65
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21e894d66b8f237458754036e734cb22
+      internalID: 806609131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skyblue Socks_66
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52d61691b0afa964ca0e890ba3fae854
+      internalID: -1604910004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skyblue Socks_67
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3354ef24f3ea8740a2980245f3dcc24
+      internalID: 1964139744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skyblue Socks_68
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e313606765d94f408f95fb026fda116
+      internalID: -1780279304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skyblue Socks_69
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a72cc59ffa42244a9332419f952a7f4
+      internalID: -1352576525
       vertices: []
       indices: 
       edges: []
@@ -1701,7 +1305,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: d273168638a38c34895108bb0400818a
     internalID: 0
     vertices: []
     indices: 
@@ -1721,8 +1325,6 @@ TextureImporter:
       Skyblue Socks_15: -4792769443897115118
       Skyblue Socks_16: 8747938779670028773
       Skyblue Socks_17: 2501696524526109900
-      Skyblue Socks_18: 6491011909674417017
-      Skyblue Socks_19: 4091687956495183212
       Skyblue Socks_2: -2631579247856239518
       Skyblue Socks_20: 220871524257283838
       Skyblue Socks_21: 5275571891004207519
@@ -1732,48 +1334,32 @@ TextureImporter:
       Skyblue Socks_25: -3945772677075919039
       Skyblue Socks_26: -7867762954705820050
       Skyblue Socks_27: 6650138098966062591
-      Skyblue Socks_28: 8476095109570031757
-      Skyblue Socks_29: 2926980390869058403
       Skyblue Socks_3: -4162995041943944249
       Skyblue Socks_30: -759851741746868033
       Skyblue Socks_31: -539852337321385964
       Skyblue Socks_32: 1116938009497005262
       Skyblue Socks_33: 9216649527577937567
-      Skyblue Socks_34: 3626119557664071824
-      Skyblue Socks_35: -9005381512993647188
-      Skyblue Socks_36: 7209278937190255238
-      Skyblue Socks_37: -6459349142508290453
-      Skyblue Socks_38: 152835548338664572
-      Skyblue Socks_39: 3192488693020854594
       Skyblue Socks_4: -8555404167275920508
       Skyblue Socks_40: 3008798949006646991
       Skyblue Socks_41: 3384152154574044341
       Skyblue Socks_42: -2920600042668559522
       Skyblue Socks_43: -1175804326533773980
-      Skyblue Socks_44: -7900103530335394914
-      Skyblue Socks_45: -3608271492835630202
-      Skyblue Socks_46: -6957756982098382924
-      Skyblue Socks_47: -4826870475084168151
-      Skyblue Socks_48: 405456682694652799
-      Skyblue Socks_49: 250932633395992144
-      Skyblue Socks_5: -2643210321832277417
       Skyblue Socks_50: -3090671362890972683
       Skyblue Socks_51: 5266902828671758488
       Skyblue Socks_52: -6658021982749457757
       Skyblue Socks_53: -1658320669723597126
       Skyblue Socks_54: -6846900380727701191
       Skyblue Socks_55: 7545343928206377047
-      Skyblue Socks_56: 2201884452604584908
-      Skyblue Socks_57: 5453211520450182390
-      Skyblue Socks_58: 4909639969646958153
-      Skyblue Socks_59: 3773908333294339503
-      Skyblue Socks_6: 1093883189074076135
       Skyblue Socks_60: -6126180051562254543
       Skyblue Socks_61: -9198789121792521082
       Skyblue Socks_62: 7592072996735614456
-      Skyblue Socks_7: -5040559405275729744
-      Skyblue Socks_8: -8169262628700508173
-      Skyblue Socks_9: -4396301265467123369
+      Skyblue Socks_63: 1498995253
+      Skyblue Socks_64: -303945374
+      Skyblue Socks_65: 806609131
+      Skyblue Socks_66: -1604910004
+      Skyblue Socks_67: 1964139744
+      Skyblue Socks_68: -1780279304
+      Skyblue Socks_69: -1352576525
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

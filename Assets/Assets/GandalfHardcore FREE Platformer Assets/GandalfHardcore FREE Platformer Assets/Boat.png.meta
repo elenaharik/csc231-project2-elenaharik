@@ -64,7 +64,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -78,7 +78,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -99,10 +99,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -153,221 +153,221 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Boat_0
+      name: Boat_00
       rect:
         serializedVersion: 2
         x: 0
         y: 0
         width: 80
-        height: 26
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ec1e991e4bd6fd0c0800000000000000
-      internalID: -4548796474974412338
+      spriteID: d584b05e97b11724f8a17d3cfdfc9713
+      internalID: 6234797
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Boat_1
+      name: Boat_01
       rect:
         serializedVersion: 2
         x: 80
         y: 0
         width: 80
-        height: 26
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 019f8a1952c8de960800000000000000
-      internalID: 7632911036448307472
+      spriteID: 3ae67b284ee8542409fcd1e9c34d5771
+      internalID: 1938272951
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Boat_2
+      name: Boat_02
       rect:
         serializedVersion: 2
         x: 160
         y: 0
         width: 80
-        height: 26
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0f2da095f7155a5a0800000000000000
-      internalID: -6510708078897605904
+      spriteID: 96cc0441c1cbefb478da6cc787aafb26
+      internalID: -548967569
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Boat_3
+      name: Boat_03
       rect:
         serializedVersion: 2
         x: 240
         y: 0
         width: 80
-        height: 26
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4aa64c71e7bee68c0800000000000000
-      internalID: -4004004091888637276
+      spriteID: 84485c5ea404fd14ea6ef4b8c3fcca24
+      internalID: -783527485
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Boat_4
+      name: Boat_04
       rect:
         serializedVersion: 2
         x: 320
         y: 0
         width: 80
-        height: 26
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 02f186f1fb1601690800000000000000
-      internalID: -7633493894899425504
+      spriteID: f871513c7399c6045a4fc95df58b8802
+      internalID: 110408657
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Boat_5
+      name: Boat_05
       rect:
         serializedVersion: 2
         x: 400
         y: 0
         width: 80
-        height: 26
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8fc12b210f4c36a60800000000000000
-      internalID: 7666187526099574008
+      spriteID: 1287ef1afbab4a34bbfcfe89e1f95a87
+      internalID: -1898993444
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Boat_6
+      name: Boat_06
       rect:
         serializedVersion: 2
         x: 480
         y: 0
         width: 80
-        height: 26
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ca5864f2331b749d0800000000000000
-      internalID: -2790066610738133588
+      spriteID: 9e3622219bc0f604c85de294a5005225
+      internalID: 229780803
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Boat_7
+      name: Boat_07
       rect:
         serializedVersion: 2
         x: 560
         y: 0
         width: 80
-        height: 26
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9e49a0a573c36b230800000000000000
-      internalID: 3654174356089246953
+      spriteID: a6500066fc101e744a2f4ae627686b7b
+      internalID: 1809688769
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Boat_8
+      name: Boat_08
       rect:
         serializedVersion: 2
         x: 640
         y: 0
         width: 80
-        height: 26
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a0b3ea23f99d43370800000000000000
-      internalID: 8301499290923973386
+      spriteID: cc782c0f68d7f124faa5cad374271909
+      internalID: -288560682
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Boat_9
+      name: Boat_09
       rect:
         serializedVersion: 2
         x: 720
         y: 0
         width: 80
-        height: 26
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3331d49452dc5eac0800000000000000
-      internalID: -3826426748354096333
+      spriteID: 3dd463069aae8e548b14ebec110149fc
+      internalID: 798407959
       vertices: []
       indices: 
       edges: []
@@ -376,7 +376,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: efa084fa44bf0e24f91dc1623bcd7392
     internalID: 0
     vertices: []
     indices: 
@@ -386,16 +386,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Boat_0: -4548796474974412338
-      Boat_1: 7632911036448307472
-      Boat_2: -6510708078897605904
-      Boat_3: -4004004091888637276
-      Boat_4: -7633493894899425504
-      Boat_5: 7666187526099574008
-      Boat_6: -2790066610738133588
-      Boat_7: 3654174356089246953
-      Boat_8: 8301499290923973386
-      Boat_9: -3826426748354096333
+      Boat_00: 6234797
+      Boat_01: 1938272951
+      Boat_02: -548967569
+      Boat_03: -783527485
+      Boat_04: 110408657
+      Boat_05: -1898993444
+      Boat_06: 229780803
+      Boat_07: 1809688769
+      Boat_08: -288560682
+      Boat_09: 798407959
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

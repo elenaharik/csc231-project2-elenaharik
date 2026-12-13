@@ -169,7 +169,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -183,7 +183,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -204,10 +204,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -261,19 +261,19 @@ TextureImporter:
       name: Purple Shirt v2_0
       rect:
         serializedVersion: 2
-        x: 33
-        y: 399
-        width: 15
-        height: 17
+        x: 0
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d152324eb2cb88c60800000000000000
+      spriteID: fb484f23cd4f98348b9c881c8c9906a2
       internalID: 7820707649625990429
       vertices: []
       indices: 
@@ -283,19 +283,19 @@ TextureImporter:
       name: Purple Shirt v2_1
       rect:
         serializedVersion: 2
-        x: 113
-        y: 399
-        width: 15
-        height: 17
+        x: 80
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2246cd20c4c79e540800000000000000
+      spriteID: 05b1138daea78c44bb9f6cdbe39fa71b
       internalID: 5037694324097967138
       vertices: []
       indices: 
@@ -305,19 +305,19 @@ TextureImporter:
       name: Purple Shirt v2_2
       rect:
         serializedVersion: 2
-        x: 193
-        y: 400
-        width: 15
-        height: 17
+        x: 160
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7773a3662bc9c8f70800000000000000
+      spriteID: dbe827948a1b31a4b801c914e7c28800
       internalID: 9190893229589542775
       vertices: []
       indices: 
@@ -327,19 +327,19 @@ TextureImporter:
       name: Purple Shirt v2_3
       rect:
         serializedVersion: 2
-        x: 273
-        y: 400
-        width: 15
-        height: 17
+        x: 240
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f7fbbb197f37bc830800000000000000
+      spriteID: 8159ccc76a942b74d872a21647ecc282
       internalID: 4092492193535344511
       vertices: []
       indices: 
@@ -349,130 +349,20 @@ TextureImporter:
       name: Purple Shirt v2_4
       rect:
         serializedVersion: 2
-        x: 353
-        y: 400
-        width: 15
-        height: 17
+        x: 320
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 80b775c825b2d5ce0800000000000000
+      spriteID: 7da7ffda93ef21241bde9c3e932c3d3c
       internalID: -1414927074382611704
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Shirt v2_5
-      rect:
-        serializedVersion: 2
-        x: 33
-        y: 335
-        width: 14
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0b5f8905d00760740800000000000000
-      internalID: 5117901229042234800
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Shirt v2_6
-      rect:
-        serializedVersion: 2
-        x: 113
-        y: 335
-        width: 14
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0f07b4c76373589c0800000000000000
-      internalID: -3925670793030438672
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Shirt v2_7
-      rect:
-        serializedVersion: 2
-        x: 193
-        y: 336
-        width: 15
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d9f84f1e3d5fa2810800000000000000
-      internalID: 1741474496309923741
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Shirt v2_8
-      rect:
-        serializedVersion: 2
-        x: 273
-        y: 336
-        width: 15
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 08c86c9515e769010800000000000000
-      internalID: 1195281638977080448
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Shirt v2_9
-      rect:
-        serializedVersion: 2
-        x: 352
-        y: 335
-        width: 17
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 394dc7eef88364350800000000000000
-      internalID: 6000545744350401683
       vertices: []
       indices: 
       edges: []
@@ -481,19 +371,19 @@ TextureImporter:
       name: Purple Shirt v2_10
       rect:
         serializedVersion: 2
-        x: 433
-        y: 335
-        width: 15
-        height: 17
+        x: 0
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a2a815e0b09f72120800000000000000
+      spriteID: 4ccc9b652fa01084ea76eb4a91c5bd21
       internalID: 2389151953223518762
       vertices: []
       indices: 
@@ -503,19 +393,19 @@ TextureImporter:
       name: Purple Shirt v2_11
       rect:
         serializedVersion: 2
-        x: 513
-        y: 336
-        width: 15
-        height: 17
+        x: 80
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: dedfe5d388730cdd0800000000000000
+      spriteID: f6765c6c013752d4a8261fdb1ab0da7a
       internalID: -2467911537514316307
       vertices: []
       indices: 
@@ -525,19 +415,19 @@ TextureImporter:
       name: Purple Shirt v2_12
       rect:
         serializedVersion: 2
-        x: 593
-        y: 336
-        width: 14
-        height: 17
+        x: 160
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7034616a61e89f6d0800000000000000
+      spriteID: f6139c660f8bfb247a2f15d66700be2b
       internalID: -2956175452465118457
       vertices: []
       indices: 
@@ -547,19 +437,19 @@ TextureImporter:
       name: Purple Shirt v2_13
       rect:
         serializedVersion: 2
-        x: 32
-        y: 272
-        width: 12
-        height: 17
+        x: 240
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3d2ffc5d891b29000800000000000000
+      spriteID: 8e9648c9e500c8c4a81dc5b66d30786c
       internalID: 41290616580076243
       vertices: []
       indices: 
@@ -569,19 +459,19 @@ TextureImporter:
       name: Purple Shirt v2_14
       rect:
         serializedVersion: 2
-        x: 112
-        y: 272
-        width: 14
-        height: 16
+        x: 320
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ba72d39bfee744580800000000000000
+      spriteID: 8f1389f27da8ed74fae663ada4696682
       internalID: -8843804200178735189
       vertices: []
       indices: 
@@ -591,19 +481,19 @@ TextureImporter:
       name: Purple Shirt v2_15
       rect:
         serializedVersion: 2
-        x: 192
-        y: 272
-        width: 15
-        height: 17
+        x: 400
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e47e6ebcf299bfe10800000000000000
+      spriteID: 5194b8b9802f38f4681697e8f400da59
       internalID: 2232546470855632718
       vertices: []
       indices: 
@@ -613,19 +503,19 @@ TextureImporter:
       name: Purple Shirt v2_16
       rect:
         serializedVersion: 2
-        x: 272
-        y: 271
-        width: 15
-        height: 18
+        x: 480
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1532a7867116bb510800000000000000
+      spriteID: 89b01d5fc2490b34ebf335bca9ed38f9
       internalID: 1565952048606356305
       vertices: []
       indices: 
@@ -635,64 +525,20 @@ TextureImporter:
       name: Purple Shirt v2_17
       rect:
         serializedVersion: 2
-        x: 352
-        y: 271
-        width: 16
-        height: 18
+        x: 560
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 99cf7e3e277e6ad10800000000000000
+      spriteID: 1994c245a332f30419b85fc054d98b95
       internalID: 2136649553869798553
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Shirt v2_18
-      rect:
-        serializedVersion: 2
-        x: 432
-        y: 270
-        width: 15
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 62444f1b94ae92cb0800000000000000
-      internalID: -4888118318294875098
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Shirt v2_19
-      rect:
-        serializedVersion: 2
-        x: 512
-        y: 272
-        width: 14
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c1d068e0f53d85570800000000000000
-      internalID: 8455740705607126300
       vertices: []
       indices: 
       edges: []
@@ -701,19 +547,19 @@ TextureImporter:
       name: Purple Shirt v2_20
       rect:
         serializedVersion: 2
-        x: 592
-        y: 273
-        width: 13
-        height: 16
+        x: 0
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 58ab945c3e7c24240800000000000000
+      spriteID: 220612b27e956ed42af91d494eb594b6
       internalID: 4774598336047594117
       vertices: []
       indices: 
@@ -723,19 +569,19 @@ TextureImporter:
       name: Purple Shirt v2_21
       rect:
         serializedVersion: 2
-        x: 33
-        y: 210
-        width: 16
-        height: 18
+        x: 80
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b28c88d364a710570800000000000000
+      spriteID: b6a7d60174cb23e48b7d70bf9feade8f
       internalID: 8431154419512952875
       vertices: []
       indices: 
@@ -745,19 +591,19 @@ TextureImporter:
       name: Purple Shirt v2_22
       rect:
         serializedVersion: 2
-        x: 113
-        y: 210
-        width: 16
-        height: 18
+        x: 160
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 78c06712c5e7de180800000000000000
+      spriteID: 5033d14cfed942c4dbb54a3e90c74a4a
       internalID: -9084465939172946809
       vertices: []
       indices: 
@@ -767,19 +613,19 @@ TextureImporter:
       name: Purple Shirt v2_23
       rect:
         serializedVersion: 2
-        x: 193
-        y: 210
-        width: 16
-        height: 18
+        x: 240
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7db8a07417a0feea0800000000000000
+      spriteID: f85f157139a2e244c9746ce3372e4733
       internalID: -5841438710036788265
       vertices: []
       indices: 
@@ -789,19 +635,19 @@ TextureImporter:
       name: Purple Shirt v2_24
       rect:
         serializedVersion: 2
-        x: 273
-        y: 210
-        width: 16
-        height: 18
+        x: 320
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ae3cd1534e837c0a0800000000000000
+      spriteID: 6d117a4970faef6428eaf88923250fd6
       internalID: -6861452954480819222
       vertices: []
       indices: 
@@ -811,19 +657,19 @@ TextureImporter:
       name: Purple Shirt v2_25
       rect:
         serializedVersion: 2
-        x: 30
-        y: 147
-        width: 21
-        height: 25
+        x: 400
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c8df21439f4bdd690800000000000000
+      spriteID: 8de0fe1136364594eacd0798519329b9
       internalID: -7575700015753790068
       vertices: []
       indices: 
@@ -833,19 +679,19 @@ TextureImporter:
       name: Purple Shirt v2_26
       rect:
         serializedVersion: 2
-        x: 110
-        y: 147
-        width: 21
-        height: 25
+        x: 480
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 437b0159714b9dfe0800000000000000
+      spriteID: 6b3108ca38452994098fe22a069a8f5b
       internalID: -1163701015320414412
       vertices: []
       indices: 
@@ -855,64 +701,20 @@ TextureImporter:
       name: Purple Shirt v2_27
       rect:
         serializedVersion: 2
-        x: 190
-        y: 147
-        width: 21
-        height: 25
+        x: 560
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ba50be8139cc2aee0800000000000000
+      spriteID: 3d000a45e86dc834997cf3eecbfa1292
       internalID: -1251212814305262165
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Shirt v2_28
-      rect:
-        serializedVersion: 2
-        x: 270
-        y: 147
-        width: 21
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 63d01d3cbeb8c6250800000000000000
-      internalID: 5939275853313674550
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Shirt v2_29
-      rect:
-        serializedVersion: 2
-        x: 33
-        y: 79
-        width: 15
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 32058a4fab40021f0800000000000000
-      internalID: -1071851510299078621
       vertices: []
       indices: 
       edges: []
@@ -921,19 +723,19 @@ TextureImporter:
       name: Purple Shirt v2_30
       rect:
         serializedVersion: 2
-        x: 113
-        y: 81
-        width: 20
-        height: 23
+        x: 0
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d96a93344f2f632a0800000000000000
+      spriteID: 1e10ff7feedb5db4da020f16c6a201e1
       internalID: -6757947059909056867
       vertices: []
       indices: 
@@ -943,19 +745,19 @@ TextureImporter:
       name: Purple Shirt v2_31
       rect:
         serializedVersion: 2
-        x: 195
-        y: 82
-        width: 22
-        height: 23
+        x: 80
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 76acd5c08babf87f0800000000000000
+      spriteID: 4c3d60e9c4831914c8a3440f64a0182f
       internalID: -608062125027505561
       vertices: []
       indices: 
@@ -965,19 +767,19 @@ TextureImporter:
       name: Purple Shirt v2_32
       rect:
         serializedVersion: 2
-        x: 276
-        y: 82
-        width: 22
-        height: 23
+        x: 160
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: aadb7be7fc6aeaaf0800000000000000
+      spriteID: 6c267790b3a8a7948978a1d225304fe9
       internalID: -383185508165501526
       vertices: []
       indices: 
@@ -987,152 +789,20 @@ TextureImporter:
       name: Purple Shirt v2_33
       rect:
         serializedVersion: 2
-        x: 351
-        y: 79
-        width: 14
-        height: 16
+        x: 240
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 34d4c810d88f6da20800000000000000
+      spriteID: ac6348bdabfde564186df8fad008bb78
       internalID: 3086927879109102915
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Shirt v2_34
-      rect:
-        serializedVersion: 2
-        x: 431
-        y: 79
-        width: 14
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 85601b2bebfc25290800000000000000
-      internalID: -7903025978133117352
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Shirt v2_35
-      rect:
-        serializedVersion: 2
-        x: 33
-        y: 15
-        width: 15
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 136119df1aa4549b0800000000000000
-      internalID: -5096585343695514063
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Shirt v2_36
-      rect:
-        serializedVersion: 2
-        x: 111
-        y: 13
-        width: 15
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e3c14add8c2e35820800000000000000
-      internalID: 2905915536923958334
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Shirt v2_37
-      rect:
-        serializedVersion: 2
-        x: 187
-        y: 8
-        width: 15
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1eec0b19f4b07d680800000000000000
-      internalID: -8730496916259811615
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Shirt v2_38
-      rect:
-        serializedVersion: 2
-        x: 266
-        y: 7
-        width: 15
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e0c3f6a9de0cf71f0800000000000000
-      internalID: -1044904461795902450
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Shirt v2_39
-      rect:
-        serializedVersion: 2
-        x: 347
-        y: 8
-        width: 14
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 52f86a33d0004e5b0800000000000000
-      internalID: -5340143201453437147
       vertices: []
       indices: 
       edges: []
@@ -1141,19 +811,19 @@ TextureImporter:
       name: Purple Shirt v2_40
       rect:
         serializedVersion: 2
-        x: 424
-        y: 7
-        width: 16
-        height: 17
+        x: 0
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 62063db7b4c85bfc0800000000000000
+      spriteID: c939a9c5ba7edb74fa298697e476a957
       internalID: -3479720881245954010
       vertices: []
       indices: 
@@ -1163,19 +833,19 @@ TextureImporter:
       name: Purple Shirt v2_41
       rect:
         serializedVersion: 2
-        x: 501
-        y: 7
-        width: 17
-        height: 17
+        x: 80
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3bc4ea8cf5614b910800000000000000
+      spriteID: 6e35089fdb4d42d4abf00d51e75a7c1f
       internalID: 1852129947400686771
       vertices: []
       indices: 
@@ -1185,19 +855,19 @@ TextureImporter:
       name: Purple Shirt v2_42
       rect:
         serializedVersion: 2
-        x: 576
-        y: 0
-        width: 17
-        height: 19
+        x: 160
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: cf6816cb00eba9a00800000000000000
+      spriteID: e0e81c7b062862c41960c9506c5aa7c4
       internalID: 764131997162505980
       vertices: []
       indices: 
@@ -1207,42 +877,372 @@ TextureImporter:
       name: Purple Shirt v2_43
       rect:
         serializedVersion: 2
-        x: 657
-        y: 0
-        width: 16
-        height: 8
+        x: 240
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7a2074c6ebdaa7b70800000000000000
+      spriteID: cc8a453f79dd16746b78b52492be5c11
       internalID: 8897615047195820711
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Purple Shirt v2_44
+      name: Purple Shirt v2_50
       rect:
         serializedVersion: 2
-        x: 737
-        y: 0
-        width: 16
-        height: 9
+        x: 0
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: abcb16daa5336ad80800000000000000
-      internalID: -8239842003678806854
+      spriteID: 65ada0efd3dee8647b89c64956fab41a
+      internalID: 1602465301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Shirt v2_51
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90ac29100ab952844a6e000f056c2f74
+      internalID: 1851237409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Shirt v2_52
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1347c8a07f6be674484ccd9d9437b010
+      internalID: 1013524999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Shirt v2_53
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8aad0f9070825c0428354c479d6607cd
+      internalID: 693834260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Shirt v2_54
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8aaecd38cfb3de242b1146486740c9fc
+      internalID: -1361618392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Shirt v2_55
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ae91da3f91fdcf4b86552daffa3da9a
+      internalID: 541068865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Shirt v2_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb458a23a64a2c74d892d9fe47d5fbb5
+      internalID: -658065512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Shirt v2_61
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a93864114c1d8884996e009ec0e5e68a
+      internalID: -521576617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Shirt v2_62
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef0adf74b475d1c458978685bbfab6d8
+      internalID: -2079169305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Shirt v2_63
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29aac8d7fe90cba44acd70cb4779a45f
+      internalID: -624687787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Shirt v2_64
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47ddfb4194ef32c458036a36afe89c26
+      internalID: 16401574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Shirt v2_65
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43bdc6f80d55b4c4c93461aa48cd3b28
+      internalID: 733361308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Shirt v2_66
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02394011f0f229e45ba1fe3eaaa81a49
+      internalID: -1437666956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Shirt v2_67
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df9c35ac1557e7f44b1cd1870ab5a1de
+      internalID: 1930730892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Shirt v2_68
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: badc093f77ecc624f9df48a9a06f7298
+      internalID: 1534905649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Shirt v2_69
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b0fd3c3c38f1bc46a47ea32d59a8465
+      internalID: 308653844
       vertices: []
       indices: 
       edges: []
@@ -1251,7 +1251,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: b249eb3a6d771194d88037b98d3d5e7e
     internalID: 0
     vertices: []
     indices: 
@@ -1271,8 +1271,6 @@ TextureImporter:
       Purple Shirt v2_15: 2232546470855632718
       Purple Shirt v2_16: 1565952048606356305
       Purple Shirt v2_17: 2136649553869798553
-      Purple Shirt v2_18: -4888118318294875098
-      Purple Shirt v2_19: 8455740705607126300
       Purple Shirt v2_2: 9190893229589542775
       Purple Shirt v2_20: 4774598336047594117
       Purple Shirt v2_21: 8431154419512952875
@@ -1282,30 +1280,32 @@ TextureImporter:
       Purple Shirt v2_25: -7575700015753790068
       Purple Shirt v2_26: -1163701015320414412
       Purple Shirt v2_27: -1251212814305262165
-      Purple Shirt v2_28: 5939275853313674550
-      Purple Shirt v2_29: -1071851510299078621
       Purple Shirt v2_3: 4092492193535344511
       Purple Shirt v2_30: -6757947059909056867
       Purple Shirt v2_31: -608062125027505561
       Purple Shirt v2_32: -383185508165501526
       Purple Shirt v2_33: 3086927879109102915
-      Purple Shirt v2_34: -7903025978133117352
-      Purple Shirt v2_35: -5096585343695514063
-      Purple Shirt v2_36: 2905915536923958334
-      Purple Shirt v2_37: -8730496916259811615
-      Purple Shirt v2_38: -1044904461795902450
-      Purple Shirt v2_39: -5340143201453437147
       Purple Shirt v2_4: -1414927074382611704
       Purple Shirt v2_40: -3479720881245954010
       Purple Shirt v2_41: 1852129947400686771
       Purple Shirt v2_42: 764131997162505980
       Purple Shirt v2_43: 8897615047195820711
-      Purple Shirt v2_44: -8239842003678806854
-      Purple Shirt v2_5: 5117901229042234800
-      Purple Shirt v2_6: -3925670793030438672
-      Purple Shirt v2_7: 1741474496309923741
-      Purple Shirt v2_8: 1195281638977080448
-      Purple Shirt v2_9: 6000545744350401683
+      Purple Shirt v2_50: 1602465301
+      Purple Shirt v2_51: 1851237409
+      Purple Shirt v2_52: 1013524999
+      Purple Shirt v2_53: 693834260
+      Purple Shirt v2_54: -1361618392
+      Purple Shirt v2_55: 541068865
+      Purple Shirt v2_60: -658065512
+      Purple Shirt v2_61: -521576617
+      Purple Shirt v2_62: -2079169305
+      Purple Shirt v2_63: -624687787
+      Purple Shirt v2_64: 16401574
+      Purple Shirt v2_65: 733361308
+      Purple Shirt v2_66: -1437666956
+      Purple Shirt v2_67: 1930730892
+      Purple Shirt v2_68: 1534905649
+      Purple Shirt v2_69: 308653844
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

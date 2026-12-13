@@ -1,0 +1,67 @@
+using UnityEngine;
+
+// Put this on any projectile (spore, bomb...) so she can parry it:
+// swinging the sword when it is close sends it back to the enemy that threw it.
+// The projectile needs a Rigidbody2D, a collider with "Is Trigger" ticked, and the Enemy layer.
+public class Parry : MonoBehaviour
+{
+    public int damage = 1;              // damage to the enemy when it is sent back
+    public float returnSpeed = 12f;
+    public Color burstColor = new Color(0.6f, 0.9f, 0.25f, 0.9f);
+
+    private EnemyHealth thrower;        // the enemy that threw it
+    private bool wasParried;
+    private Rigidbody2D rb;
+
+    void Awake()
+    {
+        rb = GetComponent<Rigidbody2D>();
+    }
+
+    // the enemy calls this right after it throws
+    public void SetThrower(EnemyHealth enemy)
+    {
+        thrower = enemy;
+    }
+
+    // the projectile scripts check this, so a parried projectile can't hurt her anymore
+    public bool WasParried()
+    {
+        return wasParried;
+    }
+
+    // the player's sword calls this
+    public void SendBack()
+    {
+        wasParried = true;
+        rb.gravityScale = 0;
+        rb.linearVelocity = Vector2.up * returnSpeed; // goes straight up if the enemy is already gone
+        AudioManager.Play(Sound.EnemyHit);
+    }
+
+    void FixedUpdate()
+    {
+        // after the parry, it always flies toward the enemy that threw it
+        if (wasParried && thrower != null && !thrower.IsDead())
+        {
+            Vector2 direction = (thrower.transform.position - transform.position).normalized;
+            rb.linearVelocity = direction * returnSpeed;
+        }
+    }
+
+    void OnTriggerEnter2D(Collider2D other)
+    {
+        if (!wasParried)
+        {
+            return;
+        }
+
+        EnemyHealth enemy = other.GetComponentInParent<EnemyHealth>();
+        if (enemy != null)
+        {
+            enemy.TakeDamage(damage, transform.position);
+            Effects.Dust(transform.position, 12, 0.3f, 2f, 1.2f, burstColor);
+            Destroy(gameObject);
+        }
+    }
+}

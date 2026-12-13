@@ -196,7 +196,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -210,7 +210,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -231,10 +231,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -288,19 +288,19 @@ TextureImporter:
       name: Green Corset v2_0
       rect:
         serializedVersion: 2
-        x: 33
-        y: 398
-        width: 15
-        height: 15
+        x: 0
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7df5d40fb8cc5e640800000000000000
+      spriteID: c4e79d82841522343846404cab2ca8e6
       internalID: 5108714253725818839
       vertices: []
       indices: 
@@ -310,19 +310,19 @@ TextureImporter:
       name: Green Corset v2_1
       rect:
         serializedVersion: 2
-        x: 113
-        y: 398
-        width: 15
-        height: 15
+        x: 80
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 542deacbb42db32d0800000000000000
+      spriteID: 97e9b0e2b76cf2548bf4d5c72f5a600c
       internalID: -3297811079388802491
       vertices: []
       indices: 
@@ -332,19 +332,19 @@ TextureImporter:
       name: Green Corset v2_2
       rect:
         serializedVersion: 2
-        x: 193
-        y: 398
-        width: 15
-        height: 16
+        x: 160
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6761fd92b1396f6e0800000000000000
+      spriteID: e1f1555e2b9fed84984c5f60f3dff755
       internalID: -1804092855839418762
       vertices: []
       indices: 
@@ -354,19 +354,19 @@ TextureImporter:
       name: Green Corset v2_3
       rect:
         serializedVersion: 2
-        x: 273
-        y: 398
-        width: 15
-        height: 16
+        x: 240
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f91b5c415d0c60360800000000000000
+      spriteID: d9011a7fd51533b4f931eedd1f1ffee8
       internalID: 7135602681024197023
       vertices: []
       indices: 
@@ -376,130 +376,20 @@ TextureImporter:
       name: Green Corset v2_4
       rect:
         serializedVersion: 2
-        x: 353
-        y: 398
-        width: 15
-        height: 16
+        x: 320
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ad3713b8f6e8d9620800000000000000
+      spriteID: 0d9139ffb896a9b4e9461aacedd72487
       internalID: 2782536754512622554
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Corset v2_5
-      rect:
-        serializedVersion: 2
-        x: 33
-        y: 334
-        width: 15
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b51dc3672d2218190800000000000000
-      internalID: -7962044378892152485
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Corset v2_6
-      rect:
-        serializedVersion: 2
-        x: 113
-        y: 334
-        width: 15
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 429691d75d786c2e0800000000000000
-      internalID: -2105846424752527068
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Corset v2_7
-      rect:
-        serializedVersion: 2
-        x: 193
-        y: 334
-        width: 16
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 53e38eafffd433520800000000000000
-      internalID: 2680571965037100597
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Corset v2_8
-      rect:
-        serializedVersion: 2
-        x: 273
-        y: 335
-        width: 16
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 389c74c9499e653e0800000000000000
-      internalID: -2065206554616411773
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Corset v2_9
-      rect:
-        serializedVersion: 2
-        x: 353
-        y: 334
-        width: 17
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b141cda174f201a40800000000000000
-      internalID: 5336817540873851931
       vertices: []
       indices: 
       edges: []
@@ -508,19 +398,19 @@ TextureImporter:
       name: Green Corset v2_10
       rect:
         serializedVersion: 2
-        x: 433
-        y: 334
-        width: 16
-        height: 15
+        x: 0
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c49a67388443d3850800000000000000
+      spriteID: 66feaf1533904504c80b444637efc6b7
       internalID: 6358295734964889932
       vertices: []
       indices: 
@@ -530,19 +420,19 @@ TextureImporter:
       name: Green Corset v2_11
       rect:
         serializedVersion: 2
-        x: 513
-        y: 334
-        width: 16
-        height: 15
+        x: 80
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4c07fa782457bfd90800000000000000
+      spriteID: 6cb6f076317457c4e8905e72f3edafad
       internalID: -7062922661995777852
       vertices: []
       indices: 
@@ -552,19 +442,19 @@ TextureImporter:
       name: Green Corset v2_12
       rect:
         serializedVersion: 2
-        x: 593
-        y: 335
-        width: 16
-        height: 15
+        x: 160
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8ab833b6c77232150800000000000000
+      spriteID: c0942c5dc162aae4cab70b531ad7ac36
       internalID: 5846560156585003944
       vertices: []
       indices: 
@@ -574,19 +464,19 @@ TextureImporter:
       name: Green Corset v2_13
       rect:
         serializedVersion: 2
-        x: 32
-        y: 278
-        width: 15
-        height: 8
+        x: 240
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b051c58393b8f7160800000000000000
+      spriteID: 5dfc0cb77d7309347bb604da42bbd5c5
       internalID: 7025487021596218635
       vertices: []
       indices: 
@@ -596,19 +486,19 @@ TextureImporter:
       name: Green Corset v2_14
       rect:
         serializedVersion: 2
-        x: 35
-        y: 271
-        width: 9
-        height: 7
+        x: 320
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1b61d4e3963852b90800000000000000
+      spriteID: 2145fefbdff9cb1449b4484d06ad23cb
       internalID: -7267257935652383055
       vertices: []
       indices: 
@@ -618,19 +508,19 @@ TextureImporter:
       name: Green Corset v2_15
       rect:
         serializedVersion: 2
-        x: 112
-        y: 273
-        width: 15
-        height: 12
+        x: 400
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e2efc8c47831932f0800000000000000
+      spriteID: cfab6be14a6dd75448f9196ae7103099
       internalID: -992740771032662482
       vertices: []
       indices: 
@@ -640,19 +530,19 @@ TextureImporter:
       name: Green Corset v2_16
       rect:
         serializedVersion: 2
-        x: 192
-        y: 270
-        width: 16
-        height: 15
+        x: 480
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b4a2a87f32dc158c0800000000000000
+      spriteID: a383bea54c31fe84381b9ec5e7724cd1
       internalID: -4012200238649824693
       vertices: []
       indices: 
@@ -662,64 +552,20 @@ TextureImporter:
       name: Green Corset v2_17
       rect:
         serializedVersion: 2
-        x: 272
-        y: 271
-        width: 16
-        height: 15
+        x: 560
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ff0a7b73159a21430800000000000000
+      spriteID: c0368197d1b211d4fba953acd8a37844
       internalID: 3752247605845270783
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Corset v2_18
-      rect:
-        serializedVersion: 2
-        x: 352
-        y: 271
-        width: 17
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 299c6e25baf6a6280800000000000000
-      internalID: -9049297719626643054
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Corset v2_19
-      rect:
-        serializedVersion: 2
-        x: 432
-        y: 270
-        width: 16
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cab87f218506b1400800000000000000
-      internalID: 295936131914501036
       vertices: []
       indices: 
       edges: []
@@ -728,19 +574,19 @@ TextureImporter:
       name: Green Corset v2_20
       rect:
         serializedVersion: 2
-        x: 512
-        y: 270
-        width: 16
-        height: 15
+        x: 0
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 32543a1e23298e1a0800000000000000
+      spriteID: 7ee4b0c0416f7b84784b2dfe7af1b3d7
       internalID: -6780008491774687965
       vertices: []
       indices: 
@@ -750,19 +596,19 @@ TextureImporter:
       name: Green Corset v2_21
       rect:
         serializedVersion: 2
-        x: 592
-        y: 272
-        width: 16
-        height: 14
+        x: 80
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d0cc6e74ade239de0800000000000000
+      spriteID: bd3ead7c7477230418d7917bc45c613d
       internalID: -1327665950100108275
       vertices: []
       indices: 
@@ -772,19 +618,19 @@ TextureImporter:
       name: Green Corset v2_22
       rect:
         serializedVersion: 2
-        x: 32
-        y: 209
-        width: 15
-        height: 16
+        x: 160
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 42845068b66aa1910800000000000000
+      spriteID: b02de054bb06f804f83d2dfc7eec94ce
       internalID: 1808941181082880036
       vertices: []
       indices: 
@@ -794,19 +640,19 @@ TextureImporter:
       name: Green Corset v2_23
       rect:
         serializedVersion: 2
-        x: 112
-        y: 209
-        width: 15
-        height: 16
+        x: 240
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9a650c8cbeb7ebb70800000000000000
+      spriteID: 631c73fea10685f4d99599c7e219b18e
       internalID: 8916700564855740073
       vertices: []
       indices: 
@@ -816,19 +662,19 @@ TextureImporter:
       name: Green Corset v2_24
       rect:
         serializedVersion: 2
-        x: 192
-        y: 209
-        width: 15
-        height: 16
+        x: 320
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8d140ab8aa5348560800000000000000
+      spriteID: 8ab153ee3661f904bb0fb34664b6ad61
       internalID: 7315030701359776216
       vertices: []
       indices: 
@@ -838,19 +684,19 @@ TextureImporter:
       name: Green Corset v2_25
       rect:
         serializedVersion: 2
-        x: 272
-        y: 209
-        width: 15
-        height: 16
+        x: 400
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8b8ec4a34f755ef10800000000000000
+      spriteID: e80edce9656139147ae746ef55e73bc3
       internalID: 2298339891304261816
       vertices: []
       indices: 
@@ -860,19 +706,19 @@ TextureImporter:
       name: Green Corset v2_26
       rect:
         serializedVersion: 2
-        x: 29
-        y: 157
-        width: 6
-        height: 7
+        x: 480
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2d9686f01c6135d20800000000000000
+      spriteID: ffeb2300b77929447992bc34bd265d58
       internalID: 3265979173216741842
       vertices: []
       indices: 
@@ -882,64 +728,20 @@ TextureImporter:
       name: Green Corset v2_27
       rect:
         serializedVersion: 2
-        x: 31
-        y: 143
-        width: 16
-        height: 22
+        x: 560
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5ed6e458713b562c0800000000000000
+      spriteID: f0d1b097ef02ada45a7138af0d3b1c52
       internalID: -4438944944101626395
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Corset v2_28
-      rect:
-        serializedVersion: 2
-        x: 109
-        y: 157
-        width: 6
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 24e414390d9b296c0800000000000000
-      internalID: -4138040802125197758
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Corset v2_29
-      rect:
-        serializedVersion: 2
-        x: 111
-        y: 143
-        width: 16
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 200ed7dad31b07540800000000000000
-      internalID: 5003694064470450178
       vertices: []
       indices: 
       edges: []
@@ -948,19 +750,19 @@ TextureImporter:
       name: Green Corset v2_30
       rect:
         serializedVersion: 2
-        x: 189
-        y: 157
-        width: 6
-        height: 7
+        x: 0
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8e26429c8c5b7ee60800000000000000
+      spriteID: 05b633910a9e86048b7c71ce00ee57ec
       internalID: 7991555937764926184
       vertices: []
       indices: 
@@ -970,19 +772,19 @@ TextureImporter:
       name: Green Corset v2_31
       rect:
         serializedVersion: 2
-        x: 191
-        y: 143
-        width: 16
-        height: 22
+        x: 80
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 852ac72e47c152540800000000000000
+      spriteID: cd5efd762acf87f478f0bcaa3175c59c
       internalID: 4982419851096924760
       vertices: []
       indices: 
@@ -992,19 +794,19 @@ TextureImporter:
       name: Green Corset v2_32
       rect:
         serializedVersion: 2
-        x: 269
-        y: 157
-        width: 6
-        height: 7
+        x: 160
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fb7cbf96d663afa10800000000000000
+      spriteID: 54f7722aedbbc374db6b04c024065e8c
       internalID: 1943926032721233855
       vertices: []
       indices: 
@@ -1014,152 +816,20 @@ TextureImporter:
       name: Green Corset v2_33
       rect:
         serializedVersion: 2
-        x: 271
-        y: 143
-        width: 16
-        height: 22
+        x: 240
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 083fbc59d0bf8b730800000000000000
+      spriteID: 950dabe1a9288864d86a6117ee7c0095
       internalID: 4015235103567115136
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Corset v2_34
-      rect:
-        serializedVersion: 2
-        x: 33
-        y: 78
-        width: 15
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b3607c584263456d0800000000000000
-      internalID: -3002715521058142661
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Corset v2_35
-      rect:
-        serializedVersion: 2
-        x: 115
-        y: 78
-        width: 16
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b07769ded579074c0800000000000000
-      internalID: -4291764015210268917
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Corset v2_36
-      rect:
-        serializedVersion: 2
-        x: 198
-        y: 79
-        width: 17
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: beafabb15f268ceb0800000000000000
-      internalID: -4699397406289364245
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Corset v2_37
-      rect:
-        serializedVersion: 2
-        x: 278
-        y: 79
-        width: 17
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 68095d950d7d78400800000000000000
-      internalID: 326466787867988102
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Corset v2_38
-      rect:
-        serializedVersion: 2
-        x: 352
-        y: 78
-        width: 13
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e652e9aab2dd94560800000000000000
-      internalID: 7298607850746422638
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Corset v2_39
-      rect:
-        serializedVersion: 2
-        x: 432
-        y: 84
-        width: 13
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 34fe0dc5ff7517020800000000000000
-      internalID: 2337746435867471683
       vertices: []
       indices: 
       edges: []
@@ -1168,19 +838,19 @@ TextureImporter:
       name: Green Corset v2_40
       rect:
         serializedVersion: 2
-        x: 435
-        y: 78
-        width: 10
-        height: 7
+        x: 0
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8148fcc682179f960800000000000000
+      spriteID: 71ca92519c81c8046898d4baac9793f2
       internalID: 7636259061621556248
       vertices: []
       indices: 
@@ -1190,19 +860,19 @@ TextureImporter:
       name: Green Corset v2_41
       rect:
         serializedVersion: 2
-        x: 33
-        y: 14
-        width: 15
-        height: 15
+        x: 80
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: eec01edc31e9d14c0800000000000000
+      spriteID: 2123b993048985b40ae0564c6e8e9cbf
       internalID: -4315119060055421714
       vertices: []
       indices: 
@@ -1212,19 +882,19 @@ TextureImporter:
       name: Green Corset v2_42
       rect:
         serializedVersion: 2
-        x: 111
-        y: 12
-        width: 15
-        height: 15
+        x: 160
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f44fea604f9a433d0800000000000000
+      spriteID: 6623af2298dcdbd4c8d8b8ecae60c601
       internalID: -3227768167368559537
       vertices: []
       indices: 
@@ -1234,152 +904,20 @@ TextureImporter:
       name: Green Corset v2_43
       rect:
         serializedVersion: 2
-        x: 188
-        y: 6
-        width: 16
-        height: 15
+        x: 240
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 29104d9b720f50460800000000000000
+      spriteID: 78bf0be433a3ad9419ff2c407acec133
       internalID: 7207430832088416658
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Corset v2_44
-      rect:
-        serializedVersion: 2
-        x: 268
-        y: 5
-        width: 15
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f8660fc4eadd409d0800000000000000
-      internalID: -2808876526887475569
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Corset v2_45
-      rect:
-        serializedVersion: 2
-        x: 348
-        y: 6
-        width: 15
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e9410d8dd8ef96e00800000000000000
-      internalID: 1038641074266969246
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Corset v2_46
-      rect:
-        serializedVersion: 2
-        x: 425
-        y: 5
-        width: 15
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 383267a8ae965ca20800000000000000
-      internalID: 3081985976071234435
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Corset v2_47
-      rect:
-        serializedVersion: 2
-        x: 503
-        y: 4
-        width: 15
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4d47e94b615e23720800000000000000
-      internalID: 2824571801997046996
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Corset v2_48
-      rect:
-        serializedVersion: 2
-        x: 579
-        y: 1
-        width: 9
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 334aa29480a066520800000000000000
-      internalID: 2694852457731367987
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Corset v2_49
-      rect:
-        serializedVersion: 2
-        x: 584
-        y: 0
-        width: 11
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 86515c08d88a65530800000000000000
-      internalID: 3843444657711551848
       vertices: []
       indices: 
       edges: []
@@ -1388,19 +926,19 @@ TextureImporter:
       name: Green Corset v2_50
       rect:
         serializedVersion: 2
-        x: 659
-        y: 1
-        width: 9
-        height: 9
+        x: 0
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b194fd76ec6ba8f90800000000000000
+      spriteID: 2220a6cc3874dc349971561ea68eb8c1
       internalID: -6950542077270734565
       vertices: []
       indices: 
@@ -1410,19 +948,19 @@ TextureImporter:
       name: Green Corset v2_51
       rect:
         serializedVersion: 2
-        x: 664
-        y: 0
-        width: 11
-        height: 8
+        x: 80
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bb69e162ff37a4ad0800000000000000
+      spriteID: 7661e4022087afe4ea4795cb169f5bd9
       internalID: -2717231885471279429
       vertices: []
       indices: 
@@ -1432,19 +970,19 @@ TextureImporter:
       name: Green Corset v2_52
       rect:
         serializedVersion: 2
-        x: 739
-        y: 1
-        width: 9
-        height: 10
+        x: 160
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a6d9305b6076ea6e0800000000000000
+      spriteID: 9ff9873c395468d4e943c927acd05e1d
       internalID: -1824407520534094486
       vertices: []
       indices: 
@@ -1454,20 +992,284 @@ TextureImporter:
       name: Green Corset v2_53
       rect:
         serializedVersion: 2
-        x: 744
-        y: 0
-        width: 11
-        height: 8
+        x: 240
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f4672425d2107eaa0800000000000000
+      spriteID: ee6e1b44953107b45b16b76857393168
       internalID: -6131931073476397489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Corset v2_54
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7eba0a00596b0e40b9ea70d31240eb7
+      internalID: 343983525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Corset v2_55
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d81fdcfe19364f409bce3146da3458a
+      internalID: 1686072818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Corset v2_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3f513f737ec5ee49aad7b0493cbcc9c
+      internalID: -1387776991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Corset v2_61
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59e1c74085c9cbe4799894c59abb608b
+      internalID: 1434275219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Corset v2_62
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70e9c357fdf1d4b408b5d4a97cc847ee
+      internalID: 1404538339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Corset v2_63
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc7acf425dbf007478acc2cfd735c98f
+      internalID: -670722696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Corset v2_64
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b062eb62c30c78343970f86b8ed30f60
+      internalID: 2105716828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Corset v2_65
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5cec221d7bd0c147be4609a389a631e
+      internalID: -1996871196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Corset v2_66
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb4066df6d5cf324ea72c7faea975b33
+      internalID: -1378512856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Corset v2_67
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02a29db4da67d004b9be075a29a3854b
+      internalID: 1582702744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Corset v2_68
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7da41b1b566b69b4b8eb1ee56618b743
+      internalID: -1388686337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Corset v2_69
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a1c6be08db5ebc44aaa8f130e3b660e
+      internalID: -1823151932
       vertices: []
       indices: 
       edges: []
@@ -1476,7 +1278,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: eca7ef42cb62ed942b32c78ea3e1b8fb
     internalID: 0
     vertices: []
     indices: 
@@ -1496,8 +1298,6 @@ TextureImporter:
       Green Corset v2_15: -992740771032662482
       Green Corset v2_16: -4012200238649824693
       Green Corset v2_17: 3752247605845270783
-      Green Corset v2_18: -9049297719626643054
-      Green Corset v2_19: 295936131914501036
       Green Corset v2_2: -1804092855839418762
       Green Corset v2_20: -6780008491774687965
       Green Corset v2_21: -1327665950100108275
@@ -1507,39 +1307,32 @@ TextureImporter:
       Green Corset v2_25: 2298339891304261816
       Green Corset v2_26: 3265979173216741842
       Green Corset v2_27: -4438944944101626395
-      Green Corset v2_28: -4138040802125197758
-      Green Corset v2_29: 5003694064470450178
       Green Corset v2_3: 7135602681024197023
       Green Corset v2_30: 7991555937764926184
       Green Corset v2_31: 4982419851096924760
       Green Corset v2_32: 1943926032721233855
       Green Corset v2_33: 4015235103567115136
-      Green Corset v2_34: -3002715521058142661
-      Green Corset v2_35: -4291764015210268917
-      Green Corset v2_36: -4699397406289364245
-      Green Corset v2_37: 326466787867988102
-      Green Corset v2_38: 7298607850746422638
-      Green Corset v2_39: 2337746435867471683
       Green Corset v2_4: 2782536754512622554
       Green Corset v2_40: 7636259061621556248
       Green Corset v2_41: -4315119060055421714
       Green Corset v2_42: -3227768167368559537
       Green Corset v2_43: 7207430832088416658
-      Green Corset v2_44: -2808876526887475569
-      Green Corset v2_45: 1038641074266969246
-      Green Corset v2_46: 3081985976071234435
-      Green Corset v2_47: 2824571801997046996
-      Green Corset v2_48: 2694852457731367987
-      Green Corset v2_49: 3843444657711551848
-      Green Corset v2_5: -7962044378892152485
       Green Corset v2_50: -6950542077270734565
       Green Corset v2_51: -2717231885471279429
       Green Corset v2_52: -1824407520534094486
       Green Corset v2_53: -6131931073476397489
-      Green Corset v2_6: -2105846424752527068
-      Green Corset v2_7: 2680571965037100597
-      Green Corset v2_8: -2065206554616411773
-      Green Corset v2_9: 5336817540873851931
+      Green Corset v2_54: 343983525
+      Green Corset v2_55: 1686072818
+      Green Corset v2_60: -1387776991
+      Green Corset v2_61: 1434275219
+      Green Corset v2_62: 1404538339
+      Green Corset v2_63: -670722696
+      Green Corset v2_64: 2105716828
+      Green Corset v2_65: -1996871196
+      Green Corset v2_66: -1378512856
+      Green Corset v2_67: 1582702744
+      Green Corset v2_68: -1388686337
+      Green Corset v2_69: -1823151932
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

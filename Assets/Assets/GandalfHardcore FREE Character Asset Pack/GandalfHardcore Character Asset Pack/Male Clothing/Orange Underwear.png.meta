@@ -160,7 +160,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -174,7 +174,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -195,10 +195,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -252,19 +252,19 @@ TextureImporter:
       name: Orange Underwear_0
       rect:
         serializedVersion: 2
-        x: 34
-        y: 396
-        width: 9
-        height: 7
+        x: 0
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b95708e7af2c737c0800000000000000
+      spriteID: 5a5c2304d5c0ca84c9e4a80721c310f2
       internalID: -4091587355322845797
       vertices: []
       indices: 
@@ -274,19 +274,19 @@ TextureImporter:
       name: Orange Underwear_1
       rect:
         serializedVersion: 2
-        x: 114
-        y: 396
-        width: 9
-        height: 7
+        x: 80
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1d0fdde990a03f410800000000000000
+      spriteID: 4215e95362140b44aa16a56deebedf3c
       internalID: 1509561336535576785
       vertices: []
       indices: 
@@ -296,19 +296,19 @@ TextureImporter:
       name: Orange Underwear_2
       rect:
         serializedVersion: 2
-        x: 194
-        y: 396
-        width: 9
-        height: 7
+        x: 160
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f375323d60be3fe70800000000000000
+      spriteID: c3d3de39d28d0794c9e059fd178122a5
       internalID: 9147913682664249151
       vertices: []
       indices: 
@@ -318,19 +318,19 @@ TextureImporter:
       name: Orange Underwear_3
       rect:
         serializedVersion: 2
-        x: 274
-        y: 396
-        width: 9
-        height: 7
+        x: 240
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 81679174bb33647b0800000000000000
+      spriteID: 540ae9d37b9ed7f4fa702da95a766901
       internalID: -5240444236954241512
       vertices: []
       indices: 
@@ -340,130 +340,20 @@ TextureImporter:
       name: Orange Underwear_4
       rect:
         serializedVersion: 2
-        x: 354
-        y: 396
-        width: 9
-        height: 7
+        x: 320
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4928b2a58887ebf00800000000000000
+      spriteID: bc8462f3c41e1c240aeb510d61cfeb5e
       internalID: 1134476683167629972
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Underwear_5
-      rect:
-        serializedVersion: 2
-        x: 34
-        y: 332
-        width: 7
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 00941cba36b164340800000000000000
-      internalID: 4847592163808200960
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Underwear_6
-      rect:
-        serializedVersion: 2
-        x: 114
-        y: 332
-        width: 8
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 99ed58c86ef9a5280800000000000000
-      internalID: -9053748288326082919
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Underwear_7
-      rect:
-        serializedVersion: 2
-        x: 194
-        y: 333
-        width: 9
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 31e2817a3f6958f90800000000000000
-      internalID: -6951984476551893485
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Underwear_8
-      rect:
-        serializedVersion: 2
-        x: 274
-        y: 333
-        width: 10
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bb2d10ebbe8a624b0800000000000000
-      internalID: -5465495367308946757
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Underwear_9
-      rect:
-        serializedVersion: 2
-        x: 354
-        y: 332
-        width: 10
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a368f809c81fe3430800000000000000
-      internalID: 3764711924551353914
       vertices: []
       indices: 
       edges: []
@@ -472,19 +362,19 @@ TextureImporter:
       name: Orange Underwear_10
       rect:
         serializedVersion: 2
-        x: 434
-        y: 332
-        width: 9
-        height: 7
+        x: 0
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5dd2f1b1c46d04560800000000000000
+      spriteID: fa1e97dad38a78e48be18b4ee0a40450
       internalID: 7296067018701090261
       vertices: []
       indices: 
@@ -494,19 +384,19 @@ TextureImporter:
       name: Orange Underwear_11
       rect:
         serializedVersion: 2
-        x: 513
-        y: 333
-        width: 10
-        height: 7
+        x: 80
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: aeeafef89c7617b80800000000000000
+      spriteID: cefea1a1502fe204f832dcc1ee53cee0
       internalID: -8398817714668327190
       vertices: []
       indices: 
@@ -516,19 +406,19 @@ TextureImporter:
       name: Orange Underwear_12
       rect:
         serializedVersion: 2
-        x: 594
-        y: 333
-        width: 8
-        height: 7
+        x: 160
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4ae4b0fcb8c640bf0800000000000000
+      spriteID: 886c78a4227a24948a5b669481497618
       internalID: -359042722552918364
       vertices: []
       indices: 
@@ -538,19 +428,19 @@ TextureImporter:
       name: Orange Underwear_13
       rect:
         serializedVersion: 2
-        x: 34
-        y: 269
-        width: 10
-        height: 8
+        x: 240
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 74b4ed29b488274e0800000000000000
+      spriteID: d870252bf6b78bc4abf75244955d961f
       internalID: -1985374627549000889
       vertices: []
       indices: 
@@ -560,19 +450,19 @@ TextureImporter:
       name: Orange Underwear_14
       rect:
         serializedVersion: 2
-        x: 114
-        y: 268
-        width: 10
-        height: 7
+        x: 320
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2a3140a75dec9d0b0800000000000000
+      spriteID: efb69afb79e44434590228027d68c9c8
       internalID: -5703300036817579102
       vertices: []
       indices: 
@@ -582,19 +472,19 @@ TextureImporter:
       name: Orange Underwear_15
       rect:
         serializedVersion: 2
-        x: 194
-        y: 270
-        width: 7
-        height: 6
+        x: 400
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 19097d941c5c8ee20800000000000000
+      spriteID: bfa0a2edf9410bb43a3c889dbc416a88
       internalID: 3380168954299781265
       vertices: []
       indices: 
@@ -604,19 +494,19 @@ TextureImporter:
       name: Orange Underwear_16
       rect:
         serializedVersion: 2
-        x: 275
-        y: 271
-        width: 8
-        height: 6
+        x: 480
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b8d310d769296ea70800000000000000
+      spriteID: 34ece8efb9c536a429aafcce60df47ca
       internalID: 8855926892310642059
       vertices: []
       indices: 
@@ -626,64 +516,20 @@ TextureImporter:
       name: Orange Underwear_17
       rect:
         serializedVersion: 2
-        x: 355
-        y: 270
-        width: 9
-        height: 7
+        x: 560
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7adbf9f8df0af1e00800000000000000
+      spriteID: 16e45d78a48007b48a23114773003035
       internalID: 1017709051705802151
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Underwear_18
-      rect:
-        serializedVersion: 2
-        x: 434
-        y: 268
-        width: 9
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9d013d079bb8ed5c0800000000000000
-      internalID: -4188756974829891367
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Underwear_19
-      rect:
-        serializedVersion: 2
-        x: 513
-        y: 269
-        width: 8
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 515c5324d43a95100800000000000000
-      internalID: 97288419183805717
       vertices: []
       indices: 
       edges: []
@@ -692,19 +538,19 @@ TextureImporter:
       name: Orange Underwear_20
       rect:
         serializedVersion: 2
-        x: 593
-        y: 269
-        width: 10
-        height: 7
+        x: 0
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 104bfe41956fde6e0800000000000000
+      spriteID: d1621646c41cba34e8c99efc475b1113
       internalID: -1806517013041925119
       vertices: []
       indices: 
@@ -714,19 +560,19 @@ TextureImporter:
       name: Orange Underwear_21
       rect:
         serializedVersion: 2
-        x: 34
-        y: 208
-        width: 10
-        height: 8
+        x: 80
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 613ecb216f7c8c330800000000000000
+      spriteID: 76998041e3fd6ef409d9b40ecc34d8d3
       internalID: 3731452150966706966
       vertices: []
       indices: 
@@ -736,19 +582,19 @@ TextureImporter:
       name: Orange Underwear_22
       rect:
         serializedVersion: 2
-        x: 114
-        y: 208
-        width: 10
-        height: 8
+        x: 160
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 546b7d062e1b28140800000000000000
+      spriteID: 96ce588a98a389a449d0d729a14366e9
       internalID: 4720530945283176005
       vertices: []
       indices: 
@@ -758,19 +604,19 @@ TextureImporter:
       name: Orange Underwear_23
       rect:
         serializedVersion: 2
-        x: 194
-        y: 208
-        width: 10
-        height: 8
+        x: 240
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: afca3a297364f14c0800000000000000
+      spriteID: 50bf5714323606c4ea7cb303165223c9
       internalID: -4314652713500300038
       vertices: []
       indices: 
@@ -780,19 +626,19 @@ TextureImporter:
       name: Orange Underwear_24
       rect:
         serializedVersion: 2
-        x: 274
-        y: 208
-        width: 10
-        height: 8
+        x: 320
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: af466e16583fe2840800000000000000
+      spriteID: 6ebf6343c30d91c409ae00a8dacb9465
       internalID: 5201362373858190586
       vertices: []
       indices: 
@@ -802,19 +648,19 @@ TextureImporter:
       name: Orange Underwear_25
       rect:
         serializedVersion: 2
-        x: 32
-        y: 144
-        width: 10
-        height: 7
+        x: 400
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 54c4b779f05b7eec0800000000000000
+      spriteID: 2915ff0fbabe4e74f9f8a3ac8e668bf9
       internalID: -3537659903705658299
       vertices: []
       indices: 
@@ -824,19 +670,19 @@ TextureImporter:
       name: Orange Underwear_26
       rect:
         serializedVersion: 2
-        x: 112
-        y: 144
-        width: 10
-        height: 7
+        x: 480
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 00cefa573586da2f0800000000000000
+      spriteID: 97e4af6aaa2be974994a9c94da8b1b77
       internalID: -959996437894009856
       vertices: []
       indices: 
@@ -846,64 +692,20 @@ TextureImporter:
       name: Orange Underwear_27
       rect:
         serializedVersion: 2
-        x: 192
-        y: 144
-        width: 10
-        height: 7
+        x: 560
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8b9a1a4ba2a9b3e00800000000000000
+      spriteID: 12afc599ba64a6249886f7c354cee786
       internalID: 1025582848366717368
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Underwear_28
-      rect:
-        serializedVersion: 2
-        x: 272
-        y: 144
-        width: 10
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 97be59e6ff9bf9e80800000000000000
-      internalID: -8169606692303672455
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Underwear_29
-      rect:
-        serializedVersion: 2
-        x: 34
-        y: 76
-        width: 9
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ef82fdccb020021b0800000000000000
-      internalID: -5683540480036493058
       vertices: []
       indices: 
       edges: []
@@ -912,19 +714,19 @@ TextureImporter:
       name: Orange Underwear_30
       rect:
         serializedVersion: 2
-        x: 114
-        y: 76
-        width: 10
-        height: 7
+        x: 0
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3d7243c23cb4bb230800000000000000
+      spriteID: 9e01080bc09db0b4da361652c0ec2fe6
       internalID: 3655598824173610963
       vertices: []
       indices: 
@@ -934,19 +736,19 @@ TextureImporter:
       name: Orange Underwear_31
       rect:
         serializedVersion: 2
-        x: 198
-        y: 77
-        width: 10
-        height: 7
+        x: 80
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1e565d3a4af6defc0800000000000000
+      spriteID: 0f6ad37767d87d445b908e4a379c1cbd
       internalID: -3463989785464052255
       vertices: []
       indices: 
@@ -956,19 +758,19 @@ TextureImporter:
       name: Orange Underwear_32
       rect:
         serializedVersion: 2
-        x: 277
-        y: 77
-        width: 11
-        height: 7
+        x: 160
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7816bfec4230c1810800000000000000
+      spriteID: 47d16698b25ab4e4ead436df8655e6b9
       internalID: 1737267012884455815
       vertices: []
       indices: 
@@ -978,152 +780,20 @@ TextureImporter:
       name: Orange Underwear_33
       rect:
         serializedVersion: 2
-        x: 354
-        y: 76
-        width: 10
-        height: 7
+        x: 240
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b12424b61c0b79ee0800000000000000
+      spriteID: f8e7e0e2b1bcbd146a4db315147b4183
       internalID: -1254339626424712677
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Underwear_34
-      rect:
-        serializedVersion: 2
-        x: 434
-        y: 76
-        width: 10
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 80e30c88a8851b4a0800000000000000
-      internalID: -6579380228588552696
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Underwear_35
-      rect:
-        serializedVersion: 2
-        x: 34
-        y: 12
-        width: 9
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: fa7e9d9ce21bcd4e0800000000000000
-      internalID: -1955493323672524881
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Underwear_36
-      rect:
-        serializedVersion: 2
-        x: 112
-        y: 10
-        width: 9
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9627209d4569f2560800000000000000
-      internalID: 7291211612898357865
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Underwear_37
-      rect:
-        serializedVersion: 2
-        x: 188
-        y: 5
-        width: 9
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e73a6e6792ae4e580800000000000000
-      internalID: -8798650308165721218
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Underwear_38
-      rect:
-        serializedVersion: 2
-        x: 348
-        y: 5
-        width: 8
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 77dce0d7684efd390800000000000000
-      internalID: -7791257564052796041
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Underwear_39
-      rect:
-        serializedVersion: 2
-        x: 426
-        y: 4
-        width: 9
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 67e9cfa7777589ce0800000000000000
-      internalID: -1398271513622438282
       vertices: []
       indices: 
       edges: []
@@ -1132,19 +802,19 @@ TextureImporter:
       name: Orange Underwear_40
       rect:
         serializedVersion: 2
-        x: 505
-        y: 0
-        width: 250
-        height: 12
+        x: 0
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 14c69b41a3e94f650800000000000000
+      spriteID: b9ab0337d99a53444946e4549512f68c
       internalID: 6265806953872190529
       vertices: []
       indices: 
@@ -1154,20 +824,416 @@ TextureImporter:
       name: Orange Underwear_41
       rect:
         serializedVersion: 2
-        x: 268
-        y: 4
-        width: 8
-        height: 7
+        x: 80
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 11b359de0f8db1020800000000000000
+      spriteID: 6bc91cdb0e89c73409a01c8eb329f03e
       internalID: 2313681362874612497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Underwear_42
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 128
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93f5c70987f224c48a2f8f7b1021c3c1
+      internalID: -871795300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Underwear_43
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 128
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7b1efb2de6a6c847bbad2e3f75f0617
+      internalID: 99699330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Underwear_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ea681ce64c944940a971e2a9eae0ccd
+      internalID: -1380360062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Underwear_51
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ade1eb46373cfef43bf978dafff73235
+      internalID: 1290290617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Underwear_52
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5be5d4110653b143bf8781852e0dc8d
+      internalID: 16689559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Underwear_53
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e38f9f59c98a2a04e8d5f5f37ad24659
+      internalID: -1360944533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Underwear_54
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1ce7bf7df1a0ff4d97c2f43d14dfb52
+      internalID: -816422661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Underwear_55
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47a56709642add246b704e856d7f5b6e
+      internalID: -784391734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Underwear_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec9b67631f160b64eb24e02608c94795
+      internalID: -1105776735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Underwear_61
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8adb19ef34ddcd4ebcf37912a4ea342
+      internalID: 2043063636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Underwear_62
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f59f6a6b7b6c0a84abbe207b546d1a54
+      internalID: 1183012115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Underwear_63
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e08e4915ad40e634b9f2208ba6e286af
+      internalID: -801234095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Underwear_64
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54e18a39f0f2b0f4db6cc77c72679d56
+      internalID: -607781848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Underwear_65
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d16fe93d64886af4295335862fe41402
+      internalID: 1905142367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Underwear_66
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64fd0578f40bae34fbb32f3bfb563770
+      internalID: 443854325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Underwear_67
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7d0023078be09b4a98ee774be27c51e
+      internalID: 802581133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Underwear_68
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3184a14c468f8542be02315aa8a02a2
+      internalID: -1106660947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Underwear_69
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9519a7aa02465b4ba624b6a8d855637
+      internalID: -1746883181
       vertices: []
       indices: 
       edges: []
@@ -1176,7 +1242,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: b5861f726298f4c4ab6c64a31eb6d6ab
     internalID: 0
     vertices: []
     indices: 
@@ -1196,8 +1262,6 @@ TextureImporter:
       Orange Underwear_15: 3380168954299781265
       Orange Underwear_16: 8855926892310642059
       Orange Underwear_17: 1017709051705802151
-      Orange Underwear_18: -4188756974829891367
-      Orange Underwear_19: 97288419183805717
       Orange Underwear_2: 9147913682664249151
       Orange Underwear_20: -1806517013041925119
       Orange Underwear_21: 3731452150966706966
@@ -1207,27 +1271,32 @@ TextureImporter:
       Orange Underwear_25: -3537659903705658299
       Orange Underwear_26: -959996437894009856
       Orange Underwear_27: 1025582848366717368
-      Orange Underwear_28: -8169606692303672455
-      Orange Underwear_29: -5683540480036493058
       Orange Underwear_3: -5240444236954241512
       Orange Underwear_30: 3655598824173610963
       Orange Underwear_31: -3463989785464052255
       Orange Underwear_32: 1737267012884455815
       Orange Underwear_33: -1254339626424712677
-      Orange Underwear_34: -6579380228588552696
-      Orange Underwear_35: -1955493323672524881
-      Orange Underwear_36: 7291211612898357865
-      Orange Underwear_37: -8798650308165721218
-      Orange Underwear_38: -7791257564052796041
-      Orange Underwear_39: -1398271513622438282
       Orange Underwear_4: 1134476683167629972
       Orange Underwear_40: 6265806953872190529
       Orange Underwear_41: 2313681362874612497
-      Orange Underwear_5: 4847592163808200960
-      Orange Underwear_6: -9053748288326082919
-      Orange Underwear_7: -6951984476551893485
-      Orange Underwear_8: -5465495367308946757
-      Orange Underwear_9: 3764711924551353914
+      Orange Underwear_42: -871795300
+      Orange Underwear_43: 99699330
+      Orange Underwear_50: -1380360062
+      Orange Underwear_51: 1290290617
+      Orange Underwear_52: 16689559
+      Orange Underwear_53: -1360944533
+      Orange Underwear_54: -816422661
+      Orange Underwear_55: -784391734
+      Orange Underwear_60: -1105776735
+      Orange Underwear_61: 2043063636
+      Orange Underwear_62: 1183012115
+      Orange Underwear_63: -801234095
+      Orange Underwear_64: -607781848
+      Orange Underwear_65: 1905142367
+      Orange Underwear_66: 443854325
+      Orange Underwear_67: 802581133
+      Orange Underwear_68: -1106660947
+      Orange Underwear_69: -1746883181
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

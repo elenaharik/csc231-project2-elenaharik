@@ -23,8 +23,8 @@ public static class Effects
     // effects
     // ---------------------------------------------------------------
 
-    // puffs of dust that spread sideways and float up a little
-    public static void Dust(Vector2 position, int count, float spread = 0.3f, float speed = 1f, float size = 1f)
+    // puffs of dust that spread sideways and float up a little (brown, unless you give another color)
+    public static void Dust(Vector2 position, int count, float spread = 0.3f, float speed = 1f, float size = 1f, Color? color = null)
     {
         for (int i = 0; i < count; i++)
         {
@@ -32,7 +32,7 @@ public static class Effects
             Vector2 velocity = new Vector2(side * Random.Range(0.4f, 1f) * speed, Random.Range(0.2f, 0.7f) * speed);
             Vector2 start = position + new Vector2(Random.Range(-spread, spread), 0.05f);
 
-            SimpleParticle p = Spawn(DotSprite, start, velocity, dustColor, EffectsOrder);
+            SimpleParticle p = Spawn(DotSprite, start, velocity, color ?? dustColor, EffectsOrder);
             p.life = Random.Range(0.3f, 0.5f);
             p.startSize = size * Random.Range(0.8f, 1.2f);
             p.endSize = p.startSize * 1.8f;

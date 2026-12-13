@@ -277,7 +277,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -291,7 +291,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -312,10 +312,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -369,19 +369,19 @@ TextureImporter:
       name: Red Panties and Bra_0
       rect:
         serializedVersion: 2
-        x: 33
-        y: 406
-        width: 11
-        height: 6
+        x: 0
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: eb4d5fa534812dec0800000000000000
+      spriteID: 74a14174b4c34044f988b7d7150e9d39
       internalID: -3543743279219223362
       vertices: []
       indices: 
@@ -391,19 +391,19 @@ TextureImporter:
       name: Red Panties and Bra_1
       rect:
         serializedVersion: 2
-        x: 113
-        y: 406
-        width: 11
-        height: 6
+        x: 80
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0114483418319bcf0800000000000000
+      spriteID: 13d0372eed071dd4bba0f4e115c89292
       internalID: -236136059555790576
       vertices: []
       indices: 
@@ -413,19 +413,19 @@ TextureImporter:
       name: Red Panties and Bra_2
       rect:
         serializedVersion: 2
-        x: 193
-        y: 407
-        width: 11
-        height: 6
+        x: 160
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a103677e2200f3170800000000000000
+      spriteID: 8525ad22c9562744fb90456abd36c762
       internalID: 8160241199730798618
       vertices: []
       indices: 
@@ -435,19 +435,19 @@ TextureImporter:
       name: Red Panties and Bra_3
       rect:
         serializedVersion: 2
-        x: 273
-        y: 407
-        width: 11
-        height: 6
+        x: 240
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 97cb7fa60949bd6f0800000000000000
+      spriteID: c42d56e8ccb0d1d4c84776c6645e50d0
       internalID: -658769572488823687
       vertices: []
       indices: 
@@ -457,130 +457,20 @@ TextureImporter:
       name: Red Panties and Bra_4
       rect:
         serializedVersion: 2
-        x: 353
-        y: 407
-        width: 11
-        height: 6
+        x: 320
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4e6e9c94a5f658b40800000000000000
+      spriteID: 4d55b5d2f7fe40f49ad184c1dff602b4
       internalID: 5441878158322820836
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_5
-      rect:
-        serializedVersion: 2
-        x: 35
-        y: 398
-        width: 10
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1aedabad5a15d93c0800000000000000
-      internalID: -4351231892188897631
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_6
-      rect:
-        serializedVersion: 2
-        x: 115
-        y: 398
-        width: 10
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4b1ad269c0a4e0c10800000000000000
-      internalID: 2021634700655567284
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_7
-      rect:
-        serializedVersion: 2
-        x: 195
-        y: 398
-        width: 10
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: aa98de51b2b250dc0800000000000000
-      internalID: -3673482456999294550
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_8
-      rect:
-        serializedVersion: 2
-        x: 275
-        y: 398
-        width: 10
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 035942d0764d496e0800000000000000
-      internalID: -1831605609365727952
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_9
-      rect:
-        serializedVersion: 2
-        x: 355
-        y: 398
-        width: 10
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d14d4dbd1eccfd060800000000000000
-      internalID: 6980523217875424285
       vertices: []
       indices: 
       edges: []
@@ -589,19 +479,19 @@ TextureImporter:
       name: Red Panties and Bra_10
       rect:
         serializedVersion: 2
-        x: 33
-        y: 334
-        width: 11
-        height: 14
+        x: 0
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 58d9400a13d0e0f30800000000000000
+      spriteID: f50c964b782887d4faa2de1918e79186
       internalID: 4543583580852624773
       vertices: []
       indices: 
@@ -611,19 +501,19 @@ TextureImporter:
       name: Red Panties and Bra_11
       rect:
         serializedVersion: 2
-        x: 113
-        y: 334
-        width: 11
-        height: 14
+        x: 80
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: dae29f8eb40791f10800000000000000
+      spriteID: 34ee31fce7c72f144aed2d2d34d720db
       internalID: 2240945760927035053
       vertices: []
       indices: 
@@ -633,19 +523,19 @@ TextureImporter:
       name: Red Panties and Bra_12
       rect:
         serializedVersion: 2
-        x: 193
-        y: 342
-        width: 11
-        height: 6
+        x: 160
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: caf71d24500f180d0800000000000000
+      spriteID: 967e40c95021fda40b9676a3390341ff
       internalID: -3422190336438337620
       vertices: []
       indices: 
@@ -655,19 +545,19 @@ TextureImporter:
       name: Red Panties and Bra_13
       rect:
         serializedVersion: 2
-        x: 273
-        y: 343
-        width: 11
-        height: 6
+        x: 240
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7dc96ca9b31cf17b0800000000000000
+      spriteID: 9d67c655fe4184c44bbb7eb5d80e9251
       internalID: -5251266178746770217
       vertices: []
       indices: 
@@ -677,19 +567,19 @@ TextureImporter:
       name: Red Panties and Bra_14
       rect:
         serializedVersion: 2
-        x: 353
-        y: 342
-        width: 11
-        height: 6
+        x: 320
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 616134a00ac31b7c0800000000000000
+      spriteID: c3de2663c4d5dd74c978d4cc3de2965b
       internalID: -4057395131219503594
       vertices: []
       indices: 
@@ -699,19 +589,19 @@ TextureImporter:
       name: Red Panties and Bra_15
       rect:
         serializedVersion: 2
-        x: 433
-        y: 342
-        width: 11
-        height: 6
+        x: 400
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ee3ae3dca44096f80800000000000000
+      spriteID: 13f7556d3138b984e96aa1bce2d59149
       internalID: -8112948534413712402
       vertices: []
       indices: 
@@ -721,19 +611,19 @@ TextureImporter:
       name: Red Panties and Bra_16
       rect:
         serializedVersion: 2
-        x: 513
-        y: 342
-        width: 11
-        height: 6
+        x: 480
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f4704553b78523050800000000000000
+      spriteID: ef06c3c895e9f3f47aa55d3229ae743d
       internalID: 5778778558068688719
       vertices: []
       indices: 
@@ -743,64 +633,20 @@ TextureImporter:
       name: Red Panties and Bra_17
       rect:
         serializedVersion: 2
-        x: 593
-        y: 343
-        width: 11
-        height: 6
+        x: 560
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8e9ddacf7d1aae9c0800000000000000
+      spriteID: 9cbee65447870034ca8d986e8e43bbf2
       internalID: -3897124578506450456
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_18
-      rect:
-        serializedVersion: 2
-        x: 196
-        y: 335
-        width: 9
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4e50b9c96f889c8f0800000000000000
-      internalID: -519733689213843996
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_19
-      rect:
-        serializedVersion: 2
-        x: 276
-        y: 335
-        width: 9
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 33db194a4fbb3fbb0800000000000000
-      internalID: -4903368909868909261
       vertices: []
       indices: 
       edges: []
@@ -809,19 +655,19 @@ TextureImporter:
       name: Red Panties and Bra_20
       rect:
         serializedVersion: 2
-        x: 356
-        y: 334
-        width: 9
-        height: 6
+        x: 0
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8fa84cb851ec13640800000000000000
+      spriteID: 2133bde59f2aa8441ab6c298deb9c987
       internalID: 5058050448448326392
       vertices: []
       indices: 
@@ -831,19 +677,19 @@ TextureImporter:
       name: Red Panties and Bra_21
       rect:
         serializedVersion: 2
-        x: 436
-        y: 334
-        width: 9
-        height: 6
+        x: 80
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 930e92d755ce63f20800000000000000
+      spriteID: 94609d1bbc439d44291e0c440a01f143
       internalID: 3402166420441260089
       vertices: []
       indices: 
@@ -853,19 +699,19 @@ TextureImporter:
       name: Red Panties and Bra_22
       rect:
         serializedVersion: 2
-        x: 516
-        y: 335
-        width: 9
-        height: 6
+        x: 160
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 49394a5a0cc53f560800000000000000
+      spriteID: 664cdffd17ef2a54087a7ddf97aead90
       internalID: 7346317399653913492
       vertices: []
       indices: 
@@ -875,19 +721,19 @@ TextureImporter:
       name: Red Panties and Bra_23
       rect:
         serializedVersion: 2
-        x: 595
-        y: 335
-        width: 9
-        height: 6
+        x: 240
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 524272f111d213170800000000000000
+      spriteID: 8cfe245bcbcb66f4da85d51d065ff255
       internalID: 8156349951705031717
       vertices: []
       indices: 
@@ -897,19 +743,19 @@ TextureImporter:
       name: Red Panties and Bra_24
       rect:
         serializedVersion: 2
-        x: 32
-        y: 279
-        width: 11
-        height: 6
+        x: 320
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e2152a8119607f840800000000000000
+      spriteID: d3689c69626b25a47a9b426a5ecda1e6
       internalID: 5257678310231658798
       vertices: []
       indices: 
@@ -919,19 +765,19 @@ TextureImporter:
       name: Red Panties and Bra_25
       rect:
         serializedVersion: 2
-        x: 35
-        y: 271
-        width: 9
-        height: 6
+        x: 400
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2f369cb54fee995b0800000000000000
+      spriteID: 2a2cb67aa874a974f94c1600762dfa69
       internalID: -5360991148128508942
       vertices: []
       indices: 
@@ -941,19 +787,19 @@ TextureImporter:
       name: Red Panties and Bra_26
       rect:
         serializedVersion: 2
-        x: 112
-        y: 273
-        width: 12
-        height: 11
+        x: 480
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 599e4a3d3396b2c10800000000000000
+      spriteID: 5bc80ab55860ddb4895f28eeacbf80d3
       internalID: 2029831728375589269
       vertices: []
       indices: 
@@ -963,64 +809,20 @@ TextureImporter:
       name: Red Panties and Bra_27
       rect:
         serializedVersion: 2
-        x: 192
-        y: 271
-        width: 11
-        height: 13
+        x: 560
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 149b244f1e13fafa0800000000000000
+      spriteID: a9c70021f1e12c94f8f83c12cfcde0af
       internalID: -5787352149612381887
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_28
-      rect:
-        serializedVersion: 2
-        x: 272
-        y: 279
-        width: 11
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 56a6c60b3e5dc9970800000000000000
-      internalID: 8763114148850330213
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_29
-      rect:
-        serializedVersion: 2
-        x: 275
-        y: 271
-        width: 9
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: afbbe0d3cd4a08d30800000000000000
-      internalID: 4431723299156704250
       vertices: []
       indices: 
       edges: []
@@ -1029,19 +831,19 @@ TextureImporter:
       name: Red Panties and Bra_30
       rect:
         serializedVersion: 2
-        x: 352
-        y: 279
-        width: 11
-        height: 6
+        x: 0
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 531839e7f4b2b2e00800000000000000
+      spriteID: b9ac19bd96819ef41ba4532f5530786b
       internalID: 1020957360955556149
       vertices: []
       indices: 
@@ -1051,19 +853,19 @@ TextureImporter:
       name: Red Panties and Bra_31
       rect:
         serializedVersion: 2
-        x: 355
-        y: 271
-        width: 9
-        height: 6
+        x: 80
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3a0835a2cd190dbe0800000000000000
+      spriteID: d772083d14776364c90ce7955070cd23
       internalID: -1454502304851722077
       vertices: []
       indices: 
@@ -1073,19 +875,19 @@ TextureImporter:
       name: Red Panties and Bra_32
       rect:
         serializedVersion: 2
-        x: 432
-        y: 278
-        width: 11
-        height: 6
+        x: 160
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2146a2da5d08e39b0800000000000000
+      spriteID: 9d20dc416f1388548848024c6e161d41
       internalID: -5098496072915196910
       vertices: []
       indices: 
@@ -1095,152 +897,20 @@ TextureImporter:
       name: Red Panties and Bra_33
       rect:
         serializedVersion: 2
-        x: 435
-        y: 270
-        width: 9
-        height: 6
+        x: 240
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b8284ef6dca943a50800000000000000
+      spriteID: 440bfa78df4a9704190c01c20a7a6549
       internalID: 6499990369338688139
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_34
-      rect:
-        serializedVersion: 2
-        x: 512
-        y: 271
-        width: 11
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 248709d623bdf2140800000000000000
-      internalID: 4697213946003748930
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_35
-      rect:
-        serializedVersion: 2
-        x: 592
-        y: 272
-        width: 11
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e4d6825e693886af0800000000000000
-      internalID: -402927482536694450
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_36
-      rect:
-        serializedVersion: 2
-        x: 32
-        y: 217
-        width: 11
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c121a2ee308f2d760800000000000000
-      internalID: 7481314626780140060
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_37
-      rect:
-        serializedVersion: 2
-        x: 112
-        y: 217
-        width: 11
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c92a2c6d0b7c9beb0800000000000000
-      internalID: -4703508773480521060
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_38
-      rect:
-        serializedVersion: 2
-        x: 192
-        y: 217
-        width: 11
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 77f860f52fd1a2c60800000000000000
-      internalID: 7794075031931621239
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_39
-      rect:
-        serializedVersion: 2
-        x: 272
-        y: 217
-        width: 11
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bb388bb20fa7b3e20800000000000000
-      internalID: 3331391521314866107
       vertices: []
       indices: 
       edges: []
@@ -1249,19 +919,19 @@ TextureImporter:
       name: Red Panties and Bra_40
       rect:
         serializedVersion: 2
-        x: 34
-        y: 209
-        width: 10
-        height: 6
+        x: 0
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a4fd81454f8a8a8c0800000000000000
+      spriteID: 80a374a08c68f0d4d8eb56f652262c04
       internalID: -3987751702700171446
       vertices: []
       indices: 
@@ -1271,19 +941,19 @@ TextureImporter:
       name: Red Panties and Bra_41
       rect:
         serializedVersion: 2
-        x: 114
-        y: 209
-        width: 10
-        height: 6
+        x: 80
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 25c5ee1e2ecd75f00800000000000000
+      spriteID: a973cac60d4a57b44b66cf88f0eb4bd2
       internalID: 1105595100553960530
       vertices: []
       indices: 
@@ -1293,19 +963,19 @@ TextureImporter:
       name: Red Panties and Bra_42
       rect:
         serializedVersion: 2
-        x: 194
-        y: 209
-        width: 10
-        height: 6
+        x: 160
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3a1920379b9632070800000000000000
+      spriteID: 42d39ee1ee54bbc4b94ee0a12a93860d
       internalID: 8080418401652216227
       vertices: []
       indices: 
@@ -1315,152 +985,20 @@ TextureImporter:
       name: Red Panties and Bra_43
       rect:
         serializedVersion: 2
-        x: 274
-        y: 209
-        width: 10
-        height: 6
+        x: 240
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 329b9bac41b9bbc90800000000000000
+      spriteID: 724cd51d7e3b69d478f6e3acecf7370a
       internalID: -7152953069545080541
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_44
-      rect:
-        serializedVersion: 2
-        x: 31
-        y: 152
-        width: 11
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8ca5ae9e593078d60800000000000000
-      internalID: 7892280814399544008
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_45
-      rect:
-        serializedVersion: 2
-        x: 111
-        y: 152
-        width: 11
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f711b66f5003e5280800000000000000
-      internalID: -9052745398800936577
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_46
-      rect:
-        serializedVersion: 2
-        x: 191
-        y: 152
-        width: 11
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 638bf65c9d6a0f780800000000000000
-      internalID: -8651231429928175562
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_47
-      rect:
-        serializedVersion: 2
-        x: 271
-        y: 152
-        width: 11
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7efdae43f5fc1efe0800000000000000
-      internalID: -1161419221068226585
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_48
-      rect:
-        serializedVersion: 2
-        x: 32
-        y: 143
-        width: 10
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 902de17726436a520800000000000000
-      internalID: 2712913423047250441
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_49
-      rect:
-        serializedVersion: 2
-        x: 112
-        y: 143
-        width: 10
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a2c3b3b0612a2f520800000000000000
-      internalID: 2734426139328724010
       vertices: []
       indices: 
       edges: []
@@ -1469,19 +1007,19 @@ TextureImporter:
       name: Red Panties and Bra_50
       rect:
         serializedVersion: 2
-        x: 192
-        y: 143
-        width: 10
-        height: 8
+        x: 0
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a846c053d7256bb20800000000000000
+      spriteID: 87fb1abaef7cdaa44b61271d18535633
       internalID: 3149795687106634890
       vertices: []
       indices: 
@@ -1491,19 +1029,19 @@ TextureImporter:
       name: Red Panties and Bra_51
       rect:
         serializedVersion: 2
-        x: 272
-        y: 143
-        width: 10
-        height: 8
+        x: 80
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 65c55113f0445dd10800000000000000
+      spriteID: 7ea89c3a21a277c4a856e3ce0dc89940
       internalID: 2149699229177961558
       vertices: []
       indices: 
@@ -1513,19 +1051,19 @@ TextureImporter:
       name: Red Panties and Bra_52
       rect:
         serializedVersion: 2
-        x: 33
-        y: 86
-        width: 11
-        height: 6
+        x: 160
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f1fb9a26aa5119340800000000000000
+      spriteID: df9ae46918f759140af4cab33326844b
       internalID: 4868696493708132127
       vertices: []
       indices: 
@@ -1535,19 +1073,19 @@ TextureImporter:
       name: Red Panties and Bra_53
       rect:
         serializedVersion: 2
-        x: 115
-        y: 86
-        width: 11
-        height: 6
+        x: 240
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3c66823893c63e370800000000000000
+      spriteID: b80a475c3ad7ea141858a3f049925bda
       internalID: 8350637128344430275
       vertices: []
       indices: 
@@ -1557,19 +1095,19 @@ TextureImporter:
       name: Red Panties and Bra_54
       rect:
         serializedVersion: 2
-        x: 198
-        y: 87
-        width: 11
-        height: 6
+        x: 320
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2f093f9c0eaaa73b0800000000000000
+      spriteID: d665e6f484f14a54db816fb413136947
       internalID: -5513906911324172046
       vertices: []
       indices: 
@@ -1579,108 +1117,20 @@ TextureImporter:
       name: Red Panties and Bra_55
       rect:
         serializedVersion: 2
-        x: 278
-        y: 87
-        width: 11
-        height: 6
+        x: 400
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8c5d6bbc2f0dd04a0800000000000000
+      spriteID: c252d0cebbccb684894b7097acd191d4
       internalID: -6625409735573711416
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_56
-      rect:
-        serializedVersion: 2
-        x: 352
-        y: 78
-        width: 13
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ff8155c770ef802a0800000000000000
-      internalID: -6770882731647362817
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_57
-      rect:
-        serializedVersion: 2
-        x: 432
-        y: 86
-        width: 10
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7870d4f210946b980800000000000000
-      internalID: -8523544975314712697
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_58
-      rect:
-        serializedVersion: 2
-        x: 35
-        y: 78
-        width: 10
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1c42c23d9afa0d460800000000000000
-      internalID: 7264499342875829441
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_59
-      rect:
-        serializedVersion: 2
-        x: 116
-        y: 78
-        width: 10
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5eec3aed5add59540800000000000000
-      internalID: 5014157464621534949
       vertices: []
       indices: 
       edges: []
@@ -1689,19 +1139,19 @@ TextureImporter:
       name: Red Panties and Bra_60
       rect:
         serializedVersion: 2
-        x: 199
-        y: 79
-        width: 10
-        height: 6
+        x: 0
+        y: 0
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: eb8c92041f070f0b0800000000000000
+      spriteID: a1d14672c4e59fd4dbc8222713cc4100
       internalID: -5696929347157768002
       vertices: []
       indices: 
@@ -1711,19 +1161,19 @@ TextureImporter:
       name: Red Panties and Bra_61
       rect:
         serializedVersion: 2
-        x: 279
-        y: 79
-        width: 10
-        height: 6
+        x: 80
+        y: 0
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 22bdb2409bac16340800000000000000
+      spriteID: 5dd5e853aa3cc944f9b48150a26ebc1e
       internalID: 4855384769269848866
       vertices: []
       indices: 
@@ -1733,19 +1183,19 @@ TextureImporter:
       name: Red Panties and Bra_62
       rect:
         serializedVersion: 2
-        x: 435
-        y: 78
-        width: 10
-        height: 6
+        x: 160
+        y: 0
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9d84528dedd472540800000000000000
+      spriteID: 8f346683abcc7cc4db81c5154d0af02e
       internalID: 4983037132213143769
       vertices: []
       indices: 
@@ -1755,19 +1205,19 @@ TextureImporter:
       name: Red Panties and Bra_63
       rect:
         serializedVersion: 2
-        x: 33
-        y: 22
-        width: 11
-        height: 6
+        x: 240
+        y: 0
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c415f8595f030a2c0800000000000000
+      spriteID: 5984bb9dcd6ca05459fe523522ebeeb4
       internalID: -4422481002743508660
       vertices: []
       indices: 
@@ -1777,19 +1227,19 @@ TextureImporter:
       name: Red Panties and Bra_64
       rect:
         serializedVersion: 2
-        x: 111
-        y: 20
-        width: 11
-        height: 6
+        x: 320
+        y: 0
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 44570a8dfe2c6caf0800000000000000
+      spriteID: 6b48bb3c4a01c4445b479f6998588f67
       internalID: -376399183451491004
       vertices: []
       indices: 
@@ -1799,19 +1249,19 @@ TextureImporter:
       name: Red Panties and Bra_65
       rect:
         serializedVersion: 2
-        x: 35
-        y: 14
-        width: 10
-        height: 6
+        x: 400
+        y: 0
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c01b906922ad446d0800000000000000
+      spriteID: 0b867e22037e3bd42921cd1a84b506dd
       internalID: -3007038809095687924
       vertices: []
       indices: 
@@ -1821,19 +1271,19 @@ TextureImporter:
       name: Red Panties and Bra_66
       rect:
         serializedVersion: 2
-        x: 113
-        y: 12
-        width: 10
-        height: 6
+        x: 480
+        y: 0
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 866ff9c425133a210800000000000000
+      spriteID: 5d761b9c5fc97154d8a671f5de1cef72
       internalID: 1342971343429170792
       vertices: []
       indices: 
@@ -1843,19 +1293,19 @@ TextureImporter:
       name: Red Panties and Bra_67
       rect:
         serializedVersion: 2
-        x: 188
-        y: 14
-        width: 11
-        height: 6
+        x: 560
+        y: 0
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8de70cdea282c8f10800000000000000
+      spriteID: 3cbe2e1122dadcd40a667d2c3d113cdf
       internalID: 2273236076757810904
       vertices: []
       indices: 
@@ -1865,19 +1315,19 @@ TextureImporter:
       name: Red Panties and Bra_68
       rect:
         serializedVersion: 2
-        x: 268
-        y: 12
-        width: 11
-        height: 6
+        x: 640
+        y: 0
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3d1e4d25fab81fe10800000000000000
+      spriteID: 2bfbd13ec5677bc4b9bb8169ef13d595
       internalID: 2229716875650326995
       vertices: []
       indices: 
@@ -1887,262 +1337,20 @@ TextureImporter:
       name: Red Panties and Bra_69
       rect:
         serializedVersion: 2
-        x: 348
-        y: 14
-        width: 11
-        height: 6
+        x: 720
+        y: 0
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 204ccffcb8a6348b0800000000000000
+      spriteID: 4dc5342cc49ec284baf54f4da4a7693a
       internalID: -5169170798568750078
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_70
-      rect:
-        serializedVersion: 2
-        x: 425
-        y: 13
-        width: 11
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 93c2c232e0210a210800000000000000
-      internalID: 1342092540885347385
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_71
-      rect:
-        serializedVersion: 2
-        x: 503
-        y: 13
-        width: 11
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7c6090755a55eb450800000000000000
-      internalID: 6106412313379145415
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_72
-      rect:
-        serializedVersion: 2
-        x: 190
-        y: 6
-        width: 10
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 66265e027d164e050800000000000000
-      internalID: 5828891394322031206
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_73
-      rect:
-        serializedVersion: 2
-        x: 270
-        y: 5
-        width: 10
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cfe16ae5fd0513da0800000000000000
-      internalID: -5966899110993322244
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_74
-      rect:
-        serializedVersion: 2
-        x: 350
-        y: 6
-        width: 10
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a91e639b839b41840800000000000000
-      internalID: 5193979923541713306
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_75
-      rect:
-        serializedVersion: 2
-        x: 428
-        y: 5
-        width: 10
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3183f34d35f16de00800000000000000
-      internalID: 1069076406450731027
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_76
-      rect:
-        serializedVersion: 2
-        x: 507
-        y: 5
-        width: 10
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e15867bd5ef3d5ac0800000000000000
-      internalID: -3864862648751979234
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_77
-      rect:
-        serializedVersion: 2
-        x: 579
-        y: 0
-        width: 15
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7190062ecc9318ab0800000000000000
-      internalID: -5007657758525224681
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_78
-      rect:
-        serializedVersion: 2
-        x: 659
-        y: 0
-        width: 15
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 04aac19a7ccd8fb70800000000000000
-      internalID: 8933132610983209536
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_79
-      rect:
-        serializedVersion: 2
-        x: 739
-        y: 2
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 13c853ec6428eebc0800000000000000
-      internalID: -3751918198934107087
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Red Panties and Bra_80
-      rect:
-        serializedVersion: 2
-        x: 747
-        y: 0
-        width: 7
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 535a6def3e0e7e8c0800000000000000
-      internalID: -3969957276666125003
       vertices: []
       indices: 
       edges: []
@@ -2151,7 +1359,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: c6bc9fd8db5680e41bee5a9f3ba76e3f
     internalID: 0
     vertices: []
     indices: 
@@ -2171,8 +1379,6 @@ TextureImporter:
       Red Panties and Bra_15: -8112948534413712402
       Red Panties and Bra_16: 5778778558068688719
       Red Panties and Bra_17: -3897124578506450456
-      Red Panties and Bra_18: -519733689213843996
-      Red Panties and Bra_19: -4903368909868909261
       Red Panties and Bra_2: 8160241199730798618
       Red Panties and Bra_20: 5058050448448326392
       Red Panties and Bra_21: 3402166420441260089
@@ -2182,42 +1388,22 @@ TextureImporter:
       Red Panties and Bra_25: -5360991148128508942
       Red Panties and Bra_26: 2029831728375589269
       Red Panties and Bra_27: -5787352149612381887
-      Red Panties and Bra_28: 8763114148850330213
-      Red Panties and Bra_29: 4431723299156704250
       Red Panties and Bra_3: -658769572488823687
       Red Panties and Bra_30: 1020957360955556149
       Red Panties and Bra_31: -1454502304851722077
       Red Panties and Bra_32: -5098496072915196910
       Red Panties and Bra_33: 6499990369338688139
-      Red Panties and Bra_34: 4697213946003748930
-      Red Panties and Bra_35: -402927482536694450
-      Red Panties and Bra_36: 7481314626780140060
-      Red Panties and Bra_37: -4703508773480521060
-      Red Panties and Bra_38: 7794075031931621239
-      Red Panties and Bra_39: 3331391521314866107
       Red Panties and Bra_4: 5441878158322820836
       Red Panties and Bra_40: -3987751702700171446
       Red Panties and Bra_41: 1105595100553960530
       Red Panties and Bra_42: 8080418401652216227
       Red Panties and Bra_43: -7152953069545080541
-      Red Panties and Bra_44: 7892280814399544008
-      Red Panties and Bra_45: -9052745398800936577
-      Red Panties and Bra_46: -8651231429928175562
-      Red Panties and Bra_47: -1161419221068226585
-      Red Panties and Bra_48: 2712913423047250441
-      Red Panties and Bra_49: 2734426139328724010
-      Red Panties and Bra_5: -4351231892188897631
       Red Panties and Bra_50: 3149795687106634890
       Red Panties and Bra_51: 2149699229177961558
       Red Panties and Bra_52: 4868696493708132127
       Red Panties and Bra_53: 8350637128344430275
       Red Panties and Bra_54: -5513906911324172046
       Red Panties and Bra_55: -6625409735573711416
-      Red Panties and Bra_56: -6770882731647362817
-      Red Panties and Bra_57: -8523544975314712697
-      Red Panties and Bra_58: 7264499342875829441
-      Red Panties and Bra_59: 5014157464621534949
-      Red Panties and Bra_6: 2021634700655567284
       Red Panties and Bra_60: -5696929347157768002
       Red Panties and Bra_61: 4855384769269848866
       Red Panties and Bra_62: 4983037132213143769
@@ -2228,20 +1414,6 @@ TextureImporter:
       Red Panties and Bra_67: 2273236076757810904
       Red Panties and Bra_68: 2229716875650326995
       Red Panties and Bra_69: -5169170798568750078
-      Red Panties and Bra_7: -3673482456999294550
-      Red Panties and Bra_70: 1342092540885347385
-      Red Panties and Bra_71: 6106412313379145415
-      Red Panties and Bra_72: 5828891394322031206
-      Red Panties and Bra_73: -5966899110993322244
-      Red Panties and Bra_74: 5193979923541713306
-      Red Panties and Bra_75: 1069076406450731027
-      Red Panties and Bra_76: -3864862648751979234
-      Red Panties and Bra_77: -5007657758525224681
-      Red Panties and Bra_78: 8933132610983209536
-      Red Panties and Bra_79: -3751918198934107087
-      Red Panties and Bra_8: -1831605609365727952
-      Red Panties and Bra_80: -3969957276666125003
-      Red Panties and Bra_9: 6980523217875424285
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

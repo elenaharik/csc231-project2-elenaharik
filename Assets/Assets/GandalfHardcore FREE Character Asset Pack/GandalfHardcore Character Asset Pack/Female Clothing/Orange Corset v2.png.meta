@@ -196,7 +196,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -210,7 +210,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -231,10 +231,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -288,19 +288,19 @@ TextureImporter:
       name: Orange Corset v2_0
       rect:
         serializedVersion: 2
-        x: 33
-        y: 398
-        width: 15
-        height: 15
+        x: 0
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3dac32a200b7973d0800000000000000
+      spriteID: d5aaa6ecf522d544d912cd62be47ad28
       internalID: -3208398018887562541
       vertices: []
       indices: 
@@ -310,19 +310,19 @@ TextureImporter:
       name: Orange Corset v2_1
       rect:
         serializedVersion: 2
-        x: 113
-        y: 398
-        width: 15
-        height: 15
+        x: 80
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5c3b5c9aa64358ab0800000000000000
+      spriteID: e7551ef1038256b4cb32175f7d76b801
       internalID: -5006537778032954427
       vertices: []
       indices: 
@@ -332,19 +332,19 @@ TextureImporter:
       name: Orange Corset v2_2
       rect:
         serializedVersion: 2
-        x: 193
-        y: 398
-        width: 15
-        height: 16
+        x: 160
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6d49de9cb06ce0f00800000000000000
+      spriteID: 5201476bb0a943846ac4c9c1da763ff9
       internalID: 1085022314177598678
       vertices: []
       indices: 
@@ -354,19 +354,19 @@ TextureImporter:
       name: Orange Corset v2_3
       rect:
         serializedVersion: 2
-        x: 273
-        y: 398
-        width: 15
-        height: 16
+        x: 240
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 77e6bc91ce6a469f0800000000000000
+      spriteID: 958ca8a83a1ef6347ae6e53616690493
       internalID: -476072127619174793
       vertices: []
       indices: 
@@ -376,130 +376,20 @@ TextureImporter:
       name: Orange Corset v2_4
       rect:
         serializedVersion: 2
-        x: 353
-        y: 398
-        width: 15
-        height: 16
+        x: 320
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ed492c06134108570800000000000000
+      spriteID: d95db32727d35094bbb1f226e386c59b
       internalID: 8466789501765850334
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Corset v2_5
-      rect:
-        serializedVersion: 2
-        x: 33
-        y: 334
-        width: 15
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bce723e48c809e300800000000000000
-      internalID: 281766108085780171
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Corset v2_6
-      rect:
-        serializedVersion: 2
-        x: 113
-        y: 334
-        width: 15
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d2742a6645c653360800000000000000
-      internalID: 7148739093275494189
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Corset v2_7
-      rect:
-        serializedVersion: 2
-        x: 193
-        y: 334
-        width: 16
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6f4848c30723a0d00800000000000000
-      internalID: 939618929893213430
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Corset v2_8
-      rect:
-        serializedVersion: 2
-        x: 273
-        y: 335
-        width: 16
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2dbcfa182ddb3aba0800000000000000
-      internalID: -6078806360203473966
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Corset v2_9
-      rect:
-        serializedVersion: 2
-        x: 353
-        y: 334
-        width: 17
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6e9ed3ab6bb045220800000000000000
-      internalID: 2473614974769818086
       vertices: []
       indices: 
       edges: []
@@ -508,19 +398,19 @@ TextureImporter:
       name: Orange Corset v2_10
       rect:
         serializedVersion: 2
-        x: 433
-        y: 334
-        width: 16
-        height: 15
+        x: 0
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 46a03b81a0df37430800000000000000
+      spriteID: e618a4819c40d174c8ae97782d5fe675
       internalID: 3779642732099865188
       vertices: []
       indices: 
@@ -530,19 +420,19 @@ TextureImporter:
       name: Orange Corset v2_11
       rect:
         serializedVersion: 2
-        x: 513
-        y: 334
-        width: 16
-        height: 15
+        x: 80
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 485e5a0f450ba7170800000000000000
+      spriteID: 504567d5ecf76704387edf495ada602b
       internalID: 8177041952305702276
       vertices: []
       indices: 
@@ -552,19 +442,19 @@ TextureImporter:
       name: Orange Corset v2_12
       rect:
         serializedVersion: 2
-        x: 593
-        y: 335
-        width: 16
-        height: 15
+        x: 160
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ad711ff16a587dda0800000000000000
+      spriteID: 29f1272956c17e94d9f464e6cc3a83db
       internalID: -5920116236608268326
       vertices: []
       indices: 
@@ -574,19 +464,19 @@ TextureImporter:
       name: Orange Corset v2_13
       rect:
         serializedVersion: 2
-        x: 32
-        y: 278
-        width: 15
-        height: 8
+        x: 240
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 568d8dfa4579e0f30800000000000000
+      spriteID: 2b45666d86b238c4a9e6289c92fb7c09
       internalID: 4543735464046680165
       vertices: []
       indices: 
@@ -596,19 +486,19 @@ TextureImporter:
       name: Orange Corset v2_14
       rect:
         serializedVersion: 2
-        x: 35
-        y: 271
-        width: 9
-        height: 7
+        x: 320
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b7f67c52d417e78d0800000000000000
+      spriteID: ce9a633cc93ac3743a4f063bffc2e751
       internalID: -2846713338291327109
       vertices: []
       indices: 
@@ -618,19 +508,19 @@ TextureImporter:
       name: Orange Corset v2_15
       rect:
         serializedVersion: 2
-        x: 112
-        y: 273
-        width: 15
-        height: 12
+        x: 400
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 16e2f6416541272a0800000000000000
+      spriteID: e45f048dc4b8c4543acd212a7a05bcca
       internalID: -6741303332277637535
       vertices: []
       indices: 
@@ -640,19 +530,19 @@ TextureImporter:
       name: Orange Corset v2_16
       rect:
         serializedVersion: 2
-        x: 192
-        y: 270
-        width: 16
-        height: 15
+        x: 480
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ddfaaae0a6e260c10800000000000000
+      spriteID: 2f1ce5c50c0f0c0469ae0160d4e72a53
       internalID: 2019352515969724381
       vertices: []
       indices: 
@@ -662,64 +552,20 @@ TextureImporter:
       name: Orange Corset v2_17
       rect:
         serializedVersion: 2
-        x: 272
-        y: 271
-        width: 16
-        height: 15
+        x: 560
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c749cf933298b58d0800000000000000
+      spriteID: 7b56993757497a74f80793cdaa07383a
       internalID: -2856538754246732676
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Corset v2_18
-      rect:
-        serializedVersion: 2
-        x: 352
-        y: 271
-        width: 17
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9abfa063f1e477360800000000000000
-      internalID: 7167283227941075881
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Corset v2_19
-      rect:
-        serializedVersion: 2
-        x: 432
-        y: 270
-        width: 16
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 912955d2a48c9cdd0800000000000000
-      internalID: -2465219100094918119
       vertices: []
       indices: 
       edges: []
@@ -728,19 +574,19 @@ TextureImporter:
       name: Orange Corset v2_20
       rect:
         serializedVersion: 2
-        x: 512
-        y: 270
-        width: 16
-        height: 15
+        x: 0
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8375b29e358f4e2b0800000000000000
+      spriteID: 8e751fac019edd54ab592567d360fb4e
       internalID: -5556043000990443720
       vertices: []
       indices: 
@@ -750,19 +596,19 @@ TextureImporter:
       name: Orange Corset v2_21
       rect:
         serializedVersion: 2
-        x: 592
-        y: 272
-        width: 16
-        height: 14
+        x: 80
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 41f04da2b871b42c0800000000000000
+      spriteID: 69aeb8338f640bb4795f78697aff9841
       internalID: -4446434320611799276
       vertices: []
       indices: 
@@ -772,19 +618,19 @@ TextureImporter:
       name: Orange Corset v2_22
       rect:
         serializedVersion: 2
-        x: 32
-        y: 209
-        width: 15
-        height: 16
+        x: 160
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: eafdf4619f691aac0800000000000000
+      spriteID: 940044f752e37e94a9dc772fc4239628
       internalID: -3845626610232336466
       vertices: []
       indices: 
@@ -794,19 +640,19 @@ TextureImporter:
       name: Orange Corset v2_23
       rect:
         serializedVersion: 2
-        x: 112
-        y: 209
-        width: 15
-        height: 16
+        x: 240
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 60c441e0eb697b990800000000000000
+      spriteID: 8beeaadfe436bc9458b4785a95469bb1
       internalID: -7370256522144363514
       vertices: []
       indices: 
@@ -816,19 +662,19 @@ TextureImporter:
       name: Orange Corset v2_24
       rect:
         serializedVersion: 2
-        x: 192
-        y: 209
-        width: 15
-        height: 16
+        x: 320
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ccbef6eeb02abe830800000000000000
+      spriteID: c5d7a1a7387be174da2d381e41c29e0c
       internalID: 4101550057779620812
       vertices: []
       indices: 
@@ -838,19 +684,19 @@ TextureImporter:
       name: Orange Corset v2_25
       rect:
         serializedVersion: 2
-        x: 272
-        y: 209
-        width: 15
-        height: 16
+        x: 400
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 747cc22f3e83836e0800000000000000
+      spriteID: e9fd050f84c853b468cd97557a54edd2
       internalID: -1857672294618577081
       vertices: []
       indices: 
@@ -860,19 +706,19 @@ TextureImporter:
       name: Orange Corset v2_26
       rect:
         serializedVersion: 2
-        x: 29
-        y: 157
-        width: 6
-        height: 7
+        x: 480
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8f24ca8c3075f1290800000000000000
+      spriteID: 03b60acde5ad52e49bbae827c428359a
       internalID: -7917513946130791688
       vertices: []
       indices: 
@@ -882,64 +728,20 @@ TextureImporter:
       name: Orange Corset v2_27
       rect:
         serializedVersion: 2
-        x: 31
-        y: 143
-        width: 16
-        height: 22
+        x: 560
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9bc0a959f1e4dd070800000000000000
+      spriteID: 9da989a21a8f6d34da197109a7a6014e
       internalID: 8132742399661837497
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Corset v2_28
-      rect:
-        serializedVersion: 2
-        x: 109
-        y: 157
-        width: 6
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: eaf7807fe99a48e70800000000000000
-      internalID: 9116598045919182766
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Corset v2_29
-      rect:
-        serializedVersion: 2
-        x: 111
-        y: 143
-        width: 16
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b40674192d4f40910800000000000000
-      internalID: 1802834936072724555
       vertices: []
       indices: 
       edges: []
@@ -948,19 +750,19 @@ TextureImporter:
       name: Orange Corset v2_30
       rect:
         serializedVersion: 2
-        x: 189
-        y: 157
-        width: 6
-        height: 7
+        x: 0
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1f3e52bd62b878590800000000000000
+      spriteID: e43b4d4345dff994799e3c9cb08d05c1
       internalID: -7672010441200638991
       vertices: []
       indices: 
@@ -970,19 +772,19 @@ TextureImporter:
       name: Orange Corset v2_31
       rect:
         serializedVersion: 2
-        x: 191
-        y: 143
-        width: 16
-        height: 22
+        x: 80
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5e8717c492394b150800000000000000
+      spriteID: 3d35ff8cf97646245ad06aa6f14399ef
       internalID: 5887492418465528037
       vertices: []
       indices: 
@@ -992,19 +794,19 @@ TextureImporter:
       name: Orange Corset v2_32
       rect:
         serializedVersion: 2
-        x: 269
-        y: 157
-        width: 6
-        height: 7
+        x: 160
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ad5375753dafddfa0800000000000000
+      spriteID: e7b6a05042c5bff4db53d6ee979c7565
       internalID: -5774183361608731174
       vertices: []
       indices: 
@@ -1014,152 +816,20 @@ TextureImporter:
       name: Orange Corset v2_33
       rect:
         serializedVersion: 2
-        x: 271
-        y: 143
-        width: 16
-        height: 22
+        x: 240
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c6007bfd090a4ac20800000000000000
+      spriteID: 36cfb791a9d50504593458ab4132d669
       internalID: 3216872577938423916
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Corset v2_34
-      rect:
-        serializedVersion: 2
-        x: 33
-        y: 78
-        width: 15
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b31edba3129d13320800000000000000
-      internalID: 2536046801928970555
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Corset v2_35
-      rect:
-        serializedVersion: 2
-        x: 115
-        y: 78
-        width: 16
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b6f75faf238cfeb20800000000000000
-      internalID: 3165969184349060971
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Corset v2_36
-      rect:
-        serializedVersion: 2
-        x: 198
-        y: 79
-        width: 17
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6b69d9f5920a813a0800000000000000
-      internalID: -6694424746527975754
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Corset v2_37
-      rect:
-        serializedVersion: 2
-        x: 278
-        y: 79
-        width: 17
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 746b089044ca6b440800000000000000
-      internalID: 4951334248557622855
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Corset v2_38
-      rect:
-        serializedVersion: 2
-        x: 352
-        y: 78
-        width: 13
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0bc33436576aeaa90800000000000000
-      internalID: -7300714922814260048
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Corset v2_39
-      rect:
-        serializedVersion: 2
-        x: 432
-        y: 84
-        width: 13
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 177f2bd64057cde70800000000000000
-      internalID: 9141310005536028529
       vertices: []
       indices: 
       edges: []
@@ -1168,19 +838,19 @@ TextureImporter:
       name: Orange Corset v2_40
       rect:
         serializedVersion: 2
-        x: 435
-        y: 78
-        width: 10
-        height: 7
+        x: 0
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: be8e08f6f0f851a70800000000000000
+      spriteID: dc07049dfed061f499fe2fd9b150458e
       internalID: 8797094743596132587
       vertices: []
       indices: 
@@ -1190,19 +860,19 @@ TextureImporter:
       name: Orange Corset v2_41
       rect:
         serializedVersion: 2
-        x: 33
-        y: 14
-        width: 15
-        height: 15
+        x: 80
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: cf09fcb75e3f93170800000000000000
+      spriteID: a79dd51196c9f3345b6510869b7c1dad
       internalID: 8158820366908625148
       vertices: []
       indices: 
@@ -1212,19 +882,19 @@ TextureImporter:
       name: Orange Corset v2_42
       rect:
         serializedVersion: 2
-        x: 111
-        y: 12
-        width: 15
-        height: 15
+        x: 160
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 757011b416a6b2b00800000000000000
+      spriteID: 0ccac945196a40c49b73f1b32857512e
       internalID: 804853924519544663
       vertices: []
       indices: 
@@ -1234,152 +904,20 @@ TextureImporter:
       name: Orange Corset v2_43
       rect:
         serializedVersion: 2
-        x: 188
-        y: 6
-        width: 16
-        height: 15
+        x: 240
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f95df7afa920ee620800000000000000
+      spriteID: ad1158c31fdc3f1449f2d63f6392333f
       internalID: 2805182482549298591
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Corset v2_44
-      rect:
-        serializedVersion: 2
-        x: 268
-        y: 5
-        width: 15
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 287613f4fccc27240800000000000000
-      internalID: 4788114544607192962
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Corset v2_45
-      rect:
-        serializedVersion: 2
-        x: 348
-        y: 6
-        width: 15
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2cb5340661045b370800000000000000
-      internalID: 8337640749994826690
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Corset v2_46
-      rect:
-        serializedVersion: 2
-        x: 425
-        y: 5
-        width: 15
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a14c335c3e7e52360800000000000000
-      internalID: 7144371349345256474
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Corset v2_47
-      rect:
-        serializedVersion: 2
-        x: 503
-        y: 4
-        width: 15
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 51167f963dfcdf240800000000000000
-      internalID: 4827242882533908757
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Corset v2_48
-      rect:
-        serializedVersion: 2
-        x: 579
-        y: 1
-        width: 9
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f23153f720e35cd60800000000000000
-      internalID: 7909796500991185711
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Corset v2_49
-      rect:
-        serializedVersion: 2
-        x: 584
-        y: 0
-        width: 11
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a29c51d7c13c2faa0800000000000000
-      internalID: -6128621615772743382
       vertices: []
       indices: 
       edges: []
@@ -1388,19 +926,19 @@ TextureImporter:
       name: Orange Corset v2_50
       rect:
         serializedVersion: 2
-        x: 659
-        y: 1
-        width: 9
-        height: 9
+        x: 0
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e9f135d9920140c80800000000000000
+      spriteID: f6d18518fd31c6e468f2b4996f757df8
       internalID: -8357537237573623906
       vertices: []
       indices: 
@@ -1410,19 +948,19 @@ TextureImporter:
       name: Orange Corset v2_51
       rect:
         serializedVersion: 2
-        x: 664
-        y: 0
-        width: 11
-        height: 8
+        x: 80
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: cb0c7750f7caa5400800000000000000
+      spriteID: cb14f60b6b2cf4048b2fcc189d62d7d9
       internalID: 313752785608229052
       vertices: []
       indices: 
@@ -1432,19 +970,19 @@ TextureImporter:
       name: Orange Corset v2_52
       rect:
         serializedVersion: 2
-        x: 739
-        y: 1
-        width: 9
-        height: 10
+        x: 160
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 04a8d3d15b68659e0800000000000000
+      spriteID: ca1d7873bb652cd4a969a858da85b9fc
       internalID: -1632969702437451200
       vertices: []
       indices: 
@@ -1454,20 +992,284 @@ TextureImporter:
       name: Orange Corset v2_53
       rect:
         serializedVersion: 2
-        x: 744
-        y: 0
-        width: 11
-        height: 8
+        x: 240
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4d86cb96437ecd720800000000000000
+      spriteID: 9065d99aea8ebd3479dce7762f82e53d
       internalID: 2872424874653804756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset v2_54
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca85941b17b97ca45ad5db5f07d9a9e1
+      internalID: 2128172460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset v2_55
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 088f7e046c7194848a6f9f18176311ed
+      internalID: 687281055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset v2_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1376f8babc2261c48a2aedc29fbd12c6
+      internalID: -478627609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset v2_61
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5203faaabf44d7f47bd18c3ad9af5ed4
+      internalID: -433519556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset v2_62
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8781dda991c2d094ba5ef969ea7c5116
+      internalID: 31372096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset v2_63
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5d76ce07013596479c519673dcbb1d8
+      internalID: -176300259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset v2_64
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fc27419f1a2e9b45be6a020216b36d2
+      internalID: 308885457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset v2_65
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 676960a3f03bcae428dfd3e5c72f5f7b
+      internalID: -784123697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset v2_66
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4409492604b8ee745b5850fad74203a7
+      internalID: -782612192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset v2_67
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2948aa6c483f4ef488633ed2cfa72502
+      internalID: 1341961210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset v2_68
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0ab15a14223a424d84263e499fe9eb2
+      internalID: 1395000222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset v2_69
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e28ddc84e8f1205449a8c557a65a10df
+      internalID: 1521622550
       vertices: []
       indices: 
       edges: []
@@ -1476,7 +1278,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: e736eefb3564055489c81b59578260fe
     internalID: 0
     vertices: []
     indices: 
@@ -1496,8 +1298,6 @@ TextureImporter:
       Orange Corset v2_15: -6741303332277637535
       Orange Corset v2_16: 2019352515969724381
       Orange Corset v2_17: -2856538754246732676
-      Orange Corset v2_18: 7167283227941075881
-      Orange Corset v2_19: -2465219100094918119
       Orange Corset v2_2: 1085022314177598678
       Orange Corset v2_20: -5556043000990443720
       Orange Corset v2_21: -4446434320611799276
@@ -1507,39 +1307,32 @@ TextureImporter:
       Orange Corset v2_25: -1857672294618577081
       Orange Corset v2_26: -7917513946130791688
       Orange Corset v2_27: 8132742399661837497
-      Orange Corset v2_28: 9116598045919182766
-      Orange Corset v2_29: 1802834936072724555
       Orange Corset v2_3: -476072127619174793
       Orange Corset v2_30: -7672010441200638991
       Orange Corset v2_31: 5887492418465528037
       Orange Corset v2_32: -5774183361608731174
       Orange Corset v2_33: 3216872577938423916
-      Orange Corset v2_34: 2536046801928970555
-      Orange Corset v2_35: 3165969184349060971
-      Orange Corset v2_36: -6694424746527975754
-      Orange Corset v2_37: 4951334248557622855
-      Orange Corset v2_38: -7300714922814260048
-      Orange Corset v2_39: 9141310005536028529
       Orange Corset v2_4: 8466789501765850334
       Orange Corset v2_40: 8797094743596132587
       Orange Corset v2_41: 8158820366908625148
       Orange Corset v2_42: 804853924519544663
       Orange Corset v2_43: 2805182482549298591
-      Orange Corset v2_44: 4788114544607192962
-      Orange Corset v2_45: 8337640749994826690
-      Orange Corset v2_46: 7144371349345256474
-      Orange Corset v2_47: 4827242882533908757
-      Orange Corset v2_48: 7909796500991185711
-      Orange Corset v2_49: -6128621615772743382
-      Orange Corset v2_5: 281766108085780171
       Orange Corset v2_50: -8357537237573623906
       Orange Corset v2_51: 313752785608229052
       Orange Corset v2_52: -1632969702437451200
       Orange Corset v2_53: 2872424874653804756
-      Orange Corset v2_6: 7148739093275494189
-      Orange Corset v2_7: 939618929893213430
-      Orange Corset v2_8: -6078806360203473966
-      Orange Corset v2_9: 2473614974769818086
+      Orange Corset v2_54: 2128172460
+      Orange Corset v2_55: 687281055
+      Orange Corset v2_60: -478627609
+      Orange Corset v2_61: -433519556
+      Orange Corset v2_62: 31372096
+      Orange Corset v2_63: -176300259
+      Orange Corset v2_64: 308885457
+      Orange Corset v2_65: -784123697
+      Orange Corset v2_66: -782612192
+      Orange Corset v2_67: 1341961210
+      Orange Corset v2_68: 1395000222
+      Orange Corset v2_69: 1521622550
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

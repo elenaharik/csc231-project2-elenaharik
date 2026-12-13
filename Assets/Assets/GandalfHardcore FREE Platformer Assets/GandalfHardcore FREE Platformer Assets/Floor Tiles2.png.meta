@@ -55,7 +55,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -69,7 +69,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -90,10 +90,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -144,155 +144,397 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Floor Tiles2_0
+      name: ForestDarkBlock
       rect:
         serializedVersion: 2
-        x: 0
-        y: 481
-        width: 96
-        height: 95
+        x: 1
+        y: 482
+        width: 94
+        height: 94
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1d52596872270be60800000000000000
-      internalID: 7976000454160360913
+      spriteID: 1f3df8eb3a69991418a684d5e8454e35
+      internalID: -524003744
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Floor Tiles2_1
+      name: ForestDarkFrame
       rect:
         serializedVersion: 2
-        x: 0
-        y: 385
-        width: 128
-        height: 96
+        x: 97
+        y: 482
+        width: 94
+        height: 94
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c29d6c2f2e98fcfc0800000000000000
-      internalID: -3472405179850630868
+      spriteID: 14dcf84b9e466604cb2d996f6fe61c21
+      internalID: -530957316
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Floor Tiles2_2
+      name: ForestDarkCross
       rect:
         serializedVersion: 2
-        x: 96
-        y: 0
-        width: 192
-        height: 576
+        x: 1
+        y: 386
+        width: 126
+        height: 94
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4a057ac3a85a0cbf0800000000000000
-      internalID: -306062761519525724
+      spriteID: 46c6a90bc271cee45a222e2973f486dc
+      internalID: 1791187228
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Floor Tiles2_3
+      name: ForestDarkPillar
       rect:
         serializedVersion: 2
-        x: 0
-        y: 289
-        width: 96
-        height: 96
+        x: 193
+        y: 418
+        width: 30
+        height: 62
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ef1183cd6a403e780800000000000000
-      internalID: -8655068944170216962
+      spriteID: 439b01f7365adb04ea0e39ff2774804c
+      internalID: 1256429551
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Floor Tiles2_4
+      name: ForestDarkPlatform
       rect:
         serializedVersion: 2
-        x: 0
-        y: 193
-        width: 128
-        height: 96
+        x: 193
+        y: 386
+        width: 94
+        height: 30
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 660d60bb83eb5aa40800000000000000
-      internalID: 5378914480829157478
+      spriteID: ec37c2b5c6bfac7478f84ace5df93b50
+      internalID: 2039943133
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Floor Tiles2_5
+      name: ForestDarkCeiling
       rect:
         serializedVersion: 2
-        x: 0
-        y: 97
-        width: 96
-        height: 96
+        x: 224
+        y: 432
+        width: 64
+        height: 48
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 06c04254afb7e2820800000000000000
-      internalID: 2895387925277838432
+      spriteID: 9a948a4920d2b7549b4af474a4b694be
+      internalID: -1932653801
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Floor Tiles2_6
+      name: AutumnDarkBlock
       rect:
         serializedVersion: 2
-        x: 0
-        y: 1
-        width: 128
-        height: 96
+        x: 1
+        y: 290
+        width: 94
+        height: 94
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 80d0741b54bc85830800000000000000
-      internalID: 4060218564261907720
+      spriteID: 84c925c4ec75dff4f9ce8086b669d4eb
+      internalID: -1686300721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AutumnDarkFrame
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 290
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bf414788e11a1d46bd7ff916c9be047
+      internalID: 1471337167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AutumnDarkCross
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 194
+        width: 126
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2679fc37e1f070d4e891e2cb6f427434
+      internalID: -903602366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AutumnDarkPillar
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 226
+        width: 30
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7a005eb09902ab40a82e6c767fa9c41
+      internalID: -1808658056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AutumnDarkPlatform
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 194
+        width: 94
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da775180a38ba8a4cbaf2b32744d4433
+      internalID: 1367272936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AutumnDarkCeiling
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 240
+        width: 64
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17146b15070e88a4481c0e6427b9968c
+      internalID: 1314966206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WinterDarkBlock
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 98
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 839e07d4bf2aa144ba8786ca02da3940
+      internalID: -1719342962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WinterDarkFrame
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 98
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b940d3333febe04d9bf4a7ee9cd6c7c
+      internalID: 1068009569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WinterDarkCross
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 2
+        width: 126
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c90a97611f13944a997042807da52fa
+      internalID: -1167945219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WinterDarkPillar
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 34
+        width: 30
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44e34e3050ef74e4194d691f00f4242b
+      internalID: 1441080903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WinterDarkPlatform
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 2
+        width: 94
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 568b526d2edd67449a3c079e55ca24d7
+      internalID: 751504580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WinterDarkCeiling
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 48
+        width: 64
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef00713248a9986419796d4b358bef6b
+      internalID: 1686940639
       vertices: []
       indices: 
       edges: []
@@ -301,7 +543,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: dd70241ba02212340bde1e09cf826cc8
     internalID: 0
     vertices: []
     indices: 
@@ -311,13 +553,24 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Floor Tiles2_0: 7976000454160360913
-      Floor Tiles2_1: -3472405179850630868
-      Floor Tiles2_2: -306062761519525724
-      Floor Tiles2_3: -8655068944170216962
-      Floor Tiles2_4: 5378914480829157478
-      Floor Tiles2_5: 2895387925277838432
-      Floor Tiles2_6: 4060218564261907720
+      AutumnDarkBlock: -1686300721
+      AutumnDarkCeiling: 1314966206
+      AutumnDarkCross: -903602366
+      AutumnDarkFrame: 1471337167
+      AutumnDarkPillar: -1808658056
+      AutumnDarkPlatform: 1367272936
+      ForestDarkBlock: -524003744
+      ForestDarkCeiling: -1932653801
+      ForestDarkCross: 1791187228
+      ForestDarkFrame: -530957316
+      ForestDarkPillar: 1256429551
+      ForestDarkPlatform: 2039943133
+      WinterDarkBlock: -1719342962
+      WinterDarkCeiling: 1686940639
+      WinterDarkCross: -1167945219
+      WinterDarkFrame: 1068009569
+      WinterDarkPillar: 1441080903
+      WinterDarkPlatform: 751504580
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -5,7 +5,7 @@ using UnityEngine;
 public static class SaveData
 {
     // the levels in order. These names must match the scene names.
-    public static readonly string[] LevelScenes = { "SampleScene", "Level2", "Level3" };
+    public static readonly string[] LevelScenes = { "1", "2", "3" };
 
     const string UnlockedKey = "levelsUnlocked";
     const string HerbsKey = "bestHerbs"; // + the level number

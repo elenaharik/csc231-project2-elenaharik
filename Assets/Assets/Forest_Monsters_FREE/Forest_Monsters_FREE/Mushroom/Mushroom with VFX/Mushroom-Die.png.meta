@@ -79,7 +79,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -93,7 +93,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -114,10 +114,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -171,19 +171,19 @@ TextureImporter:
       name: Mushroom-Die_0
       rect:
         serializedVersion: 2
-        x: 24
+        x: 0
         y: 0
-        width: 32
-        height: 33
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5277ea96f0a1bb340800000000000000
+      spriteID: c510705569abb184d8f4bc1c0fd37ffc
       internalID: 4880523274685937445
       vertices: []
       indices: 
@@ -193,19 +193,19 @@ TextureImporter:
       name: Mushroom-Die_1
       rect:
         serializedVersion: 2
-        x: 106
+        x: 80
         y: 0
-        width: 32
-        height: 35
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: eb708fc168b0b2a50800000000000000
+      spriteID: 07475dfed1e816149b3207d4d27c3c0f
       internalID: 6497299558051612606
       vertices: []
       indices: 
@@ -215,19 +215,19 @@ TextureImporter:
       name: Mushroom-Die_2
       rect:
         serializedVersion: 2
-        x: 192
+        x: 160
         y: 0
-        width: 30
-        height: 38
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 132e9493ca514c610800000000000000
+      spriteID: f58ccc96e00ebc047991739b87d85521
       internalID: 1640459993709404721
       vertices: []
       indices: 
@@ -237,19 +237,19 @@ TextureImporter:
       name: Mushroom-Die_3
       rect:
         serializedVersion: 2
-        x: 281
+        x: 240
         y: 0
-        width: 31
-        height: 33
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6ab83fc7a187b7610800000000000000
+      spriteID: 2571a465d691d6d4a8a1136e04814639
       internalID: 1620020546130643878
       vertices: []
       indices: 
@@ -259,19 +259,19 @@ TextureImporter:
       name: Mushroom-Die_4
       rect:
         serializedVersion: 2
-        x: 350
+        x: 320
         y: 0
-        width: 32
-        height: 35
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1f4400074245bc3e0800000000000000
+      spriteID: 49ff635e1b432ba489110cb08afbdb7f
       internalID: -2032438291353025295
       vertices: []
       indices: 
@@ -281,19 +281,19 @@ TextureImporter:
       name: Mushroom-Die_5
       rect:
         serializedVersion: 2
-        x: 426
+        x: 400
         y: 0
-        width: 32
-        height: 31
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a788fd8a55fc7e7c0800000000000000
+      spriteID: 738b420d34e5bf1448b9ea65cbe7d0e9
       internalID: -4042034173729339270
       vertices: []
       indices: 
@@ -303,19 +303,19 @@ TextureImporter:
       name: Mushroom-Die_6
       rect:
         serializedVersion: 2
-        x: 499
+        x: 480
         y: 0
-        width: 30
-        height: 28
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: de44e41192a343880800000000000000
+      spriteID: 73c6d1fdac6dbef42a10c0076aa07195
       internalID: -8632210637703985939
       vertices: []
       indices: 
@@ -325,19 +325,19 @@ TextureImporter:
       name: Mushroom-Die_7
       rect:
         serializedVersion: 2
-        x: 569
+        x: 560
         y: 0
-        width: 38
-        height: 16
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e9dcc84a35855cd30800000000000000
+      spriteID: 24bb746412fde5b46a11c41ec888e881
       internalID: 4451060922991824286
       vertices: []
       indices: 
@@ -347,19 +347,19 @@ TextureImporter:
       name: Mushroom-Die_8
       rect:
         serializedVersion: 2
-        x: 647
+        x: 640
         y: 0
-        width: 38
-        height: 14
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7b2c037da7a65e850800000000000000
+      spriteID: 71245a270b3f4ce4ab6b8c553d7e4f76
       internalID: 6405643120833249975
       vertices: []
       indices: 
@@ -369,19 +369,19 @@ TextureImporter:
       name: Mushroom-Die_9
       rect:
         serializedVersion: 2
-        x: 726
+        x: 720
         y: 0
-        width: 36
-        height: 17
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3eac412e703831a10800000000000000
+      spriteID: f9723a8638d76154d846ea6f5baaaa8c
       internalID: 1878989539424652003
       vertices: []
       indices: 
@@ -391,19 +391,19 @@ TextureImporter:
       name: Mushroom-Die_10
       rect:
         serializedVersion: 2
-        x: 805
+        x: 800
         y: 0
-        width: 36
-        height: 17
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a921ec67a7d404670800000000000000
+      spriteID: c483eba473a54024fa9ea15eee0246af
       internalID: 8520895683359543962
       vertices: []
       indices: 
@@ -413,19 +413,19 @@ TextureImporter:
       name: Mushroom-Die_11
       rect:
         serializedVersion: 2
-        x: 885
+        x: 880
         y: 0
-        width: 36
-        height: 17
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: dd174dad7392e63a0800000000000000
+      spriteID: b737ada71dee33e4a9d40e8e0a44d5f6
       internalID: -6670348678217829923
       vertices: []
       indices: 
@@ -435,19 +435,19 @@ TextureImporter:
       name: Mushroom-Die_12
       rect:
         serializedVersion: 2
-        x: 965
+        x: 960
         y: 0
-        width: 36
-        height: 17
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1ea4701086ed4e4e0800000000000000
+      spriteID: d93cd115aaef2f14b9b4feab410eba3f
       internalID: -1953191800096732447
       vertices: []
       indices: 
@@ -457,19 +457,19 @@ TextureImporter:
       name: Mushroom-Die_13
       rect:
         serializedVersion: 2
-        x: 1045
+        x: 1040
         y: 0
-        width: 36
-        height: 17
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1477e18a8dc6abfa0800000000000000
+      spriteID: f33d27d0e232c3c4c9ef8610f96b567f
       internalID: -5784191093614676159
       vertices: []
       indices: 
@@ -479,19 +479,19 @@ TextureImporter:
       name: Mushroom-Die_14
       rect:
         serializedVersion: 2
-        x: 1125
+        x: 1120
         y: 0
-        width: 36
-        height: 17
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 97798be1dc98e0180800000000000000
+      spriteID: ccb8db1749b6adb4db65105332dc962b
       internalID: -9147222279066183815
       vertices: []
       indices: 
@@ -501,7 +501,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: a2bcc131efd70e048aeca3eb3870a49e
     internalID: 0
     vertices: []
     indices: 

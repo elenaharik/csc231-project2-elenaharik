@@ -169,7 +169,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -183,7 +183,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -204,10 +204,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -261,19 +261,19 @@ TextureImporter:
       name: Blue Pants_0
       rect:
         serializedVersion: 2
-        x: 34
-        y: 385
-        width: 12
-        height: 18
+        x: 0
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a0d62b0373ddda960800000000000000
+      spriteID: 1bc62b8ae445e7e49932bdd6015ada67
       internalID: 7614985774063316234
       vertices: []
       indices: 
@@ -283,19 +283,19 @@ TextureImporter:
       name: Blue Pants_1
       rect:
         serializedVersion: 2
-        x: 114
-        y: 385
-        width: 12
-        height: 18
+        x: 80
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fff92aa7dfb4d9f10800000000000000
+      spriteID: 67f279e22029ff6469b7e3642f5b2698
       internalID: 2278060538575626239
       vertices: []
       indices: 
@@ -305,19 +305,19 @@ TextureImporter:
       name: Blue Pants_2
       rect:
         serializedVersion: 2
-        x: 194
-        y: 385
-        width: 12
-        height: 18
+        x: 160
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 31d8c371ff8c46230800000000000000
+      spriteID: cece282b140061345ae6ff09a9d41e19
       internalID: 3631248197499522323
       vertices: []
       indices: 
@@ -327,19 +327,19 @@ TextureImporter:
       name: Blue Pants_3
       rect:
         serializedVersion: 2
-        x: 274
-        y: 385
-        width: 12
-        height: 18
+        x: 240
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c0e1367a34b7863f0800000000000000
+      spriteID: 6556c21978a5cef45b57ca9c77cc7454
       internalID: -907339794413838836
       vertices: []
       indices: 
@@ -349,130 +349,20 @@ TextureImporter:
       name: Blue Pants_4
       rect:
         serializedVersion: 2
-        x: 354
-        y: 385
-        width: 12
-        height: 18
+        x: 320
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bdb20c17b52424330800000000000000
+      spriteID: 2e176983211444b44b124ccdb1c5cfd4
       internalID: 3693587604915104731
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Blue Pants_5
-      rect:
-        serializedVersion: 2
-        x: 32
-        y: 321
-        width: 18
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0f94416b0f8e0fa40800000000000000
-      internalID: 5400072073761802736
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Blue Pants_6
-      rect:
-        serializedVersion: 2
-        x: 113
-        y: 321
-        width: 14
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 01df82f2da4b3a230800000000000000
-      internalID: 3648958779013790992
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Blue Pants_7
-      rect:
-        serializedVersion: 2
-        x: 194
-        y: 321
-        width: 11
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1e2c74ea7ffb30c70800000000000000
-      internalID: 8936197156134961889
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Blue Pants_8
-      rect:
-        serializedVersion: 2
-        x: 274
-        y: 322
-        width: 10
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3f9b3d21436336080800000000000000
-      internalID: -9195446416878355981
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Blue Pants_9
-      rect:
-        serializedVersion: 2
-        x: 354
-        y: 321
-        width: 10
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 20ffc5571c2ad05b0800000000000000
-      internalID: -5400481426365939966
       vertices: []
       indices: 
       edges: []
@@ -481,19 +371,19 @@ TextureImporter:
       name: Blue Pants_10
       rect:
         serializedVersion: 2
-        x: 434
-        y: 321
-        width: 10
-        height: 18
+        x: 0
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f6e442e09b19d7c70800000000000000
+      spriteID: f0905ee4f802e3747828760184e33158
       internalID: 8970486256784133743
       vertices: []
       indices: 
@@ -503,19 +393,19 @@ TextureImporter:
       name: Blue Pants_11
       rect:
         serializedVersion: 2
-        x: 512
-        y: 321
-        width: 13
-        height: 19
+        x: 80
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1e99f867f992cf1b0800000000000000
+      spriteID: ac62a8edd62c2dc4193a1dca8ee2c04d
       internalID: -5621572469999560223
       vertices: []
       indices: 
@@ -525,19 +415,19 @@ TextureImporter:
       name: Blue Pants_12
       rect:
         serializedVersion: 2
-        x: 592
-        y: 321
-        width: 15
-        height: 19
+        x: 160
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 353ec5e7679340db0800000000000000
+      spriteID: 7212ef499efa4e9498a881eb7761a38c
       internalID: -4826669719545388205
       vertices: []
       indices: 
@@ -547,19 +437,19 @@ TextureImporter:
       name: Blue Pants_13
       rect:
         serializedVersion: 2
-        x: 31
-        y: 258
-        width: 21
-        height: 19
+        x: 240
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f6be0f459373f3c60800000000000000
+      spriteID: add8305aa4f8f00429bccbe637094736
       internalID: 7800013799006727023
       vertices: []
       indices: 
@@ -569,19 +459,19 @@ TextureImporter:
       name: Blue Pants_14
       rect:
         serializedVersion: 2
-        x: 114
-        y: 257
-        width: 16
-        height: 18
+        x: 320
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3357c58047cd597e0800000000000000
+      spriteID: b19ca1a1e899bba41b620bb6a8b9bd9e
       internalID: -1759257688503716557
       vertices: []
       indices: 
@@ -591,19 +481,19 @@ TextureImporter:
       name: Blue Pants_15
       rect:
         serializedVersion: 2
-        x: 194
-        y: 257
-        width: 10
-        height: 19
+        x: 400
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: adc7d34a54d084d80800000000000000
+      spriteID: 966dd0b61f27ab24599c5bc5462a827b
       internalID: -8266342523279147814
       vertices: []
       indices: 
@@ -613,19 +503,19 @@ TextureImporter:
       name: Blue Pants_16
       rect:
         serializedVersion: 2
-        x: 273
-        y: 257
-        width: 14
-        height: 20
+        x: 480
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9550129b94a024e20800000000000000
+      spriteID: 4627073a46936ed4181aad20decacf6b
       internalID: 3333237985962427737
       vertices: []
       indices: 
@@ -635,64 +525,20 @@ TextureImporter:
       name: Blue Pants_17
       rect:
         serializedVersion: 2
-        x: 352
-        y: 257
-        width: 18
-        height: 20
+        x: 560
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0154a26df1d87d140800000000000000
+      spriteID: 530c7c0554bf4914994412c51c12548d
       internalID: 4744415900334703888
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Blue Pants_18
-      rect:
-        serializedVersion: 2
-        x: 432
-        y: 257
-        width: 12
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 00918e0fa8926e550800000000000000
-      internalID: 6189680414591293696
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Blue Pants_19
-      rect:
-        serializedVersion: 2
-        x: 511
-        y: 257
-        width: 18
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: af0c616740f5e1570800000000000000
-      internalID: 8439287224504598778
       vertices: []
       indices: 
       edges: []
@@ -701,19 +547,19 @@ TextureImporter:
       name: Blue Pants_20
       rect:
         serializedVersion: 2
-        x: 590
-        y: 260
-        width: 19
-        height: 16
+        x: 0
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bb8400459e956d5c0800000000000000
+      spriteID: 3f3c074d4ebfef54fa528f9d54def7c1
       internalID: -4191063544550111045
       vertices: []
       indices: 
@@ -723,19 +569,19 @@ TextureImporter:
       name: Blue Pants_21
       rect:
         serializedVersion: 2
-        x: 30
-        y: 197
-        width: 18
-        height: 19
+        x: 80
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 560f1021377326c30800000000000000
+      spriteID: 6ad168abbfdf413488fd82ff6e805933
       internalID: 4351101157356204133
       vertices: []
       indices: 
@@ -745,19 +591,19 @@ TextureImporter:
       name: Blue Pants_22
       rect:
         serializedVersion: 2
-        x: 110
-        y: 197
-        width: 18
-        height: 19
+        x: 160
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 411dee4763fbcfa40800000000000000
+      spriteID: e4ec195c597b35d4cba9f4675b6d6f72
       internalID: 5403403893548699924
       vertices: []
       indices: 
@@ -767,19 +613,19 @@ TextureImporter:
       name: Blue Pants_23
       rect:
         serializedVersion: 2
-        x: 190
-        y: 197
-        width: 18
-        height: 19
+        x: 240
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 649b09c3266b47450800000000000000
+      spriteID: bdc95a4271c6612428d671e72a6de84a
       internalID: 6085689529523550534
       vertices: []
       indices: 
@@ -789,19 +635,19 @@ TextureImporter:
       name: Blue Pants_24
       rect:
         serializedVersion: 2
-        x: 270
-        y: 196
-        width: 18
-        height: 20
+        x: 320
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3048ea977fd3d5ed0800000000000000
+      spriteID: bfd1686a7eae9f349b71062120826a2a
       internalID: -2423712891347762173
       vertices: []
       indices: 
@@ -811,19 +657,19 @@ TextureImporter:
       name: Blue Pants_25
       rect:
         serializedVersion: 2
-        x: 29
-        y: 133
-        width: 14
-        height: 18
+        x: 400
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 172a8cee87363ceb0800000000000000
+      spriteID: 7bfda74fa4cc951438d39fe6631b9add
       internalID: -4700804214991314319
       vertices: []
       indices: 
@@ -833,19 +679,19 @@ TextureImporter:
       name: Blue Pants_26
       rect:
         serializedVersion: 2
-        x: 109
-        y: 133
-        width: 14
-        height: 18
+        x: 480
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6965cce27d9b87080800000000000000
+      spriteID: 054acc0009f08f34f9f2e06ab6963f32
       internalID: -9189390705795246442
       vertices: []
       indices: 
@@ -855,64 +701,20 @@ TextureImporter:
       name: Blue Pants_27
       rect:
         serializedVersion: 2
-        x: 189
-        y: 133
-        width: 14
-        height: 18
+        x: 560
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c18c3a419f9982d50800000000000000
+      spriteID: f931ddda37a6552419ac51b6b45f87d6
       internalID: 6712784539667908636
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Blue Pants_28
-      rect:
-        serializedVersion: 2
-        x: 269
-        y: 133
-        width: 14
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e067c585695cbcad0800000000000000
-      internalID: -2680831903650777586
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Blue Pants_29
-      rect:
-        serializedVersion: 2
-        x: 34
-        y: 65
-        width: 12
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b7033e8abbbe993e0800000000000000
-      internalID: -2046345364438306693
       vertices: []
       indices: 
       edges: []
@@ -921,19 +723,19 @@ TextureImporter:
       name: Blue Pants_30
       rect:
         serializedVersion: 2
-        x: 114
-        y: 65
-        width: 13
-        height: 19
+        x: 0
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 74bff498e90685ef0800000000000000
+      spriteID: e8163c37e0f28c140b6911b9b5a437c1
       internalID: -119239156100498617
       vertices: []
       indices: 
@@ -943,19 +745,19 @@ TextureImporter:
       name: Blue Pants_31
       rect:
         serializedVersion: 2
-        x: 195
-        y: 65
-        width: 15
-        height: 20
+        x: 80
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 085d54b4a5be0ac60800000000000000
+      spriteID: 1669bf375145a354388c55e3ab2962d8
       internalID: 7827514925412373888
       vertices: []
       indices: 
@@ -965,19 +767,19 @@ TextureImporter:
       name: Blue Pants_32
       rect:
         serializedVersion: 2
-        x: 275
-        y: 65
-        width: 15
-        height: 20
+        x: 160
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7454877a727f204f0800000000000000
+      spriteID: 69f3c4eac09c55043a81600f532e28f4
       internalID: -863856428816251577
       vertices: []
       indices: 
@@ -987,152 +789,20 @@ TextureImporter:
       name: Blue Pants_33
       rect:
         serializedVersion: 2
-        x: 354
-        y: 65
-        width: 12
-        height: 18
+        x: 240
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a50c6825d4a11da10800000000000000
+      spriteID: afb64c0153c8c1f47925846761f68c63
       internalID: 1932354634518020186
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Blue Pants_34
-      rect:
-        serializedVersion: 2
-        x: 434
-        y: 65
-        width: 12
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 10b607c92e675f090800000000000000
-      internalID: -8001358447294518527
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Blue Pants_35
-      rect:
-        serializedVersion: 2
-        x: 34
-        y: 1
-        width: 12
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6cad419aa1dad7ed0800000000000000
-      internalID: -2414583495183246650
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Blue Pants_36
-      rect:
-        serializedVersion: 2
-        x: 112
-        y: 0
-        width: 12
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 78c13d6b112423d10800000000000000
-      internalID: 2103816619784608903
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Blue Pants_37
-      rect:
-        serializedVersion: 2
-        x: 188
-        y: 0
-        width: 16
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a464ef85e1ecdc040800000000000000
-      internalID: 4669615018390472266
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Blue Pants_38
-      rect:
-        serializedVersion: 2
-        x: 268
-        y: 0
-        width: 15
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0efbf2c8beff0c350800000000000000
-      internalID: 6035104887810801632
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Blue Pants_39
-      rect:
-        serializedVersion: 2
-        x: 348
-        y: 0
-        width: 15
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 71be1f07381587b60800000000000000
-      internalID: 7744029184241036055
       vertices: []
       indices: 
       edges: []
@@ -1141,19 +811,19 @@ TextureImporter:
       name: Blue Pants_40
       rect:
         serializedVersion: 2
-        x: 426
-        y: 0
-        width: 17
-        height: 11
+        x: 0
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 49ec8f759879a4680800000000000000
+      spriteID: 472393a0e54c60e458062e192871dee9
       internalID: -8770030708208382316
       vertices: []
       indices: 
@@ -1163,19 +833,19 @@ TextureImporter:
       name: Blue Pants_41
       rect:
         serializedVersion: 2
-        x: 505
-        y: 0
-        width: 18
-        height: 12
+        x: 80
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 08cc420b8b96a12c0800000000000000
+      spriteID: 6b451070f31cdb249952eee9c11848e9
       internalID: -4460136239006954368
       vertices: []
       indices: 
@@ -1185,19 +855,19 @@ TextureImporter:
       name: Blue Pants_42
       rect:
         serializedVersion: 2
-        x: 589
-        y: 0
-        width: 15
-        height: 7
+        x: 160
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: aaeb50cc64e3aa190800000000000000
+      spriteID: 4739b4456155f334497551204b0d902b
       internalID: -7950473718377627990
       vertices: []
       indices: 
@@ -1207,42 +877,372 @@ TextureImporter:
       name: Blue Pants_43
       rect:
         serializedVersion: 2
-        x: 670
-        y: 0
-        width: 14
-        height: 6
+        x: 240
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 162f571b9f0ee3b50800000000000000
+      spriteID: 4936f7d3bb19e174f80da097c9639f0c
       internalID: 6574939869036278369
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Blue Pants_44
+      name: Blue Pants_50
       rect:
         serializedVersion: 2
-        x: 749
-        y: 0
-        width: 15
-        height: 7
+        x: 0
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5426a6f0614a531e0800000000000000
-      internalID: -2218686826755235259
+      spriteID: 5b45a456380767c419385d82f6eb1622
+      internalID: 1562645936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Pants_51
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e87d0a16e57123479012ea826001bab
+      internalID: 1997283802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Pants_52
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 511783219587770429c43a6f9be8974d
+      internalID: -1871695413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Pants_53
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffffa6e909494f14890ac061f540de82
+      internalID: -650447668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Pants_54
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f815acad0643ec43b9925cd7b7fd34a
+      internalID: 1214590276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Pants_55
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5460b4b5ae309c459c3b1c20c0b81ab
+      internalID: -353583318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Pants_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8299d81ea2794041afe6162d5722f5c
+      internalID: -589688107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Pants_61
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fdcda045dac2e148a5fa7526b7b7218
+      internalID: -349363005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Pants_62
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 800c8f7e9f147f646a980fb61f0195ad
+      internalID: 1905045070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Pants_63
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc71089028e1c9a46a312cd8b9b1d21d
+      internalID: 2126068120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Pants_64
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c19affcdbf9514488f7a4c509e93eb0
+      internalID: 1736827848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Pants_65
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b787be7737215f144a4dcb030376f1a6
+      internalID: 122647464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Pants_66
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 070652a9751f5644eb4708eb7b4d3859
+      internalID: 1216874742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Pants_67
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09f358dd5efb9744e897972b30eedbfa
+      internalID: -324733008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Pants_68
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec8c9ab4b3175284f905d933c5de9a52
+      internalID: -1589832926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Pants_69
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdc6c497bac1a814388c6218c0f2869e
+      internalID: 7442551
       vertices: []
       indices: 
       edges: []
@@ -1251,7 +1251,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 7fb41f9cd19ed684e806abfc5e4972ba
     internalID: 0
     vertices: []
     indices: 
@@ -1271,8 +1271,6 @@ TextureImporter:
       Blue Pants_15: -8266342523279147814
       Blue Pants_16: 3333237985962427737
       Blue Pants_17: 4744415900334703888
-      Blue Pants_18: 6189680414591293696
-      Blue Pants_19: 8439287224504598778
       Blue Pants_2: 3631248197499522323
       Blue Pants_20: -4191063544550111045
       Blue Pants_21: 4351101157356204133
@@ -1282,30 +1280,32 @@ TextureImporter:
       Blue Pants_25: -4700804214991314319
       Blue Pants_26: -9189390705795246442
       Blue Pants_27: 6712784539667908636
-      Blue Pants_28: -2680831903650777586
-      Blue Pants_29: -2046345364438306693
       Blue Pants_3: -907339794413838836
       Blue Pants_30: -119239156100498617
       Blue Pants_31: 7827514925412373888
       Blue Pants_32: -863856428816251577
       Blue Pants_33: 1932354634518020186
-      Blue Pants_34: -8001358447294518527
-      Blue Pants_35: -2414583495183246650
-      Blue Pants_36: 2103816619784608903
-      Blue Pants_37: 4669615018390472266
-      Blue Pants_38: 6035104887810801632
-      Blue Pants_39: 7744029184241036055
       Blue Pants_4: 3693587604915104731
       Blue Pants_40: -8770030708208382316
       Blue Pants_41: -4460136239006954368
       Blue Pants_42: -7950473718377627990
       Blue Pants_43: 6574939869036278369
-      Blue Pants_44: -2218686826755235259
-      Blue Pants_5: 5400072073761802736
-      Blue Pants_6: 3648958779013790992
-      Blue Pants_7: 8936197156134961889
-      Blue Pants_8: -9195446416878355981
-      Blue Pants_9: -5400481426365939966
+      Blue Pants_50: 1562645936
+      Blue Pants_51: 1997283802
+      Blue Pants_52: -1871695413
+      Blue Pants_53: -650447668
+      Blue Pants_54: 1214590276
+      Blue Pants_55: -353583318
+      Blue Pants_60: -589688107
+      Blue Pants_61: -349363005
+      Blue Pants_62: 1905045070
+      Blue Pants_63: 2126068120
+      Blue Pants_64: 1736827848
+      Blue Pants_65: 122647464
+      Blue Pants_66: 1216874742
+      Blue Pants_67: -324733008
+      Blue Pants_68: -1589832926
+      Blue Pants_69: 7442551
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

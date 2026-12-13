@@ -160,7 +160,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -174,7 +174,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -195,10 +195,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -252,19 +252,19 @@ TextureImporter:
       name: Green Underwear_0
       rect:
         serializedVersion: 2
-        x: 34
-        y: 396
-        width: 9
-        height: 7
+        x: 0
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2853f49ef4fbc95d0800000000000000
+      spriteID: dea5a88b0c1b41d42b9530ffbc2c7068
       internalID: -3054356097326434942
       vertices: []
       indices: 
@@ -274,19 +274,19 @@ TextureImporter:
       name: Green Underwear_1
       rect:
         serializedVersion: 2
-        x: 114
-        y: 396
-        width: 9
-        height: 7
+        x: 80
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 93beb1693aca3a2c0800000000000000
+      spriteID: 9c98d0dd30c74b6439c04c2bb4d2e81d
       internalID: -4421500590549636295
       vertices: []
       indices: 
@@ -296,19 +296,19 @@ TextureImporter:
       name: Green Underwear_2
       rect:
         serializedVersion: 2
-        x: 194
-        y: 396
-        width: 9
-        height: 7
+        x: 160
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: efa1d02377add8880800000000000000
+      spriteID: bd90bf73b844163439037c7385f67a55
       internalID: -8606983107359466754
       vertices: []
       indices: 
@@ -318,19 +318,19 @@ TextureImporter:
       name: Green Underwear_3
       rect:
         serializedVersion: 2
-        x: 274
-        y: 396
-        width: 9
-        height: 7
+        x: 240
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0449f2d822beddc90800000000000000
+      spriteID: f1be2919059b009488b56bd2a0bea3d3
       internalID: -7143294900309617600
       vertices: []
       indices: 
@@ -340,130 +340,20 @@ TextureImporter:
       name: Green Underwear_4
       rect:
         serializedVersion: 2
-        x: 354
-        y: 396
-        width: 9
-        height: 7
+        x: 320
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0befee7554f0082b0800000000000000
+      spriteID: a376aa2198396464e895418e9355a07a
       internalID: -5584446747436974416
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Underwear_5
-      rect:
-        serializedVersion: 2
-        x: 34
-        y: 332
-        width: 7
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: de6c3ed1bd1ea4520800000000000000
-      internalID: 2687208458895476461
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Underwear_6
-      rect:
-        serializedVersion: 2
-        x: 114
-        y: 332
-        width: 8
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 452976bbcd644b020800000000000000
-      internalID: 2356586418872488532
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Underwear_7
-      rect:
-        serializedVersion: 2
-        x: 194
-        y: 333
-        width: 9
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 19bad26e2ea2ea380800000000000000
-      internalID: -8958175454780609647
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Underwear_8
-      rect:
-        serializedVersion: 2
-        x: 274
-        y: 333
-        width: 10
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8df3733631c62d6b0800000000000000
-      internalID: -5273033383172685864
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Underwear_9
-      rect:
-        serializedVersion: 2
-        x: 354
-        y: 332
-        width: 10
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 27ea71524b92f2030800000000000000
-      internalID: 3472039691419102834
       vertices: []
       indices: 
       edges: []
@@ -472,19 +362,19 @@ TextureImporter:
       name: Green Underwear_10
       rect:
         serializedVersion: 2
-        x: 434
-        y: 332
-        width: 9
-        height: 7
+        x: 0
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 14ba757c8f3c27f00800000000000000
+      spriteID: cd0d7b42728ff364b97cfacc7aabbc74
       internalID: 1113167531177651009
       vertices: []
       indices: 
@@ -494,19 +384,19 @@ TextureImporter:
       name: Green Underwear_11
       rect:
         serializedVersion: 2
-        x: 513
-        y: 333
-        width: 10
-        height: 7
+        x: 80
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 555d3e92af430f7b0800000000000000
+      spriteID: d6b4d96c165098f4dbbb632cd11013a1
       internalID: -5192592121308916395
       vertices: []
       indices: 
@@ -516,19 +406,19 @@ TextureImporter:
       name: Green Underwear_12
       rect:
         serializedVersion: 2
-        x: 594
-        y: 333
-        width: 8
-        height: 7
+        x: 160
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4a1c3d14f9e894e30800000000000000
+      spriteID: 80bd7eee39110f549962aeda27fa939f
       internalID: 4488275318306750884
       vertices: []
       indices: 
@@ -538,19 +428,19 @@ TextureImporter:
       name: Green Underwear_13
       rect:
         serializedVersion: 2
-        x: 34
-        y: 269
-        width: 10
-        height: 8
+        x: 240
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2d192b747ac8c8130800000000000000
+      spriteID: 88438de6d659e284bb4c571dd9683623
       internalID: 3570383254688272850
       vertices: []
       indices: 
@@ -560,19 +450,19 @@ TextureImporter:
       name: Green Underwear_14
       rect:
         serializedVersion: 2
-        x: 114
-        y: 268
-        width: 10
-        height: 7
+        x: 320
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fbf93f82baf79a3e0800000000000000
+      spriteID: 9b0d6f14ae6a83e4fb613f3bc3a8702b
       internalID: -2041960582932619329
       vertices: []
       indices: 
@@ -582,19 +472,19 @@ TextureImporter:
       name: Green Underwear_15
       rect:
         serializedVersion: 2
-        x: 194
-        y: 270
-        width: 7
-        height: 6
+        x: 400
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bf8f65ecdb4fcbf20800000000000000
+      spriteID: bdeca43a2cccdaf4595ffe0be6502da3
       internalID: 3439893311452018939
       vertices: []
       indices: 
@@ -604,19 +494,19 @@ TextureImporter:
       name: Green Underwear_16
       rect:
         serializedVersion: 2
-        x: 275
-        y: 271
-        width: 8
-        height: 6
+        x: 480
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 65900ffd0010826d0800000000000000
+      spriteID: 7dc29577524102b48bab5f1cecde8ade
       internalID: -3015158847255869098
       vertices: []
       indices: 
@@ -626,64 +516,20 @@ TextureImporter:
       name: Green Underwear_17
       rect:
         serializedVersion: 2
-        x: 355
-        y: 270
-        width: 9
-        height: 7
+        x: 560
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 810ef002891484200800000000000000
+      spriteID: 40b2e07466e8a9a428f263510eb1f889
       internalID: 164453508027768856
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Underwear_18
-      rect:
-        serializedVersion: 2
-        x: 434
-        y: 268
-        width: 9
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d02086039d3484de0800000000000000
-      internalID: -1348753488298376691
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Underwear_19
-      rect:
-        serializedVersion: 2
-        x: 513
-        y: 269
-        width: 8
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9fd16673a0f6c9f60800000000000000
-      internalID: 8042425124246658553
       vertices: []
       indices: 
       edges: []
@@ -692,19 +538,19 @@ TextureImporter:
       name: Green Underwear_20
       rect:
         serializedVersion: 2
-        x: 593
-        y: 269
-        width: 10
-        height: 7
+        x: 0
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: cfd74d234a0cbe310800000000000000
+      spriteID: 8a56505a0e98a6241962499d6ff0658c
       internalID: 1435452717707591164
       vertices: []
       indices: 
@@ -714,19 +560,19 @@ TextureImporter:
       name: Green Underwear_21
       rect:
         serializedVersion: 2
-        x: 34
-        y: 208
-        width: 10
-        height: 8
+        x: 80
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 17fa544ed578a01d0800000000000000
+      spriteID: 1868dfbee88f4494da75c21ebec7ab97
       internalID: -3383743332684025999
       vertices: []
       indices: 
@@ -736,19 +582,19 @@ TextureImporter:
       name: Green Underwear_22
       rect:
         serializedVersion: 2
-        x: 114
-        y: 208
-        width: 10
-        height: 8
+        x: 160
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fa7865198eebebd90800000000000000
+      spriteID: e6e9afff51254ec40bcc7bd16278f3de
       internalID: -7080011658099783761
       vertices: []
       indices: 
@@ -758,19 +604,19 @@ TextureImporter:
       name: Green Underwear_23
       rect:
         serializedVersion: 2
-        x: 194
-        y: 208
-        width: 10
-        height: 8
+        x: 240
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c8253cefcd5bb70b0800000000000000
+      spriteID: e24e18fffb009624b8c5c60dbef5d1ac
       internalID: -5729786140127178100
       vertices: []
       indices: 
@@ -780,19 +626,19 @@ TextureImporter:
       name: Green Underwear_24
       rect:
         serializedVersion: 2
-        x: 274
-        y: 208
-        width: 10
-        height: 8
+        x: 320
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 819c1c0b086f38dc0800000000000000
+      spriteID: 9c38e9380ee84a84db9a827b7f605933
       internalID: -3637793041403492072
       vertices: []
       indices: 
@@ -802,19 +648,19 @@ TextureImporter:
       name: Green Underwear_25
       rect:
         serializedVersion: 2
-        x: 32
-        y: 144
-        width: 10
-        height: 7
+        x: 400
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: da6120e53591f9fa0800000000000000
+      spriteID: 24e8240a8e1bcc340ba5cbab1867ddf7
       internalID: -5791882749924993363
       vertices: []
       indices: 
@@ -824,19 +670,19 @@ TextureImporter:
       name: Green Underwear_26
       rect:
         serializedVersion: 2
-        x: 112
-        y: 144
-        width: 10
-        height: 7
+        x: 480
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ca2b590e49998ea50800000000000000
+      spriteID: 6d8ebd9c58d0df845aba1e1c8a96a363
       internalID: 6550654522712502956
       vertices: []
       indices: 
@@ -846,64 +692,20 @@ TextureImporter:
       name: Green Underwear_27
       rect:
         serializedVersion: 2
-        x: 192
-        y: 144
-        width: 10
-        height: 7
+        x: 560
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d1af888423f9cc230800000000000000
+      spriteID: c492b777affd9ff43a3d25b9f1e10838
       internalID: 3660475635459488285
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Underwear_28
-      rect:
-        serializedVersion: 2
-        x: 272
-        y: 144
-        width: 10
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 26cd563711c3ccb80800000000000000
-      internalID: -8373251561540428702
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Underwear_29
-      rect:
-        serializedVersion: 2
-        x: 34
-        y: 76
-        width: 9
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 47034b37ff8afdf70800000000000000
-      internalID: 9214269177734639732
       vertices: []
       indices: 
       edges: []
@@ -912,19 +714,19 @@ TextureImporter:
       name: Green Underwear_30
       rect:
         serializedVersion: 2
-        x: 114
-        y: 76
-        width: 10
-        height: 7
+        x: 0
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c027463469cf4ba40800000000000000
+      spriteID: 12acd4932656df948962a5f948123b81
       internalID: 5383205176920535564
       vertices: []
       indices: 
@@ -934,19 +736,19 @@ TextureImporter:
       name: Green Underwear_31
       rect:
         serializedVersion: 2
-        x: 198
-        y: 77
-        width: 10
-        height: 7
+        x: 80
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 71d0ee54ff7b42a50800000000000000
+      spriteID: 44f9a4b02402bfd4cb4811dafbabf4c0
       internalID: 6495518869592870167
       vertices: []
       indices: 
@@ -956,19 +758,19 @@ TextureImporter:
       name: Green Underwear_32
       rect:
         serializedVersion: 2
-        x: 277
-        y: 77
-        width: 11
-        height: 7
+        x: 160
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a6bf6ce441c6fc600800000000000000
+      spriteID: 8e87cd2fe9baa0c4bbb913d12938db1b
       internalID: 490729718883482474
       vertices: []
       indices: 
@@ -978,152 +780,20 @@ TextureImporter:
       name: Green Underwear_33
       rect:
         serializedVersion: 2
-        x: 354
-        y: 76
-        width: 10
-        height: 7
+        x: 240
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4768d1c7fe30c5db0800000000000000
+      spriteID: f79c6bb3fd689c243ab24f4ec06ad530
       internalID: -4801958775569414540
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Underwear_34
-      rect:
-        serializedVersion: 2
-        x: 434
-        y: 76
-        width: 10
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2347f0c760c4fecf0800000000000000
-      internalID: -220874265982962638
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Underwear_35
-      rect:
-        serializedVersion: 2
-        x: 34
-        y: 12
-        width: 9
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 97acf2e2303e73720800000000000000
-      internalID: 2825976893997566585
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Underwear_36
-      rect:
-        serializedVersion: 2
-        x: 112
-        y: 10
-        width: 9
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0d7a719da4df160f0800000000000000
-      internalID: -1125339933954299952
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Underwear_37
-      rect:
-        serializedVersion: 2
-        x: 188
-        y: 5
-        width: 9
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 209ac1cffc01e7e90800000000000000
-      internalID: -7026159883177383678
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Underwear_38
-      rect:
-        serializedVersion: 2
-        x: 348
-        y: 5
-        width: 8
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8e5b2dc8681f34d90800000000000000
-      internalID: -7114577426124720664
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Green Underwear_39
-      rect:
-        serializedVersion: 2
-        x: 426
-        y: 4
-        width: 9
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3732639fda4774a40800000000000000
-      internalID: 5352374972712362867
       vertices: []
       indices: 
       edges: []
@@ -1132,19 +802,19 @@ TextureImporter:
       name: Green Underwear_40
       rect:
         serializedVersion: 2
-        x: 505
-        y: 0
-        width: 250
-        height: 12
+        x: 0
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 46bd5930c10634e30800000000000000
+      spriteID: 1f365b6953b488d4cab6c04f7fd1440f
       internalID: 4486535327226649444
       vertices: []
       indices: 
@@ -1154,20 +824,416 @@ TextureImporter:
       name: Green Underwear_41
       rect:
         serializedVersion: 2
-        x: 268
-        y: 4
-        width: 8
-        height: 7
+        x: 80
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8e705d8c7170928a0800000000000000
+      spriteID: 5930e2e4a61d9fb45bda032506ee8d1a
       internalID: -6329520002557474840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Underwear_42
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 128
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c273f12dbb8bd649975c92d885bb6de
+      internalID: 2099985470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Underwear_43
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 128
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88e3ea9e35c7d104e9adcdc529ec3999
+      internalID: 1336154111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Underwear_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 064cb0e576e5d1049881c5136ef88fb2
+      internalID: 1951899468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Underwear_51
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cafdd849187ad704a95e4916e7215c5e
+      internalID: 944072665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Underwear_52
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc2a7ab683f04fc43ba6cc0a3d68c018
+      internalID: -1675211515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Underwear_53
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2569dcf9723ac5c49851f9e8d57c0aff
+      internalID: -656958339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Underwear_54
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bee579c8f09435e45b39ae7cad6d2e9d
+      internalID: 377918731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Underwear_55
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29cf733ff901c484ab378f43355af57e
+      internalID: -201180388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Underwear_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23f2f65de1f5a0549b9fd9b9711dc616
+      internalID: 375966350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Underwear_61
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad82ecea6801c4549bc9c1ce56be4252
+      internalID: 371930876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Underwear_62
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de8f2412dc785604aa14bdcacb06fc99
+      internalID: -1468366598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Underwear_63
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2af135bd9507a342833e6260eac3714
+      internalID: -1691852151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Underwear_64
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88a78a087699ab84fa306354d1b5e4a5
+      internalID: -179559583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Underwear_65
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 879ddf526ac6e394da0d1033da391313
+      internalID: 1031383458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Underwear_66
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 972d3c73f3717b744bf26988e89c7e67
+      internalID: -551812960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Underwear_67
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d9905b86a6503745a59f596c753b836
+      internalID: 752012782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Underwear_68
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9467a16ec127f643bc06ddf28090487
+      internalID: 1832702327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Underwear_69
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15caf6c56b9c3d44ca740b5a12df6332
+      internalID: 505268358
       vertices: []
       indices: 
       edges: []
@@ -1176,7 +1242,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 6c7c71a26d378ba48b6db16325d2119d
     internalID: 0
     vertices: []
     indices: 
@@ -1196,8 +1262,6 @@ TextureImporter:
       Green Underwear_15: 3439893311452018939
       Green Underwear_16: -3015158847255869098
       Green Underwear_17: 164453508027768856
-      Green Underwear_18: -1348753488298376691
-      Green Underwear_19: 8042425124246658553
       Green Underwear_2: -8606983107359466754
       Green Underwear_20: 1435452717707591164
       Green Underwear_21: -3383743332684025999
@@ -1207,27 +1271,32 @@ TextureImporter:
       Green Underwear_25: -5791882749924993363
       Green Underwear_26: 6550654522712502956
       Green Underwear_27: 3660475635459488285
-      Green Underwear_28: -8373251561540428702
-      Green Underwear_29: 9214269177734639732
       Green Underwear_3: -7143294900309617600
       Green Underwear_30: 5383205176920535564
       Green Underwear_31: 6495518869592870167
       Green Underwear_32: 490729718883482474
       Green Underwear_33: -4801958775569414540
-      Green Underwear_34: -220874265982962638
-      Green Underwear_35: 2825976893997566585
-      Green Underwear_36: -1125339933954299952
-      Green Underwear_37: -7026159883177383678
-      Green Underwear_38: -7114577426124720664
-      Green Underwear_39: 5352374972712362867
       Green Underwear_4: -5584446747436974416
       Green Underwear_40: 4486535327226649444
       Green Underwear_41: -6329520002557474840
-      Green Underwear_5: 2687208458895476461
-      Green Underwear_6: 2356586418872488532
-      Green Underwear_7: -8958175454780609647
-      Green Underwear_8: -5273033383172685864
-      Green Underwear_9: 3472039691419102834
+      Green Underwear_42: 2099985470
+      Green Underwear_43: 1336154111
+      Green Underwear_50: 1951899468
+      Green Underwear_51: 944072665
+      Green Underwear_52: -1675211515
+      Green Underwear_53: -656958339
+      Green Underwear_54: 377918731
+      Green Underwear_55: -201180388
+      Green Underwear_60: 375966350
+      Green Underwear_61: 371930876
+      Green Underwear_62: -1468366598
+      Green Underwear_63: -1691852151
+      Green Underwear_64: -179559583
+      Green Underwear_65: 1031383458
+      Green Underwear_66: -551812960
+      Green Underwear_67: 752012782
+      Green Underwear_68: 1832702327
+      Green Underwear_69: 505268358
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

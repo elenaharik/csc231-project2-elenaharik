@@ -169,7 +169,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -183,7 +183,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -204,10 +204,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -261,19 +261,19 @@ TextureImporter:
       name: orange Shirt v2_0
       rect:
         serializedVersion: 2
-        x: 33
-        y: 399
-        width: 15
-        height: 17
+        x: 0
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: dedfe841c724a26c0800000000000000
+      spriteID: 270e1e27d1de9444c851970608e998e4
       internalID: -4167445404489679379
       vertices: []
       indices: 
@@ -283,19 +283,19 @@ TextureImporter:
       name: orange Shirt v2_1
       rect:
         serializedVersion: 2
-        x: 113
-        y: 399
-        width: 15
-        height: 17
+        x: 80
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 13def6de361cfb5f0800000000000000
+      spriteID: a3dd0f0beeaea7541af654bbcb54f9ea
       internalID: -738659178936013519
       vertices: []
       indices: 
@@ -305,19 +305,19 @@ TextureImporter:
       name: orange Shirt v2_2
       rect:
         serializedVersion: 2
-        x: 193
-        y: 400
-        width: 15
-        height: 17
+        x: 160
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8091277d713fafc40800000000000000
+      spriteID: 82d2491fe881db64794ec4c6ad5c1a0e
       internalID: 5547013174784563464
       vertices: []
       indices: 
@@ -327,19 +327,19 @@ TextureImporter:
       name: orange Shirt v2_3
       rect:
         serializedVersion: 2
-        x: 273
-        y: 400
-        width: 15
-        height: 17
+        x: 240
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e0e128a3e4a46e830800000000000000
+      spriteID: fcc624b7dab6fdd4c9accfacc5440b2b
       internalID: 4100046210616925710
       vertices: []
       indices: 
@@ -349,130 +349,20 @@ TextureImporter:
       name: orange Shirt v2_4
       rect:
         serializedVersion: 2
-        x: 353
-        y: 400
-        width: 15
-        height: 17
+        x: 320
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 356dd9b54fde1c0a0800000000000000
+      spriteID: 168cda7a2c31f524bbdd3468b98f3a21
       internalID: -6862942723371051437
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: orange Shirt v2_5
-      rect:
-        serializedVersion: 2
-        x: 33
-        y: 335
-        width: 14
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 710336518dab20ec0800000000000000
-      internalID: -3602111314708451305
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: orange Shirt v2_6
-      rect:
-        serializedVersion: 2
-        x: 113
-        y: 335
-        width: 14
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d5c29124e20cb9540800000000000000
-      internalID: 5015813914917153885
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: orange Shirt v2_7
-      rect:
-        serializedVersion: 2
-        x: 193
-        y: 336
-        width: 15
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 861478a88170f98d0800000000000000
-      internalID: -2837541438235393688
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: orange Shirt v2_8
-      rect:
-        serializedVersion: 2
-        x: 273
-        y: 336
-        width: 15
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4b2dab366bdfcfc60800000000000000
-      internalID: 7853430810026365620
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: orange Shirt v2_9
-      rect:
-        serializedVersion: 2
-        x: 352
-        y: 335
-        width: 17
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 43a6496cf50408ad0800000000000000
-      internalID: -2702088996324611532
       vertices: []
       indices: 
       edges: []
@@ -481,19 +371,19 @@ TextureImporter:
       name: orange Shirt v2_10
       rect:
         serializedVersion: 2
-        x: 433
-        y: 335
-        width: 15
-        height: 17
+        x: 0
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7fdf47be6927837f0800000000000000
+      spriteID: 0ee3e4a4b77496f49b103a201dfef2d5
       internalID: -632629755124580873
       vertices: []
       indices: 
@@ -503,19 +393,19 @@ TextureImporter:
       name: orange Shirt v2_11
       rect:
         serializedVersion: 2
-        x: 513
-        y: 336
-        width: 15
-        height: 17
+        x: 80
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d80d83a88ea82e260800000000000000
+      spriteID: ba1c57198a1548c48a0edb28b6727c31
       internalID: 7125410291809570957
       vertices: []
       indices: 
@@ -525,19 +415,19 @@ TextureImporter:
       name: orange Shirt v2_12
       rect:
         serializedVersion: 2
-        x: 593
-        y: 336
-        width: 14
-        height: 17
+        x: 160
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 09cba96a1631629b0800000000000000
+      spriteID: 96cd6d6ccc40d204f829a91a99283427
       internalID: -5105371817449964400
       vertices: []
       indices: 
@@ -547,19 +437,19 @@ TextureImporter:
       name: orange Shirt v2_13
       rect:
         serializedVersion: 2
-        x: 32
-        y: 272
-        width: 12
-        height: 17
+        x: 240
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8253f7dfda1034660800000000000000
+      spriteID: 5078e58cc3c09854c9c49369d1dd4a87
       internalID: 7368735262102205736
       vertices: []
       indices: 
@@ -569,19 +459,19 @@ TextureImporter:
       name: orange Shirt v2_14
       rect:
         serializedVersion: 2
-        x: 112
-        y: 272
-        width: 14
-        height: 16
+        x: 320
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7ef462b585daf0d80800000000000000
+      spriteID: 658da09d40cf33448a10b1044ffed4af
       internalID: -8282210594713088025
       vertices: []
       indices: 
@@ -591,19 +481,19 @@ TextureImporter:
       name: orange Shirt v2_15
       rect:
         serializedVersion: 2
-        x: 192
-        y: 272
-        width: 15
-        height: 17
+        x: 400
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b04c98715637bbdb0800000000000000
+      spriteID: 8cfe06aa989b12543bf850fc943719c4
       internalID: -4775096101872483317
       vertices: []
       indices: 
@@ -613,19 +503,19 @@ TextureImporter:
       name: orange Shirt v2_16
       rect:
         serializedVersion: 2
-        x: 272
-        y: 271
-        width: 15
-        height: 18
+        x: 480
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b5a0f4516038444b0800000000000000
+      spriteID: c11219e2b3d6601469eb6135bb9b3619
       internalID: -5457092786315654565
       vertices: []
       indices: 
@@ -635,64 +525,20 @@ TextureImporter:
       name: orange Shirt v2_17
       rect:
         serializedVersion: 2
-        x: 352
-        y: 271
-        width: 16
-        height: 18
+        x: 560
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9bb4b1e79c8de1420800000000000000
+      spriteID: 1a6bcfb7af0c4664b87d958bf4e7f15d
       internalID: 2602755994582469561
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: orange Shirt v2_18
-      rect:
-        serializedVersion: 2
-        x: 432
-        y: 270
-        width: 15
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1af8e348628a05680800000000000000
-      internalID: -8768323591109439583
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: orange Shirt v2_19
-      rect:
-        serializedVersion: 2
-        x: 512
-        y: 272
-        width: 14
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b013e0d063b6190f0800000000000000
-      internalID: -1111989753092361973
       vertices: []
       indices: 
       edges: []
@@ -701,19 +547,19 @@ TextureImporter:
       name: orange Shirt v2_20
       rect:
         serializedVersion: 2
-        x: 592
-        y: 273
-        width: 13
-        height: 16
+        x: 0
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bac8137c69a2927c0800000000000000
+      spriteID: 906ee993edb9339409fee284781229f2
       internalID: -4095695559041381205
       vertices: []
       indices: 
@@ -723,19 +569,19 @@ TextureImporter:
       name: orange Shirt v2_21
       rect:
         serializedVersion: 2
-        x: 33
-        y: 210
-        width: 16
-        height: 18
+        x: 80
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 20e03d7cd35429200800000000000000
+      spriteID: edfb2f75d9ec8e34982388e36ff0d983
       internalID: 185286666323430914
       vertices: []
       indices: 
@@ -745,19 +591,19 @@ TextureImporter:
       name: orange Shirt v2_22
       rect:
         serializedVersion: 2
-        x: 113
-        y: 210
-        width: 16
-        height: 18
+        x: 160
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7ca35e597b2f7c9c0800000000000000
+      spriteID: 99021711f8e3618408fffcf1aee913f9
       internalID: -3906887281412851001
       vertices: []
       indices: 
@@ -767,19 +613,19 @@ TextureImporter:
       name: orange Shirt v2_23
       rect:
         serializedVersion: 2
-        x: 193
-        y: 210
-        width: 16
-        height: 18
+        x: 240
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 389fc5b843e4eb4b0800000000000000
+      spriteID: 31071f036cb958c44b477d19f778923c
       internalID: -5422810913724106365
       vertices: []
       indices: 
@@ -789,19 +635,19 @@ TextureImporter:
       name: orange Shirt v2_24
       rect:
         serializedVersion: 2
-        x: 273
-        y: 210
-        width: 16
-        height: 18
+        x: 320
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4749a86e26b41faa0800000000000000
+      spriteID: 4375e9319d1c175459b0e78982d72a6c
       internalID: -6129034729727814540
       vertices: []
       indices: 
@@ -811,19 +657,19 @@ TextureImporter:
       name: orange Shirt v2_25
       rect:
         serializedVersion: 2
-        x: 30
-        y: 147
-        width: 21
-        height: 25
+        x: 400
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 195b0ff64394ddcb0800000000000000
+      spriteID: 19eb387f16a7c614ba3610f792db5142
       internalID: -4837629935160871535
       vertices: []
       indices: 
@@ -833,19 +679,19 @@ TextureImporter:
       name: orange Shirt v2_26
       rect:
         serializedVersion: 2
-        x: 110
-        y: 147
-        width: 21
-        height: 25
+        x: 480
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d0b2cee9dd46fdac0800000000000000
+      spriteID: 5b2c5cbd1f56504409cc407554f638db
       internalID: -3828230255224804595
       vertices: []
       indices: 
@@ -855,64 +701,20 @@ TextureImporter:
       name: orange Shirt v2_27
       rect:
         serializedVersion: 2
-        x: 190
-        y: 147
-        width: 21
-        height: 25
+        x: 560
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4626ab9307f192770800000000000000
+      spriteID: ba3f41b765081d541810374943c696a2
       internalID: 8586428731423875684
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: orange Shirt v2_28
-      rect:
-        serializedVersion: 2
-        x: 270
-        y: 147
-        width: 21
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 02f420789cf4e0b00800000000000000
-      internalID: 796661911063252768
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: orange Shirt v2_29
-      rect:
-        serializedVersion: 2
-        x: 33
-        y: 79
-        width: 15
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bddab664c1a22d870800000000000000
-      internalID: 8706067330589502939
       vertices: []
       indices: 
       edges: []
@@ -921,19 +723,19 @@ TextureImporter:
       name: orange Shirt v2_30
       rect:
         serializedVersion: 2
-        x: 113
-        y: 81
-        width: 20
-        height: 23
+        x: 0
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1a4ac3f9a6b95f1b0800000000000000
+      spriteID: 76b6c3a7ec8501b4da00ca946aa87972
       internalID: -5623417677461805919
       vertices: []
       indices: 
@@ -943,19 +745,19 @@ TextureImporter:
       name: orange Shirt v2_31
       rect:
         serializedVersion: 2
-        x: 195
-        y: 82
-        width: 22
-        height: 23
+        x: 80
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0ecaf818f1c833040800000000000000
+      spriteID: 8d22603a9d5408743a1c354204d936e8
       internalID: 4626195309185182944
       vertices: []
       indices: 
@@ -965,19 +767,19 @@ TextureImporter:
       name: orange Shirt v2_32
       rect:
         serializedVersion: 2
-        x: 276
-        y: 82
-        width: 22
-        height: 23
+        x: 160
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5c5807c21ee942f20800000000000000
+      spriteID: 6bf92478a1bd6014389fcdbd9599caeb
       internalID: 3397014708894598597
       vertices: []
       indices: 
@@ -987,152 +789,20 @@ TextureImporter:
       name: orange Shirt v2_33
       rect:
         serializedVersion: 2
-        x: 351
-        y: 79
-        width: 14
-        height: 16
+        x: 240
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 295a249c9cc4f7ca0800000000000000
+      spriteID: 1a118526ebd548440b19021121d5f048
       internalID: -6017006147594967662
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: orange Shirt v2_34
-      rect:
-        serializedVersion: 2
-        x: 431
-        y: 79
-        width: 14
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ce8c3f76d5b7d7a90800000000000000
-      internalID: -7314554578673612564
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: orange Shirt v2_35
-      rect:
-        serializedVersion: 2
-        x: 33
-        y: 15
-        width: 15
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 65e4207454909a5d0800000000000000
-      internalID: -3050897079418073514
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: orange Shirt v2_36
-      rect:
-        serializedVersion: 2
-        x: 111
-        y: 13
-        width: 15
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5c35fa4d0349d22b0800000000000000
-      internalID: -5607663023558798395
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: orange Shirt v2_37
-      rect:
-        serializedVersion: 2
-        x: 187
-        y: 8
-        width: 15
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 799f5302d7f6976c0800000000000000
-      internalID: -4145159398815827561
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: orange Shirt v2_38
-      rect:
-        serializedVersion: 2
-        x: 266
-        y: 7
-        width: 15
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 02910bd31185139c0800000000000000
-      internalID: -3949278567154575072
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: orange Shirt v2_39
-      rect:
-        serializedVersion: 2
-        x: 347
-        y: 8
-        width: 14
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2ac76183d1abe3d20800000000000000
-      internalID: 3260247814920633506
       vertices: []
       indices: 
       edges: []
@@ -1141,19 +811,19 @@ TextureImporter:
       name: orange Shirt v2_40
       rect:
         serializedVersion: 2
-        x: 424
-        y: 7
-        width: 16
-        height: 17
+        x: 0
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4756830e3da455ad0800000000000000
+      spriteID: e902a67b1a07d5743ad45f136bb98c30
       internalID: -2714180926560508556
       vertices: []
       indices: 
@@ -1163,19 +833,19 @@ TextureImporter:
       name: orange Shirt v2_41
       rect:
         serializedVersion: 2
-        x: 501
-        y: 7
-        width: 17
-        height: 17
+        x: 80
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 67a8c75ba46b3a0f0800000000000000
+      spriteID: e57ec7dc55495a8458f1dcad0970cde5
       internalID: -1106840651414336906
       vertices: []
       indices: 
@@ -1185,19 +855,19 @@ TextureImporter:
       name: orange Shirt v2_42
       rect:
         serializedVersion: 2
-        x: 576
-        y: 0
-        width: 17
-        height: 19
+        x: 160
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ceb6da87019820e90800000000000000
+      spriteID: c7fabc8cf25692f4e8faee6514893796
       internalID: -7060930561926403092
       vertices: []
       indices: 
@@ -1207,42 +877,372 @@ TextureImporter:
       name: orange Shirt v2_43
       rect:
         serializedVersion: 2
-        x: 657
-        y: 0
-        width: 16
-        height: 8
+        x: 240
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 05ef2801c19539350800000000000000
+      spriteID: 95583b6e15794ab4e814f0e276b9cf3d
       internalID: 6022255103795461712
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: orange Shirt v2_44
+      name: orange Shirt v2_50
       rect:
         serializedVersion: 2
-        x: 737
-        y: 0
-        width: 16
-        height: 9
+        x: 0
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2e456269d15d41ac0800000000000000
-      internalID: -3885246255464033054
+      spriteID: 3256fa285ad2eb846a9a642820a1a132
+      internalID: 507387950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orange Shirt v2_51
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebab20ca50e9ba049af7582182d55522
+      internalID: -512719170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orange Shirt v2_52
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ff06a9bc17e5e84093be92d7a549d36
+      internalID: 762080598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orange Shirt v2_53
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 438f6949bd87e0842b940d4c77fd368a
+      internalID: 1410548410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orange Shirt v2_54
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59e0942fb415c9849ab5007d472aa554
+      internalID: 189023499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orange Shirt v2_55
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d294d6de27ea80c4aa74b14c675ab2e6
+      internalID: 1464342695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orange Shirt v2_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05a8f83e21b405343bd1cc5d84231bae
+      internalID: 2025761117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orange Shirt v2_61
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37c0dd500ebde954cbbf36a09771c800
+      internalID: -804834062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orange Shirt v2_62
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52593f2b2c9094b45b1f2ef6b90d940d
+      internalID: -659535279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orange Shirt v2_63
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5758923cfa27834595f53a0f997799c
+      internalID: 769240309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orange Shirt v2_64
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48721bd0e27f3f147a4458fefdea6723
+      internalID: 1277176238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orange Shirt v2_65
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e7790e4edfaf2843aad9ff7f7b7d463
+      internalID: 473160677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orange Shirt v2_66
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92af7b6c554a18543870fde6620a00bb
+      internalID: -738172735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orange Shirt v2_67
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 254b358414174264a8142252e5a8b40d
+      internalID: 1641273599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orange Shirt v2_68
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0a61bf232acdba45ac051cbd337eef7
+      internalID: -306773163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orange Shirt v2_69
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 308e2a88fcf30ef47bb0886c51dfdeaf
+      internalID: 230956902
       vertices: []
       indices: 
       edges: []
@@ -1251,7 +1251,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: edc5e1381ed011c4997dae824e11f936
     internalID: 0
     vertices: []
     indices: 
@@ -1271,8 +1271,6 @@ TextureImporter:
       orange Shirt v2_15: -4775096101872483317
       orange Shirt v2_16: -5457092786315654565
       orange Shirt v2_17: 2602755994582469561
-      orange Shirt v2_18: -8768323591109439583
-      orange Shirt v2_19: -1111989753092361973
       orange Shirt v2_2: 5547013174784563464
       orange Shirt v2_20: -4095695559041381205
       orange Shirt v2_21: 185286666323430914
@@ -1282,30 +1280,32 @@ TextureImporter:
       orange Shirt v2_25: -4837629935160871535
       orange Shirt v2_26: -3828230255224804595
       orange Shirt v2_27: 8586428731423875684
-      orange Shirt v2_28: 796661911063252768
-      orange Shirt v2_29: 8706067330589502939
       orange Shirt v2_3: 4100046210616925710
       orange Shirt v2_30: -5623417677461805919
       orange Shirt v2_31: 4626195309185182944
       orange Shirt v2_32: 3397014708894598597
       orange Shirt v2_33: -6017006147594967662
-      orange Shirt v2_34: -7314554578673612564
-      orange Shirt v2_35: -3050897079418073514
-      orange Shirt v2_36: -5607663023558798395
-      orange Shirt v2_37: -4145159398815827561
-      orange Shirt v2_38: -3949278567154575072
-      orange Shirt v2_39: 3260247814920633506
       orange Shirt v2_4: -6862942723371051437
       orange Shirt v2_40: -2714180926560508556
       orange Shirt v2_41: -1106840651414336906
       orange Shirt v2_42: -7060930561926403092
       orange Shirt v2_43: 6022255103795461712
-      orange Shirt v2_44: -3885246255464033054
-      orange Shirt v2_5: -3602111314708451305
-      orange Shirt v2_6: 5015813914917153885
-      orange Shirt v2_7: -2837541438235393688
-      orange Shirt v2_8: 7853430810026365620
-      orange Shirt v2_9: -2702088996324611532
+      orange Shirt v2_50: 507387950
+      orange Shirt v2_51: -512719170
+      orange Shirt v2_52: 762080598
+      orange Shirt v2_53: 1410548410
+      orange Shirt v2_54: 189023499
+      orange Shirt v2_55: 1464342695
+      orange Shirt v2_60: 2025761117
+      orange Shirt v2_61: -804834062
+      orange Shirt v2_62: -659535279
+      orange Shirt v2_63: 769240309
+      orange Shirt v2_64: 1277176238
+      orange Shirt v2_65: 473160677
+      orange Shirt v2_66: -738172735
+      orange Shirt v2_67: 1641273599
+      orange Shirt v2_68: -306773163
+      orange Shirt v2_69: 230956902
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

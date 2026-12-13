@@ -169,7 +169,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -183,7 +183,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -204,10 +204,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -261,19 +261,19 @@ TextureImporter:
       name: Purple Pants_0
       rect:
         serializedVersion: 2
-        x: 34
-        y: 385
-        width: 12
-        height: 18
+        x: 0
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2e26dae436a06d200800000000000000
+      spriteID: ef6f105d6dd52d149b4fe0425b3bd539
       internalID: 204362254729962210
       vertices: []
       indices: 
@@ -283,19 +283,19 @@ TextureImporter:
       name: Purple Pants_1
       rect:
         serializedVersion: 2
-        x: 114
-        y: 385
-        width: 12
-        height: 18
+        x: 80
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a05b7a8855368c3f0800000000000000
+      spriteID: e795a6cd54215b948bca95738ec87575
       internalID: -880344508134869750
       vertices: []
       indices: 
@@ -305,19 +305,19 @@ TextureImporter:
       name: Purple Pants_2
       rect:
         serializedVersion: 2
-        x: 194
-        y: 385
-        width: 12
-        height: 18
+        x: 160
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7687a1b4f2955c310800000000000000
+      spriteID: 06833ab797fd9cf458159da7cbf556da
       internalID: 1424642916790990951
       vertices: []
       indices: 
@@ -327,19 +327,19 @@ TextureImporter:
       name: Purple Pants_3
       rect:
         serializedVersion: 2
-        x: 274
-        y: 385
-        width: 12
-        height: 18
+        x: 240
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fb2d91a61fef67e30800000000000000
+      spriteID: c56af186e8baf354c8f5da27ea9df556
       internalID: 4501065190424040127
       vertices: []
       indices: 
@@ -349,130 +349,20 @@ TextureImporter:
       name: Purple Pants_4
       rect:
         serializedVersion: 2
-        x: 354
-        y: 385
-        width: 12
-        height: 18
+        x: 320
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fda66093814b36830800000000000000
+      spriteID: 9621c389b91a08f46ac4af2114aea856
       internalID: 4063289304947256031
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Pants_5
-      rect:
-        serializedVersion: 2
-        x: 32
-        y: 321
-        width: 18
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3fb690b6b50f1c8a0800000000000000
-      internalID: -6286479329404032013
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Pants_6
-      rect:
-        serializedVersion: 2
-        x: 113
-        y: 321
-        width: 14
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9df2f919dbd194b50800000000000000
-      internalID: 6577821430780473305
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Pants_7
-      rect:
-        serializedVersion: 2
-        x: 194
-        y: 321
-        width: 11
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8dddb95aa58f2c650800000000000000
-      internalID: 6251832300952870360
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Pants_8
-      rect:
-        serializedVersion: 2
-        x: 274
-        y: 322
-        width: 10
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a8a9e45feb23b8da0800000000000000
-      internalID: -5941599487644493174
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Pants_9
-      rect:
-        serializedVersion: 2
-        x: 354
-        y: 321
-        width: 10
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: abe501ee75edbb940800000000000000
-      internalID: 5313084654651203258
       vertices: []
       indices: 
       edges: []
@@ -481,19 +371,19 @@ TextureImporter:
       name: Purple Pants_10
       rect:
         serializedVersion: 2
-        x: 434
-        y: 321
-        width: 10
-        height: 18
+        x: 0
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 77638614e2ff03650800000000000000
+      spriteID: d29606c2bca61d54ca93089829b6e8eb
       internalID: 6210744460274841207
       vertices: []
       indices: 
@@ -503,19 +393,19 @@ TextureImporter:
       name: Purple Pants_11
       rect:
         serializedVersion: 2
-        x: 512
-        y: 321
-        width: 13
-        height: 19
+        x: 80
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6f75d2cfd9ce415c0800000000000000
+      spriteID: 5e512a0083546cf408437ccc380fa9d7
       internalID: -4245508385418684426
       vertices: []
       indices: 
@@ -525,19 +415,19 @@ TextureImporter:
       name: Purple Pants_12
       rect:
         serializedVersion: 2
-        x: 592
-        y: 321
-        width: 15
-        height: 19
+        x: 160
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fd845f0d0e882c0a0800000000000000
+      spriteID: 47ac2600f539095408bdcc36d9f3d4d7
       internalID: -6862772382999426849
       vertices: []
       indices: 
@@ -547,19 +437,19 @@ TextureImporter:
       name: Purple Pants_13
       rect:
         serializedVersion: 2
-        x: 31
-        y: 258
-        width: 21
-        height: 19
+        x: 240
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 88711f611028aa810800000000000000
+      spriteID: f40584b7796db4f448861a72e307a875
       internalID: 1777375944142559112
       vertices: []
       indices: 
@@ -569,19 +459,19 @@ TextureImporter:
       name: Purple Pants_14
       rect:
         serializedVersion: 2
-        x: 114
-        y: 257
-        width: 16
-        height: 18
+        x: 320
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0144a0f3e295574e0800000000000000
+      spriteID: 394502a8968ec9f4cb9f41196e363b72
       internalID: -1984582005625830384
       vertices: []
       indices: 
@@ -591,19 +481,19 @@ TextureImporter:
       name: Purple Pants_15
       rect:
         serializedVersion: 2
-        x: 194
-        y: 257
-        width: 10
-        height: 19
+        x: 400
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f751eb500aafc9790800000000000000
+      spriteID: 8aaef03a0cb866345b62873f0a5bb77d
       internalID: -7521861712417516161
       vertices: []
       indices: 
@@ -613,19 +503,19 @@ TextureImporter:
       name: Purple Pants_16
       rect:
         serializedVersion: 2
-        x: 273
-        y: 257
-        width: 14
-        height: 20
+        x: 480
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6159024e55592e340800000000000000
+      spriteID: bef51271fd0fb684495e2b4d6c9b2f11
       internalID: 4891636341409879318
       vertices: []
       indices: 
@@ -635,64 +525,20 @@ TextureImporter:
       name: Purple Pants_17
       rect:
         serializedVersion: 2
-        x: 352
-        y: 257
-        width: 18
-        height: 20
+        x: 560
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ebd6c7b4463bb5670800000000000000
+      spriteID: b22384f3b4682bf4cb3aed8f814077b2
       internalID: 8528607562700713406
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Pants_18
-      rect:
-        serializedVersion: 2
-        x: 432
-        y: 257
-        width: 12
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 57d860114371354f0800000000000000
-      internalID: -841303192996770443
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Pants_19
-      rect:
-        serializedVersion: 2
-        x: 511
-        y: 257
-        width: 18
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ae43e4361fa1f70e0800000000000000
-      internalID: -2270066063115930390
       vertices: []
       indices: 
       edges: []
@@ -701,19 +547,19 @@ TextureImporter:
       name: Purple Pants_20
       rect:
         serializedVersion: 2
-        x: 590
-        y: 260
-        width: 19
-        height: 16
+        x: 0
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0c920c4dc0b0f7790800000000000000
+      spriteID: 798cd8c57da01b74bb6b78bd0b011f56
       internalID: -7530287902203303488
       vertices: []
       indices: 
@@ -723,19 +569,19 @@ TextureImporter:
       name: Purple Pants_21
       rect:
         serializedVersion: 2
-        x: 30
-        y: 197
-        width: 18
-        height: 19
+        x: 80
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a490da269122e9c40800000000000000
+      spriteID: 9e4ea3df2a6f1cd49bfcda80ffd64360
       internalID: 5520887685627840842
       vertices: []
       indices: 
@@ -745,19 +591,19 @@ TextureImporter:
       name: Purple Pants_22
       rect:
         serializedVersion: 2
-        x: 110
-        y: 197
-        width: 18
-        height: 19
+        x: 160
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bb00f0ee2b3f0b0c0800000000000000
+      spriteID: 5358e022d2c97c641a8d371bb244fec5
       internalID: -4561878472702623557
       vertices: []
       indices: 
@@ -767,19 +613,19 @@ TextureImporter:
       name: Purple Pants_23
       rect:
         serializedVersion: 2
-        x: 190
-        y: 197
-        width: 18
-        height: 19
+        x: 240
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5a942645137d599b0800000000000000
+      spriteID: 8ca224168eab7ab4bb1ae2b34fe2ba18
       internalID: -5073912798293898843
       vertices: []
       indices: 
@@ -789,19 +635,19 @@ TextureImporter:
       name: Purple Pants_24
       rect:
         serializedVersion: 2
-        x: 270
-        y: 196
-        width: 18
-        height: 20
+        x: 320
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5a6a71c9841431c40800000000000000
+      spriteID: ac60c8c39b407334ab0e0da559237941
       internalID: 5481796951552272037
       vertices: []
       indices: 
@@ -811,19 +657,19 @@ TextureImporter:
       name: Purple Pants_25
       rect:
         serializedVersion: 2
-        x: 29
-        y: 133
-        width: 14
-        height: 18
+        x: 400
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7ead12d1864a2a200800000000000000
+      spriteID: 0c714755c6c1e77439e880e397ca82c9
       internalID: 189894901375294183
       vertices: []
       indices: 
@@ -833,19 +679,19 @@ TextureImporter:
       name: Purple Pants_26
       rect:
         serializedVersion: 2
-        x: 109
-        y: 133
-        width: 14
-        height: 18
+        x: 480
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4da2f44839ed0d360800000000000000
+      spriteID: 34b53899972ea3743bab561e0b24045b
       internalID: 7192493330072021716
       vertices: []
       indices: 
@@ -855,64 +701,20 @@ TextureImporter:
       name: Purple Pants_27
       rect:
         serializedVersion: 2
-        x: 189
-        y: 133
-        width: 14
-        height: 18
+        x: 560
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 41cdbf1e2034817f0800000000000000
+      spriteID: 60555124503bcb44690e3570f955a250
       internalID: -641689267239920620
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Pants_28
-      rect:
-        serializedVersion: 2
-        x: 269
-        y: 133
-        width: 14
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 84760b487c0694a20800000000000000
-      internalID: 3047073032933762888
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Pants_29
-      rect:
-        serializedVersion: 2
-        x: 34
-        y: 65
-        width: 12
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d25791ee2e13bd430800000000000000
-      internalID: 3808692760598902061
       vertices: []
       indices: 
       edges: []
@@ -921,19 +723,19 @@ TextureImporter:
       name: Purple Pants_30
       rect:
         serializedVersion: 2
-        x: 114
-        y: 65
-        width: 13
-        height: 19
+        x: 0
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 46ccc533cfa5a9990800000000000000
+      spriteID: 93b7037fc45e5404b81b7d690dccc2e9
       internalID: -7378485000253158300
       vertices: []
       indices: 
@@ -943,19 +745,19 @@ TextureImporter:
       name: Purple Pants_31
       rect:
         serializedVersion: 2
-        x: 195
-        y: 65
-        width: 15
-        height: 20
+        x: 80
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fc0e5325f57746e00800000000000000
+      spriteID: fc81d5e7b32572d49b2724eda3a8874b
       internalID: 1037085065486917839
       vertices: []
       indices: 
@@ -965,19 +767,19 @@ TextureImporter:
       name: Purple Pants_32
       rect:
         serializedVersion: 2
-        x: 275
-        y: 65
-        width: 15
-        height: 20
+        x: 160
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f47cb723af7271b20800000000000000
+      spriteID: c1546371b2c00764b9e6ac1f85a7c5f8
       internalID: 3104994423637526351
       vertices: []
       indices: 
@@ -987,152 +789,20 @@ TextureImporter:
       name: Purple Pants_33
       rect:
         serializedVersion: 2
-        x: 354
-        y: 65
-        width: 12
-        height: 18
+        x: 240
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c725a196af1c8e240800000000000000
+      spriteID: 67fc4176660dd9c4a8e3d3f9c24a4b1c
       internalID: 4821316682349433468
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Pants_34
-      rect:
-        serializedVersion: 2
-        x: 434
-        y: 65
-        width: 12
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b2c1621ad5975dc70800000000000000
-      internalID: 8995229273784982571
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Pants_35
-      rect:
-        serializedVersion: 2
-        x: 34
-        y: 1
-        width: 12
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ff649b67c125010f0800000000000000
-      internalID: -1148327622775060737
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Pants_36
-      rect:
-        serializedVersion: 2
-        x: 112
-        y: 0
-        width: 12
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1cfedce1204bc1fc0800000000000000
-      internalID: -3522742887310823487
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Pants_37
-      rect:
-        serializedVersion: 2
-        x: 188
-        y: 0
-        width: 16
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cf8a46fe69edb92c0800000000000000
-      internalID: -4423697469118568196
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Pants_38
-      rect:
-        serializedVersion: 2
-        x: 268
-        y: 0
-        width: 15
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 13545716fdff75680800000000000000
-      internalID: -8766256814775515855
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Pants_39
-      rect:
-        serializedVersion: 2
-        x: 348
-        y: 0
-        width: 15
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b42d4c0a1e27206f0800000000000000
-      internalID: -719886677035396533
       vertices: []
       indices: 
       edges: []
@@ -1141,19 +811,19 @@ TextureImporter:
       name: Purple Pants_40
       rect:
         serializedVersion: 2
-        x: 426
-        y: 0
-        width: 17
-        height: 11
+        x: 0
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 46f054f6dde078de0800000000000000
+      spriteID: 70b1962c26fccdb408fb91c86ae17e35
       internalID: -1331078820647334044
       vertices: []
       indices: 
@@ -1163,19 +833,19 @@ TextureImporter:
       name: Purple Pants_41
       rect:
         serializedVersion: 2
-        x: 505
-        y: 0
-        width: 18
-        height: 12
+        x: 80
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2eb47b603e13fcb40800000000000000
+      spriteID: 02bd30c70a0bfc8409ab7f72625f48be
       internalID: 5462639724163714018
       vertices: []
       indices: 
@@ -1185,19 +855,19 @@ TextureImporter:
       name: Purple Pants_42
       rect:
         serializedVersion: 2
-        x: 589
-        y: 0
-        width: 15
-        height: 7
+        x: 160
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 026f10e4cad8120f0800000000000000
+      spriteID: c3cc0cfabc7439a429a49b9e79c95251
       internalID: -1143477059192752608
       vertices: []
       indices: 
@@ -1207,42 +877,372 @@ TextureImporter:
       name: Purple Pants_43
       rect:
         serializedVersion: 2
-        x: 670
-        y: 0
-        width: 14
-        height: 6
+        x: 240
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: aa16d65f536b8a8c0800000000000000
+      spriteID: ed2364a008f142548b0a0842123dd688
       internalID: -3987737127169465942
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Purple Pants_44
+      name: Purple Pants_50
       rect:
         serializedVersion: 2
-        x: 749
-        y: 0
-        width: 15
-        height: 7
+        x: 0
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a38ffc7a8923ba1b0800000000000000
-      internalID: -5644362076746942406
+      spriteID: 0691787b728adf046b23cc7237e9b184
+      internalID: 437531322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pants_51
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3ac77e2378b3a947b349910c6c70afd
+      internalID: 685051069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pants_52
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15f0e61e7e7878045a3f022dff35206a
+      internalID: -785265964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pants_53
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b4f1d6f35cfdd44cac392ece9b3dfa6
+      internalID: -1085873831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pants_54
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9140e6b89daa7e249bdf606f28ec4ce8
+      internalID: 1190622931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pants_55
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2608f8c44bea9d48a8534ce70a127fa
+      internalID: 877377930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pants_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 776c0b3b455dff848a2c2a2fcf11c613
+      internalID: 1720236355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pants_61
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e01ea4c9bd0fb494a8e1d88f4b3e8e85
+      internalID: -305743981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pants_62
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ece32cb42fc79da4d9c0b574e28b6a2c
+      internalID: 1627586747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pants_63
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbcd4024becc6014589c6f1c229eca8f
+      internalID: -1914634193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pants_64
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3d8b9d7b57872649a87ebe5c54b70a1
+      internalID: 1919556485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pants_65
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6dd40c533c4df74bbf42168a07543a9
+      internalID: 496487713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pants_66
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ca35c11eb4b27542bc01930c2be7216
+      internalID: -365061220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pants_67
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2fb6415c962e6d4596b6782f86aecb1
+      internalID: -7058527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pants_68
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05aa972a4de276e48bda401e176e730c
+      internalID: 1156913581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pants_69
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 555efd5717fa6ad4781eed2e66144208
+      internalID: 1523970461
       vertices: []
       indices: 
       edges: []
@@ -1251,7 +1251,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 815908c15ae7d38489fec40feb8d679c
     internalID: 0
     vertices: []
     indices: 
@@ -1271,8 +1271,6 @@ TextureImporter:
       Purple Pants_15: -7521861712417516161
       Purple Pants_16: 4891636341409879318
       Purple Pants_17: 8528607562700713406
-      Purple Pants_18: -841303192996770443
-      Purple Pants_19: -2270066063115930390
       Purple Pants_2: 1424642916790990951
       Purple Pants_20: -7530287902203303488
       Purple Pants_21: 5520887685627840842
@@ -1282,30 +1280,32 @@ TextureImporter:
       Purple Pants_25: 189894901375294183
       Purple Pants_26: 7192493330072021716
       Purple Pants_27: -641689267239920620
-      Purple Pants_28: 3047073032933762888
-      Purple Pants_29: 3808692760598902061
       Purple Pants_3: 4501065190424040127
       Purple Pants_30: -7378485000253158300
       Purple Pants_31: 1037085065486917839
       Purple Pants_32: 3104994423637526351
       Purple Pants_33: 4821316682349433468
-      Purple Pants_34: 8995229273784982571
-      Purple Pants_35: -1148327622775060737
-      Purple Pants_36: -3522742887310823487
-      Purple Pants_37: -4423697469118568196
-      Purple Pants_38: -8766256814775515855
-      Purple Pants_39: -719886677035396533
       Purple Pants_4: 4063289304947256031
       Purple Pants_40: -1331078820647334044
       Purple Pants_41: 5462639724163714018
       Purple Pants_42: -1143477059192752608
       Purple Pants_43: -3987737127169465942
-      Purple Pants_44: -5644362076746942406
-      Purple Pants_5: -6286479329404032013
-      Purple Pants_6: 6577821430780473305
-      Purple Pants_7: 6251832300952870360
-      Purple Pants_8: -5941599487644493174
-      Purple Pants_9: 5313084654651203258
+      Purple Pants_50: 437531322
+      Purple Pants_51: 685051069
+      Purple Pants_52: -785265964
+      Purple Pants_53: -1085873831
+      Purple Pants_54: 1190622931
+      Purple Pants_55: 877377930
+      Purple Pants_60: 1720236355
+      Purple Pants_61: -305743981
+      Purple Pants_62: 1627586747
+      Purple Pants_63: -1914634193
+      Purple Pants_64: 1919556485
+      Purple Pants_65: 496487713
+      Purple Pants_66: -365061220
+      Purple Pants_67: -7058527
+      Purple Pants_68: 1156913581
+      Purple Pants_69: 1523970461
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

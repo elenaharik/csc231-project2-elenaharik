@@ -46,7 +46,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -60,7 +60,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -81,10 +81,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -138,19 +138,19 @@ TextureImporter:
       name: Enemy3-Hit_0
       rect:
         serializedVersion: 2
-        x: 10
-        y: 6
-        width: 43
-        height: 55
+        x: 0
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7369b07bc6ed349d0800000000000000
+      spriteID: 3d0b6465eced3b1459c2ce483f63db15
       internalID: -2791142785530751433
       vertices: []
       indices: 
@@ -160,19 +160,19 @@ TextureImporter:
       name: Enemy3-Hit_1
       rect:
         serializedVersion: 2
-        x: 77
-        y: 8
-        width: 45
-        height: 50
+        x: 64
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a07109ca1d42f5ff0800000000000000
+      spriteID: e0485edae4f5a314f9ad866db04eea6b
       internalID: -45276988288526582
       vertices: []
       indices: 
@@ -182,19 +182,19 @@ TextureImporter:
       name: Enemy3-Hit_2
       rect:
         serializedVersion: 2
-        x: 142
-        y: 8
-        width: 45
-        height: 51
+        x: 128
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 26ff60ac0eaaa6cc0800000000000000
+      spriteID: ba1fa756f69c0af448c8e4368f578656
       internalID: -3716970660002070686
       vertices: []
       indices: 
@@ -204,19 +204,19 @@ TextureImporter:
       name: Enemy3-Hit_3
       rect:
         serializedVersion: 2
-        x: 203
-        y: 6
-        width: 43
-        height: 55
+        x: 192
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 449d9d6b094d26b70800000000000000
+      spriteID: c630937a5b917ea49806cb6bdbe04512
       internalID: 8890902332390889796
       vertices: []
       indices: 
@@ -226,7 +226,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 01032d4a5a559204db12e6047d91266d
     internalID: 0
     vertices: []
     indices: 

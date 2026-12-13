@@ -160,7 +160,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -174,7 +174,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -195,10 +195,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -252,19 +252,19 @@ TextureImporter:
       name: Mushroom-AttackWithStun_0
       rect:
         serializedVersion: 2
-        x: 339
-        y: 1
-        width: 30
-        height: 33
+        x: 0
+        y: 0
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 09513d2924356d5c0800000000000000
+      spriteID: 843dabd9b7b72bf48a59b12dd515717a
       internalID: -4191070857825413744
       vertices: []
       indices: 
@@ -274,19 +274,19 @@ TextureImporter:
       name: Mushroom-AttackWithStun_1
       rect:
         serializedVersion: 2
-        x: 653
-        y: 2
-        width: 33
-        height: 32
+        x: 80
+        y: 0
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fa8bc9ec448b65710800000000000000
+      spriteID: d43d6cd5e19e67040b4ed1503984a56d
       internalID: 1681734116533123247
       vertices: []
       indices: 
@@ -296,19 +296,19 @@ TextureImporter:
       name: Mushroom-AttackWithStun_2
       rect:
         serializedVersion: 2
-        x: 826
+        x: 160
         y: 0
-        width: 32
-        height: 43
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1f75b47dea2b62190800000000000000
+      spriteID: 1bd273491a785b44bbb9f7eac577d1e9
       internalID: -7987500425088903183
       vertices: []
       indices: 
@@ -318,19 +318,19 @@ TextureImporter:
       name: Mushroom-AttackWithStun_3
       rect:
         serializedVersion: 2
-        x: 906
-        y: 33
-        width: 11
-        height: 10
+        x: 240
+        y: 0
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6fd1af69819f52740800000000000000
+      spriteID: 75a6c6604bd90c64f845df0dbfd6ab25
       internalID: 5126777634838683126
       vertices: []
       indices: 
@@ -340,19 +340,19 @@ TextureImporter:
       name: Mushroom-AttackWithStun_4
       rect:
         serializedVersion: 2
-        x: 926
-        y: 32
-        width: 11
-        height: 10
+        x: 320
+        y: 0
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6371459e5a3115270800000000000000
+      spriteID: f0cafc8cb28beb942bcaee34e9cf494b
       internalID: 8237386796742481718
       vertices: []
       indices: 
@@ -362,19 +362,19 @@ TextureImporter:
       name: Mushroom-AttackWithStun_5
       rect:
         serializedVersion: 2
-        x: 988
-        y: 34
-        width: 11
-        height: 10
+        x: 400
+        y: 0
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0c8f070dbbaa57260800000000000000
+      spriteID: ed1f2adb972d4b84c962f1db99afbe9e
       internalID: 7094764511624755392
       vertices: []
       indices: 
@@ -384,19 +384,19 @@ TextureImporter:
       name: Mushroom-AttackWithStun_6
       rect:
         serializedVersion: 2
-        x: 1004
-        y: 32
-        width: 11
-        height: 10
+        x: 480
+        y: 0
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: cd9118c23fbe6ecc0800000000000000
+      spriteID: 43af8ed2942a7004e8cfa998c4586f82
       internalID: -3681996215672563236
       vertices: []
       indices: 
@@ -406,19 +406,19 @@ TextureImporter:
       name: Mushroom-AttackWithStun_7
       rect:
         serializedVersion: 2
-        x: 1077
-        y: 32
-        width: 11
-        height: 13
+        x: 560
+        y: 0
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5a17976bd2fdd9870800000000000000
+      spriteID: 16e5a8ab6fd311a4c8ded6df46552a11
       internalID: 8691348243322859941
       vertices: []
       indices: 
@@ -428,19 +428,19 @@ TextureImporter:
       name: Mushroom-AttackWithStun_8
       rect:
         serializedVersion: 2
-        x: 1155
-        y: 32
-        width: 16
-        height: 12
+        x: 640
+        y: 0
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 63219ea02cafe3ab0800000000000000
+      spriteID: 01bc19eeb0a34054487fa9f848dd0be3
       internalID: -5026304422785248714
       vertices: []
       indices: 
@@ -450,19 +450,19 @@ TextureImporter:
       name: Mushroom-AttackWithStun_9
       rect:
         serializedVersion: 2
-        x: 1229
-        y: 32
-        width: 11
-        height: 10
+        x: 720
+        y: 0
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 860ac87f30fcf6420800000000000000
+      spriteID: 4db89aacdd8c74f4ea929e7aaca1c0ce
       internalID: 2625544723725328488
       vertices: []
       indices: 
@@ -472,19 +472,19 @@ TextureImporter:
       name: Mushroom-AttackWithStun_10
       rect:
         serializedVersion: 2
-        x: 1243
-        y: 34
-        width: 11
-        height: 10
+        x: 800
+        y: 0
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d3dc493b332ac6850800000000000000
+      spriteID: 589caa54c9a5ebc40baa07122a85bf53
       internalID: 6371645915762314557
       vertices: []
       indices: 
@@ -494,19 +494,19 @@ TextureImporter:
       name: Mushroom-AttackWithStun_11
       rect:
         serializedVersion: 2
-        x: 1304
-        y: 33
-        width: 11
-        height: 10
+        x: 880
+        y: 0
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 719e44160e9e3dbb0800000000000000
+      spriteID: 07ee85262d4e4b248ada44526b0470f0
       internalID: -4912325618617226985
       vertices: []
       indices: 
@@ -516,19 +516,19 @@ TextureImporter:
       name: Mushroom-AttackWithStun_12
       rect:
         serializedVersion: 2
-        x: 1328
-        y: 33
-        width: 11
-        height: 10
+        x: 960
+        y: 0
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bbaeeea208468ea90800000000000000
+      spriteID: 63afd6ee41bb26748ab8de5a831cd9da
       internalID: -7284461895632885061
       vertices: []
       indices: 
@@ -538,19 +538,19 @@ TextureImporter:
       name: Mushroom-AttackWithStun_13
       rect:
         serializedVersion: 2
-        x: 1386
-        y: 33
-        width: 11
-        height: 10
+        x: 1040
+        y: 0
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9279c23aba00cc350800000000000000
+      spriteID: a42b50cb8cdbed441b0cd1ee74123617
       internalID: 6038201937574008617
       vertices: []
       indices: 
@@ -560,19 +560,19 @@ TextureImporter:
       name: Mushroom-AttackWithStun_14
       rect:
         serializedVersion: 2
-        x: 1406
-        y: 32
-        width: 11
-        height: 10
+        x: 1120
+        y: 0
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ee24585997b39bb90800000000000000
+      spriteID: f1b1a97e61fb3c6429c0fb993e70b66f
       internalID: -7225678733753629970
       vertices: []
       indices: 
@@ -582,19 +582,19 @@ TextureImporter:
       name: Mushroom-AttackWithStun_15
       rect:
         serializedVersion: 2
-        x: 1468
-        y: 34
-        width: 11
-        height: 10
+        x: 1200
+        y: 0
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 458d56470b8937350800000000000000
+      spriteID: 8b840c785d37fe44899178d65ec4d742
       internalID: 6013317811104241748
       vertices: []
       indices: 
@@ -604,19 +604,19 @@ TextureImporter:
       name: Mushroom-AttackWithStun_16
       rect:
         serializedVersion: 2
-        x: 1484
-        y: 32
-        width: 11
-        height: 10
+        x: 1280
+        y: 0
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: cdb1bfaba309df790800000000000000
+      spriteID: b4b406121dbb3394297822aec722100e
       internalID: -7494675622955115556
       vertices: []
       indices: 
@@ -626,19 +626,19 @@ TextureImporter:
       name: Mushroom-AttackWithStun_17
       rect:
         serializedVersion: 2
-        x: 1557
-        y: 32
-        width: 11
-        height: 13
+        x: 1360
+        y: 0
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3d15eb9a4ae56c390800000000000000
+      spriteID: b5f24acd15e12534c8f7f7df895f14dd
       internalID: -7798441643429965357
       vertices: []
       indices: 
@@ -648,19 +648,19 @@ TextureImporter:
       name: Mushroom-AttackWithStun_18
       rect:
         serializedVersion: 2
-        x: 1635
-        y: 32
-        width: 16
-        height: 12
+        x: 1440
+        y: 0
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a9e75a7381a1b6a70800000000000000
+      spriteID: f6008cbfac8f2f54dae6f9fd0fc20d8d
       internalID: 8821172986450378394
       vertices: []
       indices: 
@@ -670,19 +670,19 @@ TextureImporter:
       name: Mushroom-AttackWithStun_19
       rect:
         serializedVersion: 2
-        x: 1710
-        y: 32
-        width: 9
-        height: 10
+        x: 1520
+        y: 0
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 897bce7ac00dcfce0800000000000000
+      spriteID: 4a75a5d8cd46ed5489f7fe95f3781e3c
       internalID: -1369991433851979880
       vertices: []
       indices: 
@@ -692,19 +692,19 @@ TextureImporter:
       name: Mushroom-AttackWithStun_20
       rect:
         serializedVersion: 2
-        x: 1724
-        y: 34
-        width: 9
-        height: 10
+        x: 1600
+        y: 0
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7dbb27a3bf4ed3410800000000000000
+      spriteID: c2b4432387ebe31408e3d0c3c7bad65e
       internalID: 1458573622006430679
       vertices: []
       indices: 
@@ -714,19 +714,19 @@ TextureImporter:
       name: Mushroom-AttackWithStun_21
       rect:
         serializedVersion: 2
-        x: 1785
+        x: 1680
         y: 0
-        width: 32
-        height: 43
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 110de6e50be7f15d0800000000000000
+      spriteID: 8093c41d3cf863b4fadac54809cc5d0b
       internalID: -3089611523389206511
       vertices: []
       indices: 
@@ -736,19 +736,19 @@ TextureImporter:
       name: Mushroom-AttackWithStun_22
       rect:
         serializedVersion: 2
-        x: 24
+        x: 1760
         y: 0
-        width: 32
-        height: 33
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e610bfa3c9d305310800000000000000
+      spriteID: 692dc883ae9e8b74493ac25540625c05
       internalID: 1391680026071204206
       vertices: []
       indices: 
@@ -758,416 +758,20 @@ TextureImporter:
       name: Mushroom-AttackWithStun_23
       rect:
         serializedVersion: 2
-        x: 115
+        x: 1840
         y: 0
-        width: 31
-        height: 32
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: cf5aa8ab8ce88afa0800000000000000
+      spriteID: f18ac7301e5826347861de816669a8b0
       internalID: -5789220328210520580
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Mushroom-AttackWithStun_24
-      rect:
-        serializedVersion: 2
-        x: 199
-        y: 0
-        width: 36
-        height: 28
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 773ea0539dff21a50800000000000000
-      internalID: 6490531321357198199
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Mushroom-AttackWithStun_25
-      rect:
-        serializedVersion: 2
-        x: 279
-        y: 0
-        width: 36
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 85981e99e9f8ba130800000000000000
-      internalID: 3579112240225290584
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Mushroom-AttackWithStun_26
-      rect:
-        serializedVersion: 2
-        x: 404
-        y: 0
-        width: 34
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cac7d7b17b1c9b850800000000000000
-      internalID: 6393354138213514412
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Mushroom-AttackWithStun_27
-      rect:
-        serializedVersion: 2
-        x: 483
-        y: 0
-        width: 34
-        height: 20
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 81eaf0b28b7963780800000000000000
-      internalID: -8703602412594680296
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Mushroom-AttackWithStun_28
-      rect:
-        serializedVersion: 2
-        x: 562
-        y: 0
-        width: 34
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5d1d8c3cad07a25d0800000000000000
-      internalID: -3086530509719154219
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Mushroom-AttackWithStun_29
-      rect:
-        serializedVersion: 2
-        x: 744
-        y: 0
-        width: 32
-        height: 29
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4433143cbd6b512b0800000000000000
-      internalID: -5614380305457532092
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Mushroom-AttackWithStun_30
-      rect:
-        serializedVersion: 2
-        x: 909
-        y: 0
-        width: 32
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6cb32d93272e5db60800000000000000
-      internalID: 7770365712321887174
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Mushroom-AttackWithStun_31
-      rect:
-        serializedVersion: 2
-        x: 990
-        y: 0
-        width: 32
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 08b7cd1f238f39dc0800000000000000
-      internalID: -3633287576668046464
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Mushroom-AttackWithStun_32
-      rect:
-        serializedVersion: 2
-        x: 1070
-        y: 0
-        width: 32
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5145d39ead374e830800000000000000
-      internalID: 4099528944867169301
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Mushroom-AttackWithStun_33
-      rect:
-        serializedVersion: 2
-        x: 1146
-        y: 0
-        width: 32
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e319d92d6cb5475c0800000000000000
-      internalID: -4218646041444118210
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Mushroom-AttackWithStun_34
-      rect:
-        serializedVersion: 2
-        x: 1223
-        y: 0
-        width: 32
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cbd9559357c6622a0800000000000000
-      internalID: -6762598539721335364
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Mushroom-AttackWithStun_35
-      rect:
-        serializedVersion: 2
-        x: 1302
-        y: 0
-        width: 32
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e4ea56462680669e0800000000000000
-      internalID: -1628604996563653042
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Mushroom-AttackWithStun_36
-      rect:
-        serializedVersion: 2
-        x: 1382
-        y: 0
-        width: 32
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 98ff3bd328e761760800000000000000
-      internalID: 7428263733240266633
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Mushroom-AttackWithStun_37
-      rect:
-        serializedVersion: 2
-        x: 1466
-        y: 0
-        width: 32
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ed7754ad393dc02d0800000000000000
-      internalID: -3311038994048518178
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Mushroom-AttackWithStun_38
-      rect:
-        serializedVersion: 2
-        x: 1549
-        y: 0
-        width: 32
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 725eb56d2a17a9da0800000000000000
-      internalID: -5937308214539590361
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Mushroom-AttackWithStun_39
-      rect:
-        serializedVersion: 2
-        x: 1630
-        y: 0
-        width: 32
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f6300296ca72f7e50800000000000000
-      internalID: 6809204783059043183
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Mushroom-AttackWithStun_40
-      rect:
-        serializedVersion: 2
-        x: 1710
-        y: 0
-        width: 32
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 69716d6bed48f7620800000000000000
-      internalID: 2774081987568605078
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Mushroom-AttackWithStun_41
-      rect:
-        serializedVersion: 2
-        x: 1864
-        y: 0
-        width: 32
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5c12a8efb2600e840800000000000000
-      internalID: 5251203951537824197
       vertices: []
       indices: 
       edges: []
@@ -1176,7 +780,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: fe01be3dcb4e240469da0003c99d2be7
     internalID: 0
     vertices: []
     indices: 
@@ -1203,26 +807,8 @@ TextureImporter:
       Mushroom-AttackWithStun_21: -3089611523389206511
       Mushroom-AttackWithStun_22: 1391680026071204206
       Mushroom-AttackWithStun_23: -5789220328210520580
-      Mushroom-AttackWithStun_24: 6490531321357198199
-      Mushroom-AttackWithStun_25: 3579112240225290584
-      Mushroom-AttackWithStun_26: 6393354138213514412
-      Mushroom-AttackWithStun_27: -8703602412594680296
-      Mushroom-AttackWithStun_28: -3086530509719154219
-      Mushroom-AttackWithStun_29: -5614380305457532092
       Mushroom-AttackWithStun_3: 5126777634838683126
-      Mushroom-AttackWithStun_30: 7770365712321887174
-      Mushroom-AttackWithStun_31: -3633287576668046464
-      Mushroom-AttackWithStun_32: 4099528944867169301
-      Mushroom-AttackWithStun_33: -4218646041444118210
-      Mushroom-AttackWithStun_34: -6762598539721335364
-      Mushroom-AttackWithStun_35: -1628604996563653042
-      Mushroom-AttackWithStun_36: 7428263733240266633
-      Mushroom-AttackWithStun_37: -3311038994048518178
-      Mushroom-AttackWithStun_38: -5937308214539590361
-      Mushroom-AttackWithStun_39: 6809204783059043183
       Mushroom-AttackWithStun_4: 8237386796742481718
-      Mushroom-AttackWithStun_40: 2774081987568605078
-      Mushroom-AttackWithStun_41: 5251203951537824197
       Mushroom-AttackWithStun_5: 7094764511624755392
       Mushroom-AttackWithStun_6: -3681996215672563236
       Mushroom-AttackWithStun_7: 8691348243322859941

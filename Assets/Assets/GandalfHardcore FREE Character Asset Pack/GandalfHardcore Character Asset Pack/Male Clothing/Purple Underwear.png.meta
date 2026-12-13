@@ -160,7 +160,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -174,7 +174,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -195,10 +195,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -252,19 +252,19 @@ TextureImporter:
       name: Purple Underwear_0
       rect:
         serializedVersion: 2
-        x: 34
-        y: 396
-        width: 9
-        height: 7
+        x: 0
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 329868b6c268ccaf0800000000000000
+      spriteID: 98fd7f52123a6ba46a416b41a8a6635b
       internalID: -374777143637931741
       vertices: []
       indices: 
@@ -274,19 +274,19 @@ TextureImporter:
       name: Purple Underwear_1
       rect:
         serializedVersion: 2
-        x: 114
-        y: 396
-        width: 9
-        height: 7
+        x: 80
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8db68508c2547fdc0800000000000000
+      spriteID: 08b19ed1045771d408127f903324deae
       internalID: -3605336919252636712
       vertices: []
       indices: 
@@ -296,19 +296,19 @@ TextureImporter:
       name: Purple Underwear_2
       rect:
         serializedVersion: 2
-        x: 194
-        y: 396
-        width: 9
-        height: 7
+        x: 160
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a98f17b9feae939c0800000000000000
+      spriteID: 3e17d5f2f867c8441ba98de75f0c2487
       internalID: -3946865283587508070
       vertices: []
       indices: 
@@ -318,19 +318,19 @@ TextureImporter:
       name: Purple Underwear_3
       rect:
         serializedVersion: 2
-        x: 274
-        y: 396
-        width: 9
-        height: 7
+        x: 240
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 92fa00d9d8e354c00800000000000000
+      spriteID: 3f9b3bb7bd230194782a3736b82d8cac
       internalID: 884181679793549097
       vertices: []
       indices: 
@@ -340,130 +340,20 @@ TextureImporter:
       name: Purple Underwear_4
       rect:
         serializedVersion: 2
-        x: 354
-        y: 396
-        width: 9
-        height: 7
+        x: 320
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 86e9e054347c18b30800000000000000
+      spriteID: 8e832985b3f126647843ab4dc8a959e7
       internalID: 4287927411968745064
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Underwear_5
-      rect:
-        serializedVersion: 2
-        x: 34
-        y: 332
-        width: 7
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b358f6a63c4c23c90800000000000000
-      internalID: -7191469311373900485
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Underwear_6
-      rect:
-        serializedVersion: 2
-        x: 114
-        y: 332
-        width: 8
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: fb045168dc810ec50800000000000000
-      internalID: 6692376317269459135
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Underwear_7
-      rect:
-        serializedVersion: 2
-        x: 194
-        y: 333
-        width: 9
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 89ff92214f58ec9a0800000000000000
-      internalID: -6210879552774078568
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Underwear_8
-      rect:
-        serializedVersion: 2
-        x: 274
-        y: 333
-        width: 10
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8787208f3dd900a10800000000000000
-      internalID: 1873670978710698104
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Underwear_9
-      rect:
-        serializedVersion: 2
-        x: 354
-        y: 332
-        width: 10
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: dd728f012716e5590800000000000000
-      internalID: -7683596771708622883
       vertices: []
       indices: 
       edges: []
@@ -472,19 +362,19 @@ TextureImporter:
       name: Purple Underwear_10
       rect:
         serializedVersion: 2
-        x: 434
-        y: 332
-        width: 9
-        height: 7
+        x: 0
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 882d95ee17b2a5550800000000000000
+      spriteID: 084f7ae88e5e85e47b95e9f38f35248e
       internalID: 6150276009457996424
       vertices: []
       indices: 
@@ -494,19 +384,19 @@ TextureImporter:
       name: Purple Underwear_11
       rect:
         serializedVersion: 2
-        x: 513
-        y: 333
-        width: 10
-        height: 7
+        x: 80
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: febfd6f7da0156a40800000000000000
+      spriteID: 2dd6fdc097618a54ea0e509793ceda86
       internalID: 5360709268807744495
       vertices: []
       indices: 
@@ -516,19 +406,19 @@ TextureImporter:
       name: Purple Underwear_12
       rect:
         serializedVersion: 2
-        x: 594
-        y: 333
-        width: 8
-        height: 7
+        x: 160
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a2eaa2c92bcad5bf0800000000000000
+      spriteID: bd0b8e880a269a9429c665f6a1db0e00
       internalID: -333920914231349718
       vertices: []
       indices: 
@@ -538,19 +428,19 @@ TextureImporter:
       name: Purple Underwear_13
       rect:
         serializedVersion: 2
-        x: 34
-        y: 269
-        width: 10
-        height: 8
+        x: 240
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d0c5a0496ffbbba90800000000000000
+      spriteID: d074f10faa09578459ad80f37fb88fbb
       internalID: -7297027705457189875
       vertices: []
       indices: 
@@ -560,19 +450,19 @@ TextureImporter:
       name: Purple Underwear_14
       rect:
         serializedVersion: 2
-        x: 114
-        y: 268
-        width: 10
-        height: 7
+        x: 320
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1578b0a4edf3fc6b0800000000000000
+      spriteID: bf16f0aa3aacb3940a631c4604466aaf
       internalID: -5273926414670002351
       vertices: []
       indices: 
@@ -582,19 +472,19 @@ TextureImporter:
       name: Purple Underwear_15
       rect:
         serializedVersion: 2
-        x: 194
-        y: 270
-        width: 7
-        height: 6
+        x: 400
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0379365cdc81a5f80800000000000000
+      spriteID: e18f53f2538de56428a0777fa0e9b85e
       internalID: -8117148106322897104
       vertices: []
       indices: 
@@ -604,19 +494,19 @@ TextureImporter:
       name: Purple Underwear_16
       rect:
         serializedVersion: 2
-        x: 275
-        y: 271
-        width: 8
-        height: 6
+        x: 480
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b24c898e7bd29bb10800000000000000
+      spriteID: 97d28db5a7a4db54896743a2f5801609
       internalID: 1997678177620116523
       vertices: []
       indices: 
@@ -626,64 +516,20 @@ TextureImporter:
       name: Purple Underwear_17
       rect:
         serializedVersion: 2
-        x: 355
-        y: 270
-        width: 9
-        height: 7
+        x: 560
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8ed7ae75a875253a0800000000000000
+      spriteID: 852e58d4735c85943bff07c2c0308f5a
       internalID: -6678179045744935448
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Underwear_18
-      rect:
-        serializedVersion: 2
-        x: 434
-        y: 268
-        width: 9
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 80c9178968685c590800000000000000
-      internalID: -7654564079004967928
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Underwear_19
-      rect:
-        serializedVersion: 2
-        x: 513
-        y: 269
-        width: 8
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 247a961f125babe70800000000000000
-      internalID: 9131810351835883330
       vertices: []
       indices: 
       edges: []
@@ -692,19 +538,19 @@ TextureImporter:
       name: Purple Underwear_20
       rect:
         serializedVersion: 2
-        x: 593
-        y: 269
-        width: 10
-        height: 7
+        x: 0
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a78fffc63eb040180800000000000000
+      spriteID: 62f257040f4627347b8a8f63909733eb
       internalID: -9150175471495808902
       vertices: []
       indices: 
@@ -714,19 +560,19 @@ TextureImporter:
       name: Purple Underwear_21
       rect:
         serializedVersion: 2
-        x: 34
-        y: 208
-        width: 10
-        height: 8
+        x: 80
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f7753524bb95b08b0800000000000000
+      spriteID: ad9cc2e7d9a829a49b51686c9f85c83b
       internalID: -5184951885180479617
       vertices: []
       indices: 
@@ -736,19 +582,19 @@ TextureImporter:
       name: Purple Underwear_22
       rect:
         serializedVersion: 2
-        x: 114
-        y: 208
-        width: 10
-        height: 8
+        x: 160
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9e536fb104547bb10800000000000000
+      spriteID: 85a0c25f2c9844a409acecd365a08175
       internalID: 1997141101411448297
       vertices: []
       indices: 
@@ -758,19 +604,19 @@ TextureImporter:
       name: Purple Underwear_23
       rect:
         serializedVersion: 2
-        x: 194
-        y: 208
-        width: 10
-        height: 8
+        x: 240
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1eb43754250b74f50800000000000000
+      spriteID: 24167f88b33bfaf4f9f7509e9a639143
       internalID: 6865650024348601313
       vertices: []
       indices: 
@@ -780,19 +626,19 @@ TextureImporter:
       name: Purple Underwear_24
       rect:
         serializedVersion: 2
-        x: 274
-        y: 208
-        width: 10
-        height: 8
+        x: 320
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0649843571b7d6e00800000000000000
+      spriteID: 2cadadc23dab4a24e9bbd64d93149084
       internalID: 1039622429104182368
       vertices: []
       indices: 
@@ -802,19 +648,19 @@ TextureImporter:
       name: Purple Underwear_25
       rect:
         serializedVersion: 2
-        x: 32
-        y: 144
-        width: 10
-        height: 7
+        x: 400
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0b43f3452ebcb8eb0800000000000000
+      spriteID: 9aa6a227f5015e1498de6eee33f70ff3
       internalID: -4716452011803986768
       vertices: []
       indices: 
@@ -824,19 +670,19 @@ TextureImporter:
       name: Purple Underwear_26
       rect:
         serializedVersion: 2
-        x: 112
-        y: 144
-        width: 10
-        height: 7
+        x: 480
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bf2eb7bb25cfd8d40800000000000000
+      spriteID: fb142bc60fbcf7a4786ae67eb237f1d1
       internalID: 5588400144899629819
       vertices: []
       indices: 
@@ -846,64 +692,20 @@ TextureImporter:
       name: Purple Underwear_27
       rect:
         serializedVersion: 2
-        x: 192
-        y: 144
-        width: 10
-        height: 7
+        x: 560
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f4bfff096256dfc00800000000000000
+      spriteID: ffe67804d99699243827d446d901bf01
       internalID: 936015513878788943
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Underwear_28
-      rect:
-        serializedVersion: 2
-        x: 272
-        y: 144
-        width: 10
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ff501165a0c5f6d00800000000000000
-      internalID: 968093644371330559
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Underwear_29
-      rect:
-        serializedVersion: 2
-        x: 34
-        y: 76
-        width: 9
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 807a17fab49cb6c80800000000000000
-      internalID: -8328341758988409080
       vertices: []
       indices: 
       edges: []
@@ -912,19 +714,19 @@ TextureImporter:
       name: Purple Underwear_30
       rect:
         serializedVersion: 2
-        x: 114
-        y: 76
-        width: 10
-        height: 7
+        x: 0
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 76acb9b087ba4f320800000000000000
+      spriteID: 0f8f35f54af79f7489fcb263c05eaca6
       internalID: 2590884217724062311
       vertices: []
       indices: 
@@ -934,19 +736,19 @@ TextureImporter:
       name: Purple Underwear_31
       rect:
         serializedVersion: 2
-        x: 198
-        y: 77
-        width: 10
-        height: 7
+        x: 80
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3d883838d93e8b270800000000000000
+      spriteID: c54ed2cf46988c94eaf177f1e7aee1a6
       internalID: 8266607381694351571
       vertices: []
       indices: 
@@ -956,19 +758,19 @@ TextureImporter:
       name: Purple Underwear_32
       rect:
         serializedVersion: 2
-        x: 277
-        y: 77
-        width: 11
-        height: 7
+        x: 160
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 60f316e7fdf7666f0800000000000000
+      spriteID: c9c94199d965d314fa79ce0f6ad10592
       internalID: -691724894880055546
       vertices: []
       indices: 
@@ -978,152 +780,20 @@ TextureImporter:
       name: Purple Underwear_33
       rect:
         serializedVersion: 2
-        x: 354
-        y: 76
-        width: 10
-        height: 7
+        x: 240
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b3a3982d389dd7b00800000000000000
+      spriteID: 46a182d080d46a14c947726efb86d4e4
       internalID: 828057066702191163
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Underwear_34
-      rect:
-        serializedVersion: 2
-        x: 434
-        y: 76
-        width: 10
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: becfb7d61c7f86bc0800000000000000
-      internalID: -3789506676294681365
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Underwear_35
-      rect:
-        serializedVersion: 2
-        x: 34
-        y: 12
-        width: 9
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6c84f3478557ea360800000000000000
-      internalID: 7182807478470396102
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Underwear_36
-      rect:
-        serializedVersion: 2
-        x: 112
-        y: 10
-        width: 9
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c81eca316c7f32a40800000000000000
-      internalID: 5342386013097222540
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Underwear_37
-      rect:
-        serializedVersion: 2
-        x: 188
-        y: 5
-        width: 9
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c7c2fa3e9b5223020800000000000000
-      internalID: 2319958238368312444
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Underwear_38
-      rect:
-        serializedVersion: 2
-        x: 348
-        y: 5
-        width: 8
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6d46e490c31cf1120800000000000000
-      internalID: 2386838791127983318
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Purple Underwear_39
-      rect:
-        serializedVersion: 2
-        x: 426
-        y: 4
-        width: 9
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: abed4f406d1927230800000000000000
-      internalID: 3635128197633597114
       vertices: []
       indices: 
       edges: []
@@ -1132,19 +802,19 @@ TextureImporter:
       name: Purple Underwear_40
       rect:
         serializedVersion: 2
-        x: 505
-        y: 0
-        width: 250
-        height: 12
+        x: 0
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1a1d20b7b3c9a6650800000000000000
+      spriteID: 3dae412e807c0604185bd8010817a6bc
       internalID: 6226961214073917857
       vertices: []
       indices: 
@@ -1154,20 +824,416 @@ TextureImporter:
       name: Purple Underwear_41
       rect:
         serializedVersion: 2
-        x: 268
-        y: 4
-        width: 8
-        height: 7
+        x: 80
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d5e8783a496cc4860800000000000000
+      spriteID: 3f4d844611ef8fd41b9804c9b0ecacc5
       internalID: 7515600219875544669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Underwear_42
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 128
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fc19f15805b58245a73ba8da86e38fb
+      internalID: 1316455673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Underwear_43
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 128
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7847de4068dc74747b5dd31c1b5a878d
+      internalID: -590696185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Underwear_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbbba86f4d2cb6747b472ee6d1d7ad45
+      internalID: -184133157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Underwear_51
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e107bf336b3c534787415962e22d8ba
+      internalID: 1175205255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Underwear_52
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b785c88aad6acf541820814358f9b471
+      internalID: -42543067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Underwear_53
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 657bcbe50339afb4a811b9e715c53688
+      internalID: 1807316797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Underwear_54
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d696de3102b0a149808faddd922a254
+      internalID: 225486553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Underwear_55
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 874d09ab7ee961b4c804e849b90b3e99
+      internalID: -939259160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Underwear_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ed6ebb393132544b8698cbac9514d1d
+      internalID: -1446042047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Underwear_61
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 875d8f28960526b48b85f85ab9e76c35
+      internalID: -1447292198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Underwear_62
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2af8c807cc86f6943bebd35b1e90ed5b
+      internalID: 641029896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Underwear_63
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e365910e2fa6afe4fb4168ca1de86cb2
+      internalID: 964130926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Underwear_64
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ce8bd301f72a2544a3d4b47e14973a5
+      internalID: 1334834449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Underwear_65
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9153765c4af738748b540ad5627d2b50
+      internalID: 816463479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Underwear_66
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcd6d6a2f5176ac4385ad0eadfe7f62c
+      internalID: 2137234404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Underwear_67
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2fce596e94060b488dae070475db12f
+      internalID: -156905388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Underwear_68
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae7d5f57cfbb7d1439bf782b0f1fc630
+      internalID: 574497377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Underwear_69
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6898951d9d8ba2c4dbd47be328db5db5
+      internalID: 1331552668
       vertices: []
       indices: 
       edges: []
@@ -1176,7 +1242,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 338efabac166e174393da621280e9555
     internalID: 0
     vertices: []
     indices: 
@@ -1196,8 +1262,6 @@ TextureImporter:
       Purple Underwear_15: -8117148106322897104
       Purple Underwear_16: 1997678177620116523
       Purple Underwear_17: -6678179045744935448
-      Purple Underwear_18: -7654564079004967928
-      Purple Underwear_19: 9131810351835883330
       Purple Underwear_2: -3946865283587508070
       Purple Underwear_20: -9150175471495808902
       Purple Underwear_21: -5184951885180479617
@@ -1207,27 +1271,32 @@ TextureImporter:
       Purple Underwear_25: -4716452011803986768
       Purple Underwear_26: 5588400144899629819
       Purple Underwear_27: 936015513878788943
-      Purple Underwear_28: 968093644371330559
-      Purple Underwear_29: -8328341758988409080
       Purple Underwear_3: 884181679793549097
       Purple Underwear_30: 2590884217724062311
       Purple Underwear_31: 8266607381694351571
       Purple Underwear_32: -691724894880055546
       Purple Underwear_33: 828057066702191163
-      Purple Underwear_34: -3789506676294681365
-      Purple Underwear_35: 7182807478470396102
-      Purple Underwear_36: 5342386013097222540
-      Purple Underwear_37: 2319958238368312444
-      Purple Underwear_38: 2386838791127983318
-      Purple Underwear_39: 3635128197633597114
       Purple Underwear_4: 4287927411968745064
       Purple Underwear_40: 6226961214073917857
       Purple Underwear_41: 7515600219875544669
-      Purple Underwear_5: -7191469311373900485
-      Purple Underwear_6: 6692376317269459135
-      Purple Underwear_7: -6210879552774078568
-      Purple Underwear_8: 1873670978710698104
-      Purple Underwear_9: -7683596771708622883
+      Purple Underwear_42: 1316455673
+      Purple Underwear_43: -590696185
+      Purple Underwear_50: -184133157
+      Purple Underwear_51: 1175205255
+      Purple Underwear_52: -42543067
+      Purple Underwear_53: 1807316797
+      Purple Underwear_54: 225486553
+      Purple Underwear_55: -939259160
+      Purple Underwear_60: -1446042047
+      Purple Underwear_61: -1447292198
+      Purple Underwear_62: 641029896
+      Purple Underwear_63: 964130926
+      Purple Underwear_64: 1334834449
+      Purple Underwear_65: 816463479
+      Purple Underwear_66: 2137234404
+      Purple Underwear_67: -156905388
+      Purple Underwear_68: 574497377
+      Purple Underwear_69: 1331552668
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

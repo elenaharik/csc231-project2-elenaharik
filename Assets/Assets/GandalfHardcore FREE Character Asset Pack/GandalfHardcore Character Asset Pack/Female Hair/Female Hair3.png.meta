@@ -178,7 +178,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -192,7 +192,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -213,10 +213,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -270,19 +270,19 @@ TextureImporter:
       name: Female Hair3_0
       rect:
         serializedVersion: 2
-        x: 34
-        y: 408
-        width: 15
-        height: 21
+        x: 0
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2a08783e5eb09dec0800000000000000
+      spriteID: e8ccf55a42a14ca49ab2b4caf26eccff
       internalID: -3541786549957459806
       vertices: []
       indices: 
@@ -292,19 +292,19 @@ TextureImporter:
       name: Female Hair3_1
       rect:
         serializedVersion: 2
-        x: 114
-        y: 408
-        width: 15
-        height: 21
+        x: 80
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 20fe691fd98539ab0800000000000000
+      spriteID: 0bcea22e7c4b64c49b78cce25eb62641
       internalID: -5002557325692178686
       vertices: []
       indices: 
@@ -314,19 +314,19 @@ TextureImporter:
       name: Female Hair3_2
       rect:
         serializedVersion: 2
-        x: 194
-        y: 409
-        width: 15
-        height: 21
+        x: 160
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3384a917139a3fda0800000000000000
+      spriteID: 03c31c48bca365c428b9196897b91f97
       internalID: -5912195855982901197
       vertices: []
       indices: 
@@ -336,19 +336,19 @@ TextureImporter:
       name: Female Hair3_3
       rect:
         serializedVersion: 2
-        x: 274
-        y: 409
-        width: 15
-        height: 21
+        x: 240
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b36b9913db148a4c0800000000000000
+      spriteID: 23b9e1ca37b1f1b4c90fc75d0fb15e83
       internalID: -4276095565351504325
       vertices: []
       indices: 
@@ -358,130 +358,20 @@ TextureImporter:
       name: Female Hair3_4
       rect:
         serializedVersion: 2
-        x: 354
-        y: 409
-        width: 15
-        height: 21
+        x: 320
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a60cfa364553c91b0800000000000000
+      spriteID: 6467e2b0b7e38ae4a8620a32c79472f2
       internalID: -5648581196063457174
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Female Hair3_5
-      rect:
-        serializedVersion: 2
-        x: 34
-        y: 343
-        width: 15
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 44a16a0b010123250800000000000000
-      internalID: 5922814123814820420
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Female Hair3_6
-      rect:
-        serializedVersion: 2
-        x: 114
-        y: 343
-        width: 15
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cded9fc5420ee0520800000000000000
-      internalID: 2670318075860606684
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Female Hair3_7
-      rect:
-        serializedVersion: 2
-        x: 194
-        y: 345
-        width: 15
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 667979a6b2182cc40800000000000000
-      internalID: 5531125315836286822
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Female Hair3_8
-      rect:
-        serializedVersion: 2
-        x: 274
-        y: 345
-        width: 15
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 147309de73b7d2740800000000000000
-      internalID: 5128891030783932225
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Female Hair3_9
-      rect:
-        serializedVersion: 2
-        x: 354
-        y: 344
-        width: 15
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: abe597c6298ce6720800000000000000
-      internalID: 2841428946128035514
       vertices: []
       indices: 
       edges: []
@@ -490,19 +380,19 @@ TextureImporter:
       name: Female Hair3_10
       rect:
         serializedVersion: 2
-        x: 434
-        y: 344
-        width: 15
-        height: 21
+        x: 0
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 88e539c0c6e2d5cf0800000000000000
+      spriteID: 740470f4dc08f6849be3da1be6308890
       internalID: -262002161715290488
       vertices: []
       indices: 
@@ -512,19 +402,19 @@ TextureImporter:
       name: Female Hair3_11
       rect:
         serializedVersion: 2
-        x: 514
-        y: 345
-        width: 15
-        height: 21
+        x: 80
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7e55639a27c9719c0800000000000000
+      spriteID: 11db86dacbeb2114b89bcbe2effbcc7f
       internalID: -3956521731342576153
       vertices: []
       indices: 
@@ -534,19 +424,19 @@ TextureImporter:
       name: Female Hair3_12
       rect:
         serializedVersion: 2
-        x: 594
-        y: 345
-        width: 15
-        height: 21
+        x: 160
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c6f44471f1641edd0800000000000000
+      spriteID: 3b0506414ba42d4489a8e7a0d49bfaf5
       internalID: -2458606822219296916
       vertices: []
       indices: 
@@ -556,19 +446,19 @@ TextureImporter:
       name: Female Hair3_13
       rect:
         serializedVersion: 2
-        x: 33
-        y: 279
-        width: 16
-        height: 23
+        x: 240
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8fd5a21e59d79b710800000000000000
+      spriteID: a99e7dacc6e51514dbcc936c5c63d38a
       internalID: 1709535616245063160
       vertices: []
       indices: 
@@ -578,19 +468,19 @@ TextureImporter:
       name: Female Hair3_14
       rect:
         serializedVersion: 2
-        x: 113
-        y: 279
-        width: 16
-        height: 22
+        x: 320
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c641303a61ac32b20800000000000000
+      spriteID: e7df1b5c30c3ffc47a99f745e02dc3ee
       internalID: 3108550366388753516
       vertices: []
       indices: 
@@ -600,19 +490,19 @@ TextureImporter:
       name: Female Hair3_15
       rect:
         serializedVersion: 2
-        x: 193
-        y: 279
-        width: 16
-        height: 23
+        x: 400
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: cd28e3273fee00a70800000000000000
+      spriteID: f24ace3e68df93248b12d72b1c52139c
       internalID: 8791289201988371164
       vertices: []
       indices: 
@@ -622,19 +512,19 @@ TextureImporter:
       name: Female Hair3_16
       rect:
         serializedVersion: 2
-        x: 273
-        y: 280
-        width: 16
-        height: 22
+        x: 480
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a36ffa47d70aa36e0800000000000000
+      spriteID: a933b38d6b85b454b92e21041fb9f7fe
       internalID: -1856995435647863238
       vertices: []
       indices: 
@@ -644,64 +534,20 @@ TextureImporter:
       name: Female Hair3_17
       rect:
         serializedVersion: 2
-        x: 353
-        y: 279
-        width: 17
-        height: 23
+        x: 560
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 20677009e0984c8b0800000000000000
+      spriteID: dc228220a03864941b6c43ec90a16228
       internalID: -5132826979656567294
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Female Hair3_18
-      rect:
-        serializedVersion: 2
-        x: 433
-        y: 278
-        width: 17
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 048d87c602a5f95c0800000000000000
-      internalID: -4206544431635441600
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Female Hair3_19
-      rect:
-        serializedVersion: 2
-        x: 513
-        y: 279
-        width: 16
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6cb14cb552c73d360800000000000000
-      internalID: 7193229529736027078
       vertices: []
       indices: 
       edges: []
@@ -710,19 +556,19 @@ TextureImporter:
       name: Female Hair3_20
       rect:
         serializedVersion: 2
-        x: 593
-        y: 279
-        width: 15
-        height: 23
+        x: 0
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ee0385374c72cd790800000000000000
+      spriteID: 3a776bd8ceee0934a8c1cec47d450131
       internalID: -7504079154403856146
       vertices: []
       indices: 
@@ -732,19 +578,19 @@ TextureImporter:
       name: Female Hair3_21
       rect:
         serializedVersion: 2
-        x: 32
-        y: 220
-        width: 15
-        height: 21
+        x: 80
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a3d4dc5e73c232600800000000000000
+      spriteID: 0c2537de93e2c8c4084507091d1459cb
       internalID: 442245807002701114
       vertices: []
       indices: 
@@ -754,19 +600,19 @@ TextureImporter:
       name: Female Hair3_22
       rect:
         serializedVersion: 2
-        x: 112
-        y: 220
-        width: 15
-        height: 21
+        x: 160
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f1114aa530e2c09c0800000000000000
+      spriteID: e9d86e5f991861b4bada4330f9a5644b
       internalID: -3959739380425027297
       vertices: []
       indices: 
@@ -776,19 +622,19 @@ TextureImporter:
       name: Female Hair3_23
       rect:
         serializedVersion: 2
-        x: 192
-        y: 220
-        width: 15
-        height: 21
+        x: 240
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 66b57f7711ea4cbf0800000000000000
+      spriteID: fdf96907af8e23f47abe924310fb31a1
       internalID: -304927484703974554
       vertices: []
       indices: 
@@ -798,19 +644,19 @@ TextureImporter:
       name: Female Hair3_24
       rect:
         serializedVersion: 2
-        x: 272
-        y: 220
-        width: 15
-        height: 21
+        x: 320
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: aebe5809ad5e216a0800000000000000
+      spriteID: 9f998c03512109746870ffccd8aeb9c4
       internalID: -6479864186942395414
       vertices: []
       indices: 
@@ -820,19 +666,19 @@ TextureImporter:
       name: Female Hair3_25
       rect:
         serializedVersion: 2
-        x: 32
-        y: 160
-        width: 18
-        height: 25
+        x: 400
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 80c84299719aff060800000000000000
+      spriteID: 43add29b04d7c764b9682dc5b38796cd
       internalID: 6989491065520950280
       vertices: []
       indices: 
@@ -842,19 +688,19 @@ TextureImporter:
       name: Female Hair3_26
       rect:
         serializedVersion: 2
-        x: 112
-        y: 160
-        width: 17
-        height: 24
+        x: 480
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a0f38279e3186aa20800000000000000
+      spriteID: 60f3f33833c73144aa8c642b533911b1
       internalID: 3073285901550894858
       vertices: []
       indices: 
@@ -864,64 +710,20 @@ TextureImporter:
       name: Female Hair3_27
       rect:
         serializedVersion: 2
-        x: 192
-        y: 160
-        width: 17
-        height: 25
+        x: 560
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3bd41a1e712ee5ea0800000000000000
+      spriteID: 39fb1c7322a974549a434a21ab7584de
       internalID: -5882015471101719117
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Female Hair3_28
-      rect:
-        serializedVersion: 2
-        x: 272
-        y: 160
-        width: 18
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bb5772d085bfa5e10800000000000000
-      internalID: 2187336924638180795
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Female Hair3_29
-      rect:
-        serializedVersion: 2
-        x: 34
-        y: 88
-        width: 15
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a050a5a67fcf743f0800000000000000
-      internalID: -916485859575200502
       vertices: []
       indices: 
       edges: []
@@ -930,19 +732,19 @@ TextureImporter:
       name: Female Hair3_30
       rect:
         serializedVersion: 2
-        x: 116
-        y: 94
-        width: 14
-        height: 15
+        x: 0
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 96134d2ff183f3840800000000000000
+      spriteID: f022c1e1c066c0d4d827fb5ffb34f92b
       internalID: 5205941404132716905
       vertices: []
       indices: 
@@ -952,19 +754,19 @@ TextureImporter:
       name: Female Hair3_31
       rect:
         serializedVersion: 2
-        x: 200
-        y: 95
-        width: 14
-        height: 15
+        x: 80
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 773b302accb699560800000000000000
+      spriteID: b8005a7f8977d724da9e712389896155
       internalID: 7321001195903103863
       vertices: []
       indices: 
@@ -974,19 +776,19 @@ TextureImporter:
       name: Female Hair3_32
       rect:
         serializedVersion: 2
-        x: 208
-        y: 85
-        width: 7
-        height: 11
+        x: 160
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 44dea5ea693ea2d30800000000000000
+      spriteID: de162227930abb242b9f853e69ef3538
       internalID: 4407585421645245764
       vertices: []
       indices: 
@@ -996,152 +798,20 @@ TextureImporter:
       name: Female Hair3_33
       rect:
         serializedVersion: 2
-        x: 280
-        y: 95
-        width: 15
-        height: 15
+        x: 240
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: cfd3a967ed4f43fd0800000000000000
+      spriteID: b49afee011feb1641aba6e8284c30e4a
       internalID: -2362994668152930820
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Female Hair3_34
-      rect:
-        serializedVersion: 2
-        x: 288
-        y: 84
-        width: 7
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c96dc9deaa38614d0800000000000000
-      internalID: -3164196918027037028
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Female Hair3_35
-      rect:
-        serializedVersion: 2
-        x: 352
-        y: 83
-        width: 19
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ee1c0b18bdfdb88d0800000000000000
-      internalID: -2842932605887659538
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Female Hair3_36
-      rect:
-        serializedVersion: 2
-        x: 432
-        y: 82
-        width: 18
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: efcb3f5f78e1b3be0800000000000000
-      internalID: -1496568881874748162
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Female Hair3_37
-      rect:
-        serializedVersion: 2
-        x: 124
-        y: 84
-        width: 7
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7a226bcb57a610f60800000000000000
-      internalID: 7998791467096482471
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Female Hair3_38
-      rect:
-        serializedVersion: 2
-        x: 34
-        y: 24
-        width: 15
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 771cb049de6d3a500800000000000000
-      internalID: 406404707272868215
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Female Hair3_39
-      rect:
-        serializedVersion: 2
-        x: 113
-        y: 20
-        width: 16
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 041dd6f2ac677dbc0800000000000000
-      internalID: -3758404753266192064
       vertices: []
       indices: 
       edges: []
@@ -1150,19 +820,19 @@ TextureImporter:
       name: Female Hair3_40
       rect:
         serializedVersion: 2
-        x: 189
-        y: 13
-        width: 20
-        height: 24
+        x: 0
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e53d0fb6cd5013b00800000000000000
+      spriteID: 4df24b1f9dbd605498a949f03a750e99
       internalID: 806432252537918302
       vertices: []
       indices: 
@@ -1172,19 +842,19 @@ TextureImporter:
       name: Female Hair3_41
       rect:
         serializedVersion: 2
-        x: 268
-        y: 10
-        width: 18
-        height: 26
+        x: 80
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 863cdc08c4e5bce90800000000000000
+      spriteID: 9da89feaa212a3f41b38a08e2d104d0b
       internalID: -7004401112773180568
       vertices: []
       indices: 
@@ -1194,19 +864,19 @@ TextureImporter:
       name: Female Hair3_42
       rect:
         serializedVersion: 2
-        x: 349
-        y: 11
-        width: 16
-        height: 26
+        x: 160
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1efa87ff701b16f40800000000000000
+      spriteID: c8ade76b7b7e4c64f9bffcd20995a01d
       internalID: 5720047649646227425
       vertices: []
       indices: 
@@ -1216,108 +886,372 @@ TextureImporter:
       name: Female Hair3_43
       rect:
         serializedVersion: 2
-        x: 426
-        y: 10
-        width: 19
-        height: 26
+        x: 240
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ee18de63619e3dd80800000000000000
+      spriteID: d4839ef3609e6ef488c93ee7d098b8bf
       internalID: -8226975812655676946
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Female Hair3_44
+      name: Female Hair3_50
       rect:
         serializedVersion: 2
-        x: 503
-        y: 10
-        width: 21
-        height: 26
+        x: 0
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ab741c396bae8c850800000000000000
-      internalID: 6397621340563654586
+      spriteID: 148e8fe6cf7766749b287288fa754fb7
+      internalID: -476027173
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Female Hair3_45
+      name: Female Hair3_51
       rect:
         serializedVersion: 2
-        x: 563
-        y: 0
-        width: 21
-        height: 25
+        x: 80
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b3326cf77bc410d50800000000000000
-      internalID: 6701722071510426427
+      spriteID: cbd81e425acb6524fbed3fbbfc19a3e3
+      internalID: 1354149869
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Female Hair3_46
+      name: Female Hair3_52
       rect:
         serializedVersion: 2
-        x: 643
-        y: 0
-        width: 21
-        height: 12
+        x: 160
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1641c861bcd94a4f0800000000000000
-      internalID: -818355736692386719
+      spriteID: 3732286205333204da298523314b29c7
+      internalID: 1083328749
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Female Hair3_47
+      name: Female Hair3_53
       rect:
         serializedVersion: 2
-        x: 723
-        y: 0
-        width: 21
-        height: 13
+        x: 240
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 366a75b50e5837990800000000000000
-      internalID: -7389415364933212573
+      spriteID: 2b0ca2e6c283d8c4aa5f1846ce2df4fb
+      internalID: -1603337576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair3_54
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71cb430d360142d4196406815aab6866
+      internalID: 1541192512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair3_55
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21b4aad84e5b19a47847733ea4356b94
+      internalID: 1605330103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair3_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68867c2882f60654d81ea8decd73da56
+      internalID: -755722085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair3_61
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12569a5e8fcfeb34da3bda517831679d
+      internalID: -1455988661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair3_62
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edc16c2ae433e2e438072a9b364cdf33
+      internalID: 1244914444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair3_63
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1966e57f8ad38df49806cc6ac9bd39a9
+      internalID: 1324607236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair3_64
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf86220c766c06a4194f7b59c99024d4
+      internalID: -2098762182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair3_65
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03db9334a84b1174083f326d8890da28
+      internalID: -1395765502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair3_66
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 966e82d4648495441844a5b842d73ea0
+      internalID: 1879536858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair3_67
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07fe49531fc7c5d48a8cf6f63eebfbf6
+      internalID: -5088702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair3_68
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb97a88c1f95f744e8ca30328c28d273
+      internalID: 1421241484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair3_69
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2814172f881305d43893ce711e48476b
+      internalID: 1048707380
       vertices: []
       indices: 
       edges: []
@@ -1326,7 +1260,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: c69fcb88752027142a20bc41244d70ef
     internalID: 0
     vertices: []
     indices: 
@@ -1346,8 +1280,6 @@ TextureImporter:
       Female Hair3_15: 8791289201988371164
       Female Hair3_16: -1856995435647863238
       Female Hair3_17: -5132826979656567294
-      Female Hair3_18: -4206544431635441600
-      Female Hair3_19: 7193229529736027078
       Female Hair3_2: -5912195855982901197
       Female Hair3_20: -7504079154403856146
       Female Hair3_21: 442245807002701114
@@ -1357,33 +1289,32 @@ TextureImporter:
       Female Hair3_25: 6989491065520950280
       Female Hair3_26: 3073285901550894858
       Female Hair3_27: -5882015471101719117
-      Female Hair3_28: 2187336924638180795
-      Female Hair3_29: -916485859575200502
       Female Hair3_3: -4276095565351504325
       Female Hair3_30: 5205941404132716905
       Female Hair3_31: 7321001195903103863
       Female Hair3_32: 4407585421645245764
       Female Hair3_33: -2362994668152930820
-      Female Hair3_34: -3164196918027037028
-      Female Hair3_35: -2842932605887659538
-      Female Hair3_36: -1496568881874748162
-      Female Hair3_37: 7998791467096482471
-      Female Hair3_38: 406404707272868215
-      Female Hair3_39: -3758404753266192064
       Female Hair3_4: -5648581196063457174
       Female Hair3_40: 806432252537918302
       Female Hair3_41: -7004401112773180568
       Female Hair3_42: 5720047649646227425
       Female Hair3_43: -8226975812655676946
-      Female Hair3_44: 6397621340563654586
-      Female Hair3_45: 6701722071510426427
-      Female Hair3_46: -818355736692386719
-      Female Hair3_47: -7389415364933212573
-      Female Hair3_5: 5922814123814820420
-      Female Hair3_6: 2670318075860606684
-      Female Hair3_7: 5531125315836286822
-      Female Hair3_8: 5128891030783932225
-      Female Hair3_9: 2841428946128035514
+      Female Hair3_50: -476027173
+      Female Hair3_51: 1354149869
+      Female Hair3_52: 1083328749
+      Female Hair3_53: -1603337576
+      Female Hair3_54: 1541192512
+      Female Hair3_55: 1605330103
+      Female Hair3_60: -755722085
+      Female Hair3_61: -1455988661
+      Female Hair3_62: 1244914444
+      Female Hair3_63: 1324607236
+      Female Hair3_64: -2098762182
+      Female Hair3_65: -1395765502
+      Female Hair3_66: 1879536858
+      Female Hair3_67: -5088702
+      Female Hair3_68: 1421241484
+      Female Hair3_69: 1048707380
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

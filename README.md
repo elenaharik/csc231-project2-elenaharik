@@ -37,11 +37,19 @@ Engine: Unity 6 (6000.3), 2D URP
 
 Art
 
-GandalfHardcore FREE Pixel Art Sidescroller Asset Pack 32x32 Overworld, including the FREE Character Asset Pack and FREE HP Bar: Elizabeth's character layers, forest tiles, trees, decorations, campfire, portal, background layers and health bar. https://gandalfhardcore.itch.io/free-pixel-art-sidescroller-asset-pack-32x32-overworld | License: free for commercial and non-commercial games, can be modified, no reselling or redistributing.
+GandalfHardcore FREE Pixel Art Sidescroller Asset Pack 32x32 Overworld, including the FREE Character Asset Pack and FREE HP Bar: Elizabeth's character layers, forest tiles, trees, decorations, campfire, portal, background layers and health bar. Level 2 uses the autumn trees, ground and background from the same pack, and some of its other trees and grass recolored for autumn. The winter grass is also recolored, and the long ground pieces and the house are put together from its tiles. https://gandalfhardcore.itch.io/free-pixel-art-sidescroller-asset-pack-32x32-overworld | License: free for commercial and non-commercial games, can be modified, no reselling or redistributing.
 
-MonoPixelArt Forest Monsters (free version): the mushroom enemy. https://monopixelart.itch.io/forest-monsters-pixel-art | License: free for any project, commercial or not, no reselling or redistributing.
+MonoPixelArt Forest Monsters (free version): the mushroom enemy, and the purple poison mushroom in level 2 (recolored). https://monopixelart.itch.io/forest-monsters-pixel-art | License: free for any project, commercial or not, no reselling or redistributing.
 
-MonoPixelArt Flying Forest Monsters (free version): the flying monster enemy. https://monopixelart.itch.io/flying-enemies | License: free for any project, commercial or not, no reselling or redistributing.
+MonoPixelArt Flying Forest Monsters (free version): the flying monster enemy, and the bomb flyer in level 2 (recolored). https://monopixelart.itch.io/flying-enemies | License: free for any project, commercial or not, no reselling or redistributing.
+
+Wooden UI (buttons, panels, icons, sliders, vine): made with code by Claude for this game. The herb and face icons are cut from the art above.
+
+Fonts
+
+Jacquard 12 (titles), by The Soft Type Project Authors. https://fonts.google.com/specimen/Jacquard+12 | License: SIL Open Font License 1.1
+
+Jersey 10 (all other text), by The Soft Type Project Authors. https://fonts.google.com/specimen/Jersey+10 | License: SIL Open Font License 1.1
 
 Sound and music
 

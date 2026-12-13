@@ -112,6 +112,13 @@ public class Herb : MonoBehaviour
         collected = true;
         AudioManager.Play(Sound.Collect);
 
+        // herbs cure poison
+        PlayerPoison poison = other.GetComponent<PlayerPoison>();
+        if (poison != null)
+        {
+            poison.Cure();
+        }
+
         if (GameManager.instance == null)
         {
             Debug.LogError("No GameManager in the scene! Add the GameManager script to the GameManager object.");

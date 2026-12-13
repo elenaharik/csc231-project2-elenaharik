@@ -169,7 +169,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -183,7 +183,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -204,10 +204,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -261,19 +261,19 @@ TextureImporter:
       name: Blue Shirt v2_0
       rect:
         serializedVersion: 2
-        x: 33
-        y: 399
-        width: 15
-        height: 17
+        x: 0
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e1f30c7e9ec16b430800000000000000
+      spriteID: c45d70db98f66fc43a1ad80aa70a2426
       internalID: 3798255126674685726
       vertices: []
       indices: 
@@ -283,19 +283,19 @@ TextureImporter:
       name: Blue Shirt v2_1
       rect:
         serializedVersion: 2
-        x: 113
-        y: 399
-        width: 15
-        height: 17
+        x: 80
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 93c97ef9ec3f6b380800000000000000
+      spriteID: 9906d7d72e1f7e54f8f7e26c584c2f74
       internalID: -8955702740208083911
       vertices: []
       indices: 
@@ -305,19 +305,19 @@ TextureImporter:
       name: Blue Shirt v2_2
       rect:
         serializedVersion: 2
-        x: 193
-        y: 400
-        width: 15
-        height: 17
+        x: 160
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e36298fcf90034580800000000000000
+      spriteID: d17815551ac851246bfe1564716af9e9
       internalID: -8844224556843850178
       vertices: []
       indices: 
@@ -327,19 +327,19 @@ TextureImporter:
       name: Blue Shirt v2_3
       rect:
         serializedVersion: 2
-        x: 273
-        y: 400
-        width: 15
-        height: 17
+        x: 240
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 93cd4f61bdedf49b0800000000000000
+      spriteID: c40f78dc55c191c4eb16d903fbce490e
       internalID: -5093607620968391623
       vertices: []
       indices: 
@@ -349,130 +349,20 @@ TextureImporter:
       name: Blue Shirt v2_4
       rect:
         serializedVersion: 2
-        x: 353
-        y: 400
-        width: 15
-        height: 17
+        x: 320
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9127256367681f1c0800000000000000
+      spriteID: 03cd48d46bca60c4eac4063c4b753e88
       internalID: -4471645112726556135
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Blue Shirt v2_5
-      rect:
-        serializedVersion: 2
-        x: 33
-        y: 335
-        width: 14
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6708cd6bf0d394960800000000000000
-      internalID: 7586662184984019062
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Blue Shirt v2_6
-      rect:
-        serializedVersion: 2
-        x: 113
-        y: 335
-        width: 14
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c2ea4b49be8591a20800000000000000
-      internalID: 3033553592846167596
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Blue Shirt v2_7
-      rect:
-        serializedVersion: 2
-        x: 193
-        y: 336
-        width: 15
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 15d7e23efcefa09c0800000000000000
-      internalID: -3960072753495769775
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Blue Shirt v2_8
-      rect:
-        serializedVersion: 2
-        x: 273
-        y: 336
-        width: 15
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f1612da4d089df9b0800000000000000
-      internalID: -5044708824727808481
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Blue Shirt v2_9
-      rect:
-        serializedVersion: 2
-        x: 352
-        y: 335
-        width: 17
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 65e0961f077ed5d90800000000000000
-      internalID: -7107270164648227242
       vertices: []
       indices: 
       edges: []
@@ -481,19 +371,19 @@ TextureImporter:
       name: Blue Shirt v2_10
       rect:
         serializedVersion: 2
-        x: 433
-        y: 335
-        width: 15
-        height: 17
+        x: 0
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6b522cb845d1d6b20800000000000000
+      spriteID: cc468f33747b49e48ace32ccb05c7ee1
       internalID: 3129189565051577782
       vertices: []
       indices: 
@@ -503,19 +393,19 @@ TextureImporter:
       name: Blue Shirt v2_11
       rect:
         serializedVersion: 2
-        x: 513
-        y: 336
-        width: 15
-        height: 17
+        x: 80
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d78c6d23f4abc1530800000000000000
+      spriteID: c6fc63f307150c744bde1d599fe2d880
       internalID: 3827138632676198525
       vertices: []
       indices: 
@@ -525,19 +415,19 @@ TextureImporter:
       name: Blue Shirt v2_12
       rect:
         serializedVersion: 2
-        x: 593
-        y: 336
-        width: 14
-        height: 17
+        x: 160
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e247adc3a449d89a0800000000000000
+      spriteID: 473e37130fcc13443862be9f847daac5
       internalID: -6229159663014087634
       vertices: []
       indices: 
@@ -547,19 +437,19 @@ TextureImporter:
       name: Blue Shirt v2_13
       rect:
         serializedVersion: 2
-        x: 32
-        y: 272
-        width: 12
-        height: 17
+        x: 240
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fdfc7aec2909063c0800000000000000
+      spriteID: 1ecdb4cbbe307d147bd11593cafe28ec
       internalID: -4368332678342651937
       vertices: []
       indices: 
@@ -569,19 +459,19 @@ TextureImporter:
       name: Blue Shirt v2_14
       rect:
         serializedVersion: 2
-        x: 112
-        y: 272
-        width: 14
-        height: 16
+        x: 320
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6633fcadaa3bca510800000000000000
+      spriteID: ada3a0e982ecc5549a4a5b9e57e70fbd
       internalID: 1561820717187543910
       vertices: []
       indices: 
@@ -591,19 +481,19 @@ TextureImporter:
       name: Blue Shirt v2_15
       rect:
         serializedVersion: 2
-        x: 192
-        y: 272
-        width: 15
-        height: 17
+        x: 400
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4158fa8145b4ff4b0800000000000000
+      spriteID: 10c9405e740718a4284522ee84fc9827
       internalID: -5404518203257813740
       vertices: []
       indices: 
@@ -613,19 +503,19 @@ TextureImporter:
       name: Blue Shirt v2_16
       rect:
         serializedVersion: 2
-        x: 272
-        y: 271
-        width: 15
-        height: 18
+        x: 480
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a232cf7bc17fd5620800000000000000
+      spriteID: 1c9dd163198d9ca4f8c50f23c16c6c63
       internalID: 2764637448993252138
       vertices: []
       indices: 
@@ -635,64 +525,20 @@ TextureImporter:
       name: Blue Shirt v2_17
       rect:
         serializedVersion: 2
-        x: 352
-        y: 271
-        width: 16
-        height: 18
+        x: 560
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7e71b44e9b0abbac0800000000000000
+      spriteID: b1e60b305e2aca34094950bbfb1be49c
       internalID: -3838297537143695385
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Blue Shirt v2_18
-      rect:
-        serializedVersion: 2
-        x: 432
-        y: 270
-        width: 15
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c02432d17ddb8cd10800000000000000
-      internalID: 2146173954046509580
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Blue Shirt v2_19
-      rect:
-        serializedVersion: 2
-        x: 512
-        y: 272
-        width: 14
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 970a24ab673192de0800000000000000
-      internalID: -1357532412023496583
       vertices: []
       indices: 
       edges: []
@@ -701,19 +547,19 @@ TextureImporter:
       name: Blue Shirt v2_20
       rect:
         serializedVersion: 2
-        x: 592
-        y: 273
-        width: 13
-        height: 16
+        x: 0
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6b140db34466bd120800000000000000
+      spriteID: 448c8f7eba6779140a9b49afdf36183f
       internalID: 2439656066398568886
       vertices: []
       indices: 
@@ -723,19 +569,19 @@ TextureImporter:
       name: Blue Shirt v2_21
       rect:
         serializedVersion: 2
-        x: 33
-        y: 210
-        width: 16
-        height: 18
+        x: 80
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f82edca1c77784410800000000000000
+      spriteID: 267ae227cc058fe42a06eeb0391748cd
       internalID: 1461549453991076495
       vertices: []
       indices: 
@@ -745,19 +591,19 @@ TextureImporter:
       name: Blue Shirt v2_22
       rect:
         serializedVersion: 2
-        x: 113
-        y: 210
-        width: 16
-        height: 18
+        x: 160
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 508e4450fe02dd5e0800000000000000
+      spriteID: 8e5e37dafd93c1949b8cf1181623c97d
       internalID: -1883312858213324795
       vertices: []
       indices: 
@@ -767,19 +613,19 @@ TextureImporter:
       name: Blue Shirt v2_23
       rect:
         serializedVersion: 2
-        x: 193
-        y: 210
-        width: 16
-        height: 18
+        x: 240
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 976bc533e228115e0800000000000000
+      spriteID: bc46eabed0933b7428f2d38c41f4a505
       internalID: -1940626829478152583
       vertices: []
       indices: 
@@ -789,19 +635,19 @@ TextureImporter:
       name: Blue Shirt v2_24
       rect:
         serializedVersion: 2
-        x: 273
-        y: 210
-        width: 16
-        height: 18
+        x: 320
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bd28713c1198cd410800000000000000
+      spriteID: d2ea46cd2757c9848b35e7b9f75def44
       internalID: 1503227085015450331
       vertices: []
       indices: 
@@ -811,19 +657,19 @@ TextureImporter:
       name: Blue Shirt v2_25
       rect:
         serializedVersion: 2
-        x: 30
-        y: 147
-        width: 21
-        height: 25
+        x: 400
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7e2120fd220583ed0800000000000000
+      spriteID: 48d357167411a414f97121cc5789163a
       internalID: -2434107487893187865
       vertices: []
       indices: 
@@ -833,19 +679,19 @@ TextureImporter:
       name: Blue Shirt v2_26
       rect:
         serializedVersion: 2
-        x: 110
-        y: 147
-        width: 21
-        height: 25
+        x: 480
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ede91c210f9db2d90800000000000000
+      spriteID: b9ab0e40852477c4689628a40ff378e9
       internalID: -7121358760626250018
       vertices: []
       indices: 
@@ -855,64 +701,20 @@ TextureImporter:
       name: Blue Shirt v2_27
       rect:
         serializedVersion: 2
-        x: 190
-        y: 147
-        width: 21
-        height: 25
+        x: 560
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4491dba54deeeb280800000000000000
+      spriteID: dae8ee8e5c753424da53256a6bdb9d4e
       internalID: -9025514007381075644
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Blue Shirt v2_28
-      rect:
-        serializedVersion: 2
-        x: 270
-        y: 147
-        width: 21
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8566925169e5e3a00800000000000000
-      internalID: 738131387628480088
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Blue Shirt v2_29
-      rect:
-        serializedVersion: 2
-        x: 33
-        y: 79
-        width: 15
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 65ec07d84cc0aa870800000000000000
-      internalID: 8694776068918267478
       vertices: []
       indices: 
       edges: []
@@ -921,19 +723,19 @@ TextureImporter:
       name: Blue Shirt v2_30
       rect:
         serializedVersion: 2
-        x: 113
-        y: 81
-        width: 20
-        height: 23
+        x: 0
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f2efc0526d6086bf0800000000000000
+      spriteID: df1e5545348756c44b8c015b4a0f3b4a
       internalID: -331007055797354961
       vertices: []
       indices: 
@@ -943,19 +745,19 @@ TextureImporter:
       name: Blue Shirt v2_31
       rect:
         serializedVersion: 2
-        x: 195
-        y: 82
-        width: 22
-        height: 23
+        x: 80
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 124ae471f88b10820800000000000000
+      spriteID: c69394bacb6283b4da748d8c9df7dbc8
       internalID: 2882788161204692001
       vertices: []
       indices: 
@@ -965,19 +767,19 @@ TextureImporter:
       name: Blue Shirt v2_32
       rect:
         serializedVersion: 2
-        x: 276
-        y: 82
-        width: 22
-        height: 23
+        x: 160
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 283264bd2be28ba40800000000000000
+      spriteID: f044c804ba06e004ebb2ab983aae5738
       internalID: 5384104700239291266
       vertices: []
       indices: 
@@ -987,152 +789,20 @@ TextureImporter:
       name: Blue Shirt v2_33
       rect:
         serializedVersion: 2
-        x: 351
-        y: 79
-        width: 14
-        height: 16
+        x: 240
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e909ef7da816df650800000000000000
+      spriteID: 2db3b6812b32edc419dd00580f5b6c6b
       internalID: 6268273505326764190
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Blue Shirt v2_34
-      rect:
-        serializedVersion: 2
-        x: 431
-        y: 79
-        width: 14
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5dd6d245881cff330800000000000000
-      internalID: 3746926206267518421
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Blue Shirt v2_35
-      rect:
-        serializedVersion: 2
-        x: 33
-        y: 15
-        width: 15
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: de286630589e09fa0800000000000000
-      internalID: -5795875962928856339
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Blue Shirt v2_36
-      rect:
-        serializedVersion: 2
-        x: 111
-        y: 13
-        width: 15
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: fe2683e2da5f0f180800000000000000
-      internalID: -9083490324252695825
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Blue Shirt v2_37
-      rect:
-        serializedVersion: 2
-        x: 187
-        y: 8
-        width: 15
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 416cb5d7c1e1519f0800000000000000
-      internalID: -498459076043487724
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Blue Shirt v2_38
-      rect:
-        serializedVersion: 2
-        x: 266
-        y: 7
-        width: 15
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 64f9977e1d5ea5800800000000000000
-      internalID: 602046189901815622
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Blue Shirt v2_39
-      rect:
-        serializedVersion: 2
-        x: 347
-        y: 8
-        width: 14
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 81a5d070a730ca1c0800000000000000
-      internalID: -4491210905756018152
       vertices: []
       indices: 
       edges: []
@@ -1141,19 +811,19 @@ TextureImporter:
       name: Blue Shirt v2_40
       rect:
         serializedVersion: 2
-        x: 424
-        y: 7
-        width: 16
-        height: 17
+        x: 0
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1bbeb6fb649d030a0800000000000000
+      spriteID: 4347d1d2ba5b3ee4ea18db4df7f3ae89
       internalID: -6903779330876511311
       vertices: []
       indices: 
@@ -1163,19 +833,19 @@ TextureImporter:
       name: Blue Shirt v2_41
       rect:
         serializedVersion: 2
-        x: 501
-        y: 7
-        width: 17
-        height: 17
+        x: 80
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9d8e2d4f4b05ad8f0800000000000000
+      spriteID: b8a25f3a945f7eb45b7c5bf63d49ca1c
       internalID: -515010469248702247
       vertices: []
       indices: 
@@ -1185,19 +855,19 @@ TextureImporter:
       name: Blue Shirt v2_42
       rect:
         serializedVersion: 2
-        x: 576
-        y: 0
-        width: 17
-        height: 19
+        x: 160
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0b44b1d3cee544400800000000000000
+      spriteID: 55ded3b4f961ce342bb325450af3e820
       internalID: 307475043298526384
       vertices: []
       indices: 
@@ -1207,42 +877,372 @@ TextureImporter:
       name: Blue Shirt v2_43
       rect:
         serializedVersion: 2
-        x: 657
-        y: 0
-        width: 16
-        height: 8
+        x: 240
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 45073438fea0c9b60800000000000000
+      spriteID: 1ff8a2adfb85c4a428a7fa1aca686bee
       internalID: 7754084682240847956
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Blue Shirt v2_44
+      name: Blue Shirt v2_50
       rect:
         serializedVersion: 2
-        x: 737
-        y: 0
-        width: 16
-        height: 9
+        x: 0
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3e98d185fd514d230800000000000000
-      internalID: 3662576445959277027
+      spriteID: ca3ab92f0e185f04b8cc6b94d1f1aeda
+      internalID: -183469722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Shirt v2_51
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0cdf297ffb112b4a8786c08481dad81
+      internalID: 180987082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Shirt v2_52
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 857bb3ec25c714746abfc96e076ddc28
+      internalID: -197637692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Shirt v2_53
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebe07c5cf1426444aaf29e3a1eb85513
+      internalID: -1831127966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Shirt v2_54
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35a8e50ca25a02a47b65e12d8abb42f8
+      internalID: 1307028702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Shirt v2_55
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ceaebd0a644e674282d916e33949e58
+      internalID: 1711434774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Shirt v2_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5c38f26eec20fe4f93576628504b469
+      internalID: 1181221743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Shirt v2_61
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04efd33254f34a148b5fb18696d67f67
+      internalID: -1583446324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Shirt v2_62
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf25ddfdba7ae6b4e87e04b41554911a
+      internalID: 261545568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Shirt v2_63
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e2b3410143ee664a863033a8185a0f8
+      internalID: -1299240838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Shirt v2_64
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83ee2a50d7104604284654af6ddfa596
+      internalID: 556460113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Shirt v2_65
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4b3d72c3967a8948b2ae3893ac2a031
+      internalID: -819259034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Shirt v2_66
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88364f825f6d50949a602a910754b164
+      internalID: 1108644960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Shirt v2_67
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c1ad6a7a7f408040bd00e68c77d2f1a
+      internalID: 986966316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Shirt v2_68
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24c92a6ebcf52bc46998f1d83f2beaa5
+      internalID: 106186428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Shirt v2_69
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e5ed1fcbef75204fa0007edf042d360
+      internalID: 864359352
       vertices: []
       indices: 
       edges: []
@@ -1251,7 +1251,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 135c096c2d6d463459efcd091e14f95d
     internalID: 0
     vertices: []
     indices: 
@@ -1271,8 +1271,6 @@ TextureImporter:
       Blue Shirt v2_15: -5404518203257813740
       Blue Shirt v2_16: 2764637448993252138
       Blue Shirt v2_17: -3838297537143695385
-      Blue Shirt v2_18: 2146173954046509580
-      Blue Shirt v2_19: -1357532412023496583
       Blue Shirt v2_2: -8844224556843850178
       Blue Shirt v2_20: 2439656066398568886
       Blue Shirt v2_21: 1461549453991076495
@@ -1282,30 +1280,32 @@ TextureImporter:
       Blue Shirt v2_25: -2434107487893187865
       Blue Shirt v2_26: -7121358760626250018
       Blue Shirt v2_27: -9025514007381075644
-      Blue Shirt v2_28: 738131387628480088
-      Blue Shirt v2_29: 8694776068918267478
       Blue Shirt v2_3: -5093607620968391623
       Blue Shirt v2_30: -331007055797354961
       Blue Shirt v2_31: 2882788161204692001
       Blue Shirt v2_32: 5384104700239291266
       Blue Shirt v2_33: 6268273505326764190
-      Blue Shirt v2_34: 3746926206267518421
-      Blue Shirt v2_35: -5795875962928856339
-      Blue Shirt v2_36: -9083490324252695825
-      Blue Shirt v2_37: -498459076043487724
-      Blue Shirt v2_38: 602046189901815622
-      Blue Shirt v2_39: -4491210905756018152
       Blue Shirt v2_4: -4471645112726556135
       Blue Shirt v2_40: -6903779330876511311
       Blue Shirt v2_41: -515010469248702247
       Blue Shirt v2_42: 307475043298526384
       Blue Shirt v2_43: 7754084682240847956
-      Blue Shirt v2_44: 3662576445959277027
-      Blue Shirt v2_5: 7586662184984019062
-      Blue Shirt v2_6: 3033553592846167596
-      Blue Shirt v2_7: -3960072753495769775
-      Blue Shirt v2_8: -5044708824727808481
-      Blue Shirt v2_9: -7107270164648227242
+      Blue Shirt v2_50: -183469722
+      Blue Shirt v2_51: 180987082
+      Blue Shirt v2_52: -197637692
+      Blue Shirt v2_53: -1831127966
+      Blue Shirt v2_54: 1307028702
+      Blue Shirt v2_55: 1711434774
+      Blue Shirt v2_60: 1181221743
+      Blue Shirt v2_61: -1583446324
+      Blue Shirt v2_62: 261545568
+      Blue Shirt v2_63: -1299240838
+      Blue Shirt v2_64: 556460113
+      Blue Shirt v2_65: -819259034
+      Blue Shirt v2_66: 1108644960
+      Blue Shirt v2_67: 986966316
+      Blue Shirt v2_68: 106186428
+      Blue Shirt v2_69: 864359352
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

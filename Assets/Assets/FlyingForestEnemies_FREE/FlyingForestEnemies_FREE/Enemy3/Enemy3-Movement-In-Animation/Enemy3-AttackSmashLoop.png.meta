@@ -43,7 +43,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -57,7 +57,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -78,10 +78,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -135,19 +135,19 @@ TextureImporter:
       name: Enemy3-AttackSmashLoop_0
       rect:
         serializedVersion: 2
-        x: 10
-        y: 7
-        width: 43
-        height: 56
+        x: 0
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e1522f32b1b8d4a20800000000000000
+      spriteID: 1a0112c769756964080b35064471d6ef
       internalID: 3048245471483143454
       vertices: []
       indices: 
@@ -157,19 +157,19 @@ TextureImporter:
       name: Enemy3-AttackSmashLoop_1
       rect:
         serializedVersion: 2
-        x: 74
-        y: 7
-        width: 43
-        height: 56
+        x: 64
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ed6adcb207f5d2760800000000000000
+      spriteID: 4d580342c33604b41b238e744a1a76d0
       internalID: 7434703495234430686
       vertices: []
       indices: 
@@ -179,19 +179,19 @@ TextureImporter:
       name: Enemy3-AttackSmashLoop_2
       rect:
         serializedVersion: 2
-        x: 138
-        y: 7
-        width: 43
-        height: 57
+        x: 128
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 682aefc6f9e52c460800000000000000
+      spriteID: b48a89f34bae1194583c9e99897d45ec
       internalID: 7260469588096098950
       vertices: []
       indices: 
@@ -201,7 +201,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 8fe8794e8cf06f044b434fb67a4afe64
     internalID: 0
     vertices: []
     indices: 

@@ -169,7 +169,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -183,7 +183,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -204,10 +204,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -261,19 +261,19 @@ TextureImporter:
       name: Orange Pants_0
       rect:
         serializedVersion: 2
-        x: 34
-        y: 385
-        width: 12
-        height: 18
+        x: 0
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4322f8077e922b150800000000000000
+      spriteID: aa561fb81d70d814abc3e3bfcb525ab0
       internalID: 5886813736929272372
       vertices: []
       indices: 
@@ -283,19 +283,19 @@ TextureImporter:
       name: Orange Pants_1
       rect:
         serializedVersion: 2
-        x: 114
-        y: 385
-        width: 12
-        height: 18
+        x: 80
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9de6882dad7ca2cb0800000000000000
+      spriteID: 39d8e33275f6d78418a1a0bab262951b
       internalID: -4887874702908297511
       vertices: []
       indices: 
@@ -305,19 +305,19 @@ TextureImporter:
       name: Orange Pants_2
       rect:
         serializedVersion: 2
-        x: 194
-        y: 385
-        width: 12
-        height: 18
+        x: 160
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 16ee292af483c68e0800000000000000
+      spriteID: ae1f663b6ec091241a9326e6e3a7069a
       internalID: -1698921044744409503
       vertices: []
       indices: 
@@ -327,19 +327,19 @@ TextureImporter:
       name: Orange Pants_3
       rect:
         serializedVersion: 2
-        x: 274
-        y: 385
-        width: 12
-        height: 18
+        x: 240
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 06eed7bd1460851c0800000000000000
+      spriteID: e392ae29a246be74289031b224d21d4b
       internalID: -4514851746513818016
       vertices: []
       indices: 
@@ -349,130 +349,20 @@ TextureImporter:
       name: Orange Pants_4
       rect:
         serializedVersion: 2
-        x: 354
-        y: 385
-        width: 12
-        height: 18
+        x: 320
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bf10e6ad1f14063a0800000000000000
+      spriteID: a1523450683749e42a4bf7aa5f66c6a1
       internalID: -6674262140755508741
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Pants_5
-      rect:
-        serializedVersion: 2
-        x: 32
-        y: 321
-        width: 18
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 383f1725fd3b8f960800000000000000
-      internalID: 7636050939948954499
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Pants_6
-      rect:
-        serializedVersion: 2
-        x: 113
-        y: 321
-        width: 14
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7d048f863f9d4e510800000000000000
-      internalID: 1577625408947896535
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Pants_7
-      rect:
-        serializedVersion: 2
-        x: 194
-        y: 321
-        width: 11
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f24f004c17a8789a0800000000000000
-      internalID: -6230859338219457489
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Pants_8
-      rect:
-        serializedVersion: 2
-        x: 274
-        y: 322
-        width: 10
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8edd414cf4571e900800000000000000
-      internalID: 711979201553817064
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Pants_9
-      rect:
-        serializedVersion: 2
-        x: 354
-        y: 321
-        width: 10
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 49173c624d17ebb60800000000000000
-      internalID: 7763767963630662036
       vertices: []
       indices: 
       edges: []
@@ -481,19 +371,19 @@ TextureImporter:
       name: Orange Pants_10
       rect:
         serializedVersion: 2
-        x: 434
-        y: 321
-        width: 10
-        height: 18
+        x: 0
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: dd348489f8b5a52e0800000000000000
+      spriteID: 47e076ca1c8409442b249ebf3c375555
       internalID: -2136294400940555299
       vertices: []
       indices: 
@@ -503,19 +393,19 @@ TextureImporter:
       name: Orange Pants_11
       rect:
         serializedVersion: 2
-        x: 512
-        y: 321
-        width: 13
-        height: 19
+        x: 80
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8bb56796bad365c60800000000000000
+      spriteID: bfe52b42b01d22e40b4c3d5ff30d9b8a
       internalID: 7806494810511399864
       vertices: []
       indices: 
@@ -525,19 +415,19 @@ TextureImporter:
       name: Orange Pants_12
       rect:
         serializedVersion: 2
-        x: 592
-        y: 321
-        width: 15
-        height: 19
+        x: 160
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c1b2e40f71e99dd30800000000000000
+      spriteID: d95a00ef985fadd4b89fb3c42cdc9a7a
       internalID: 4456767131912907548
       vertices: []
       indices: 
@@ -547,19 +437,19 @@ TextureImporter:
       name: Orange Pants_13
       rect:
         serializedVersion: 2
-        x: 31
-        y: 258
-        width: 21
-        height: 19
+        x: 240
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: dc2abb8313d47e290800000000000000
+      spriteID: 07a00677c4d8945489b17c5228647c06
       internalID: -7861229750751354163
       vertices: []
       indices: 
@@ -569,19 +459,19 @@ TextureImporter:
       name: Orange Pants_14
       rect:
         serializedVersion: 2
-        x: 114
-        y: 257
-        width: 16
-        height: 18
+        x: 320
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f2915f10a506e2810800000000000000
+      spriteID: 04d4b412a4e305d4c86d90c8bc807a27
       internalID: 1742436045535123759
       vertices: []
       indices: 
@@ -591,19 +481,19 @@ TextureImporter:
       name: Orange Pants_15
       rect:
         serializedVersion: 2
-        x: 194
-        y: 257
-        width: 10
-        height: 19
+        x: 400
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 43b1e8f6214e27b70800000000000000
+      spriteID: dd70fc626e302e4439ebe31b20b54dca
       internalID: 8895422981842279220
       vertices: []
       indices: 
@@ -613,19 +503,19 @@ TextureImporter:
       name: Orange Pants_16
       rect:
         serializedVersion: 2
-        x: 273
-        y: 257
-        width: 14
-        height: 20
+        x: 480
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9cd15dff61311de50800000000000000
+      spriteID: 12566a1898ed7cc4099a10204fd06a96
       internalID: 6832263099200118217
       vertices: []
       indices: 
@@ -635,64 +525,20 @@ TextureImporter:
       name: Orange Pants_17
       rect:
         serializedVersion: 2
-        x: 352
-        y: 257
-        width: 18
-        height: 20
+        x: 560
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 05599b73f5b758980800000000000000
+      spriteID: afe6e6f747337674ab3ad667b803954b
       internalID: -8537281869723888304
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Pants_18
-      rect:
-        serializedVersion: 2
-        x: 432
-        y: 257
-        width: 12
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9ef0cf8b5ffb4bb40800000000000000
-      internalID: 5455196110743932905
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Pants_19
-      rect:
-        serializedVersion: 2
-        x: 511
-        y: 257
-        width: 18
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: faace92cfba8d63d0800000000000000
-      internalID: -3211758403036722513
       vertices: []
       indices: 
       edges: []
@@ -701,19 +547,19 @@ TextureImporter:
       name: Orange Pants_20
       rect:
         serializedVersion: 2
-        x: 590
-        y: 260
-        width: 19
-        height: 16
+        x: 0
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 17d631d8e764d4d60800000000000000
+      spriteID: 73cb2968a5687294abd2f1abcaef55ad
       internalID: 7876028832687549809
       vertices: []
       indices: 
@@ -723,19 +569,19 @@ TextureImporter:
       name: Orange Pants_21
       rect:
         serializedVersion: 2
-        x: 30
-        y: 197
-        width: 18
-        height: 19
+        x: 80
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 38e0a18f04d732d40800000000000000
+      spriteID: 69f525d2bb7c5ef459a610fc9d0aa697
       internalID: 5558424083099160195
       vertices: []
       indices: 
@@ -745,19 +591,19 @@ TextureImporter:
       name: Orange Pants_22
       rect:
         serializedVersion: 2
-        x: 110
-        y: 197
-        width: 18
-        height: 19
+        x: 160
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2460c66b8661a4e80800000000000000
+      spriteID: 0be2d541e3020b84e987c1118abe1e94
       internalID: -8193711933054253502
       vertices: []
       indices: 
@@ -767,19 +613,19 @@ TextureImporter:
       name: Orange Pants_23
       rect:
         serializedVersion: 2
-        x: 190
-        y: 197
-        width: 18
-        height: 19
+        x: 240
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b52f3bd9bd3d821e0800000000000000
+      spriteID: d484cf94ff3b14f49ac550bedda2cdd7
       internalID: -2222293475910225317
       vertices: []
       indices: 
@@ -789,19 +635,19 @@ TextureImporter:
       name: Orange Pants_24
       rect:
         serializedVersion: 2
-        x: 270
-        y: 196
-        width: 18
-        height: 20
+        x: 320
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 079732cfdd57c0040800000000000000
+      spriteID: 455715948b94e904eb97f2dd1c4793a7
       internalID: 4615193314426321264
       vertices: []
       indices: 
@@ -811,19 +657,19 @@ TextureImporter:
       name: Orange Pants_25
       rect:
         serializedVersion: 2
-        x: 29
-        y: 133
-        width: 14
-        height: 18
+        x: 400
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e6da9137dee0c4310800000000000000
+      spriteID: faf71c3038ff219499db45be642489f7
       internalID: 1390502797951741294
       vertices: []
       indices: 
@@ -833,19 +679,19 @@ TextureImporter:
       name: Orange Pants_26
       rect:
         serializedVersion: 2
-        x: 109
-        y: 133
-        width: 14
-        height: 18
+        x: 480
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5062bb2d7509580f0800000000000000
+      spriteID: bc97c1c38b003914a8c1cd9e413b4518
       internalID: -1115326625832294907
       vertices: []
       indices: 
@@ -855,64 +701,20 @@ TextureImporter:
       name: Orange Pants_27
       rect:
         serializedVersion: 2
-        x: 189
-        y: 133
-        width: 14
-        height: 18
+        x: 560
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 681e5e1f9895e6530800000000000000
+      spriteID: a591244f683ea834480be2a09ed0fd93
       internalID: 3850113180452118918
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Pants_28
-      rect:
-        serializedVersion: 2
-        x: 269
-        y: 133
-        width: 14
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a7d096ac2ea82f390800000000000000
-      internalID: -7786008099107041926
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Pants_29
-      rect:
-        serializedVersion: 2
-        x: 34
-        y: 65
-        width: 12
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9880bab42cb45f520800000000000000
-      internalID: 2735175646562683017
       vertices: []
       indices: 
       edges: []
@@ -921,19 +723,19 @@ TextureImporter:
       name: Orange Pants_30
       rect:
         serializedVersion: 2
-        x: 114
-        y: 65
-        width: 13
-        height: 19
+        x: 0
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a1f05db8ac3ea4ac0800000000000000
+      spriteID: 70aa6c87610106e43a64c315482a687c
       internalID: -3870030470702624998
       vertices: []
       indices: 
@@ -943,19 +745,19 @@ TextureImporter:
       name: Orange Pants_31
       rect:
         serializedVersion: 2
-        x: 195
-        y: 65
-        width: 15
-        height: 20
+        x: 80
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8b54011e83acbcca0800000000000000
+      spriteID: c7a807f68aa749e40bb4c9ea931562bc
       internalID: -5995476133270764104
       vertices: []
       indices: 
@@ -965,19 +767,19 @@ TextureImporter:
       name: Orange Pants_32
       rect:
         serializedVersion: 2
-        x: 275
-        y: 65
-        width: 15
-        height: 20
+        x: 160
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4ea72f2ce6cb063d0800000000000000
+      spriteID: 9f4ab2fd024247e43a95eb143d468a97
       internalID: -3215362950039438620
       vertices: []
       indices: 
@@ -987,152 +789,20 @@ TextureImporter:
       name: Orange Pants_33
       rect:
         serializedVersion: 2
-        x: 354
-        y: 65
-        width: 12
-        height: 18
+        x: 240
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6863ce18def244230800000000000000
+      spriteID: 2905de0558293774e907e5bc5f68779b
       internalID: 3622072697446217350
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Pants_34
-      rect:
-        serializedVersion: 2
-        x: 434
-        y: 65
-        width: 12
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 57e65eb20c173b5e0800000000000000
-      internalID: -1895045948008731019
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Pants_35
-      rect:
-        serializedVersion: 2
-        x: 34
-        y: 1
-        width: 12
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4d443c50ac81d1100800000000000000
-      internalID: 80247624321680596
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Pants_36
-      rect:
-        serializedVersion: 2
-        x: 112
-        y: 0
-        width: 12
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 19af3394f1eefc1f0800000000000000
-      internalID: -1022336772250273135
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Pants_37
-      rect:
-        serializedVersion: 2
-        x: 188
-        y: 0
-        width: 16
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f21200d4a5c5d7520800000000000000
-      internalID: 2701416894400831791
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Pants_38
-      rect:
-        serializedVersion: 2
-        x: 268
-        y: 0
-        width: 15
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d05d450c9b8010c50800000000000000
-      internalID: 6629589720354837773
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Pants_39
-      rect:
-        serializedVersion: 2
-        x: 348
-        y: 0
-        width: 15
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 936de6b4071deda40800000000000000
-      internalID: 5394979683868530233
       vertices: []
       indices: 
       edges: []
@@ -1141,19 +811,19 @@ TextureImporter:
       name: Orange Pants_40
       rect:
         serializedVersion: 2
-        x: 426
-        y: 0
-        width: 17
-        height: 11
+        x: 0
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f2ce34913291b3750800000000000000
+      spriteID: 0d2a70a8f48fcdd43af610d4ee93ded3
       internalID: 6285645343464090671
       vertices: []
       indices: 
@@ -1163,19 +833,19 @@ TextureImporter:
       name: Orange Pants_41
       rect:
         serializedVersion: 2
-        x: 505
-        y: 0
-        width: 18
-        height: 12
+        x: 80
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c8af2c64dcf4b3350800000000000000
+      spriteID: 39e2062535545cc43be1c4461cd2dac1
       internalID: 5997475071848020620
       vertices: []
       indices: 
@@ -1185,19 +855,19 @@ TextureImporter:
       name: Orange Pants_42
       rect:
         serializedVersion: 2
-        x: 589
-        y: 0
-        width: 15
-        height: 7
+        x: 160
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e9c48c2ef18034ce0800000000000000
+      spriteID: 1c26ad8a460022f488d6a25a40751ea2
       internalID: -1422284124277158754
       vertices: []
       indices: 
@@ -1207,42 +877,372 @@ TextureImporter:
       name: Orange Pants_43
       rect:
         serializedVersion: 2
-        x: 670
-        y: 0
-        width: 14
-        height: 6
+        x: 240
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8ae51746270270770800000000000000
+      spriteID: 4db9588a78d300c4aa21b464fa5ac7b7
       internalID: 8576859691033910952
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Orange Pants_44
+      name: Orange Pants_50
       rect:
         serializedVersion: 2
-        x: 749
-        y: 0
-        width: 15
-        height: 7
+        x: 0
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 95902801f0b955ab0800000000000000
-      internalID: -5019935720630777511
+      spriteID: b56423b38aaf34743a2a27e638bdfa0e
+      internalID: -896034613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Pants_51
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9c5e08668dd6a449a54adb55aa3c70c
+      internalID: -1324543952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Pants_52
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4dfbf51916e802428357e5e47330ca0
+      internalID: 389245796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Pants_53
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b1ed044635ef8d46a84957a85c16e86
+      internalID: 221620526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Pants_54
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f8716628801c824eb771c336e644337
+      internalID: 156463984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Pants_55
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09803e20688218f45b6a4d435f56e295
+      internalID: -1195988966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Pants_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41e0962fe8a54d5468df9dd4bc74eee3
+      internalID: -390420609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Pants_61
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e279888a66cf6384c987db2b667b9904
+      internalID: 1861399194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Pants_62
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdd2ff7f96224e44db4594ddd0400309
+      internalID: 450568462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Pants_63
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a5876a5c865bf34eb06ee7c817a07ae
+      internalID: 1608239874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Pants_64
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1c56bfe318998541b43b6609d1a2b28
+      internalID: 1743723651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Pants_65
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bc4b94b4bb0bb04692c3099f24ed3e3
+      internalID: -672992947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Pants_66
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7827adcd4e21b34e99b79193f955716
+      internalID: -1062580425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Pants_67
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecfac0e3bd4878348811e05c986d90c9
+      internalID: 2080918724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Pants_68
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78b38449e524d8649b0a02b4f329cc70
+      internalID: 631424295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Pants_69
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0451c87b20179e746a9b4c29e3587e80
+      internalID: 455641586
       vertices: []
       indices: 
       edges: []
@@ -1251,7 +1251,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 69eefea24ef21884c9fdf6eb33884171
     internalID: 0
     vertices: []
     indices: 
@@ -1271,8 +1271,6 @@ TextureImporter:
       Orange Pants_15: 8895422981842279220
       Orange Pants_16: 6832263099200118217
       Orange Pants_17: -8537281869723888304
-      Orange Pants_18: 5455196110743932905
-      Orange Pants_19: -3211758403036722513
       Orange Pants_2: -1698921044744409503
       Orange Pants_20: 7876028832687549809
       Orange Pants_21: 5558424083099160195
@@ -1282,30 +1280,32 @@ TextureImporter:
       Orange Pants_25: 1390502797951741294
       Orange Pants_26: -1115326625832294907
       Orange Pants_27: 3850113180452118918
-      Orange Pants_28: -7786008099107041926
-      Orange Pants_29: 2735175646562683017
       Orange Pants_3: -4514851746513818016
       Orange Pants_30: -3870030470702624998
       Orange Pants_31: -5995476133270764104
       Orange Pants_32: -3215362950039438620
       Orange Pants_33: 3622072697446217350
-      Orange Pants_34: -1895045948008731019
-      Orange Pants_35: 80247624321680596
-      Orange Pants_36: -1022336772250273135
-      Orange Pants_37: 2701416894400831791
-      Orange Pants_38: 6629589720354837773
-      Orange Pants_39: 5394979683868530233
       Orange Pants_4: -6674262140755508741
       Orange Pants_40: 6285645343464090671
       Orange Pants_41: 5997475071848020620
       Orange Pants_42: -1422284124277158754
       Orange Pants_43: 8576859691033910952
-      Orange Pants_44: -5019935720630777511
-      Orange Pants_5: 7636050939948954499
-      Orange Pants_6: 1577625408947896535
-      Orange Pants_7: -6230859338219457489
-      Orange Pants_8: 711979201553817064
-      Orange Pants_9: 7763767963630662036
+      Orange Pants_50: -896034613
+      Orange Pants_51: -1324543952
+      Orange Pants_52: 389245796
+      Orange Pants_53: 221620526
+      Orange Pants_54: 156463984
+      Orange Pants_55: -1195988966
+      Orange Pants_60: -390420609
+      Orange Pants_61: 1861399194
+      Orange Pants_62: 450568462
+      Orange Pants_63: 1608239874
+      Orange Pants_64: 1743723651
+      Orange Pants_65: -672992947
+      Orange Pants_66: -1062580425
+      Orange Pants_67: 2080918724
+      Orange Pants_68: 631424295
+      Orange Pants_69: 455641586
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

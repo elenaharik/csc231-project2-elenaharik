@@ -160,7 +160,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -174,7 +174,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -195,10 +195,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -252,19 +252,19 @@ TextureImporter:
       name: Skyblue Underwear_0
       rect:
         serializedVersion: 2
-        x: 34
-        y: 396
-        width: 9
-        height: 7
+        x: 0
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9fd29a2519c461da0800000000000000
+      spriteID: 1e40bd5ca6f150a409f3664a805a4d37
       internalID: -5974503668619596295
       vertices: []
       indices: 
@@ -274,19 +274,19 @@ TextureImporter:
       name: Skyblue Underwear_1
       rect:
         serializedVersion: 2
-        x: 114
-        y: 396
-        width: 9
-        height: 7
+        x: 80
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c649d3cee74e58330800000000000000
+      spriteID: 13ef90fc076b81946bc672ebc701e4c5
       internalID: 3712624701617312876
       vertices: []
       indices: 
@@ -296,19 +296,19 @@ TextureImporter:
       name: Skyblue Underwear_2
       rect:
         serializedVersion: 2
-        x: 194
-        y: 396
-        width: 9
-        height: 7
+        x: 160
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ec759a4fd9f92e890800000000000000
+      spriteID: 563b51f20639fea4daeccc389a81e524
       internalID: -7430200934444476466
       vertices: []
       indices: 
@@ -318,19 +318,19 @@ TextureImporter:
       name: Skyblue Underwear_3
       rect:
         serializedVersion: 2
-        x: 274
-        y: 396
-        width: 9
-        height: 7
+        x: 240
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f4dc6be2420e4d160800000000000000
+      spriteID: 89e1981c695ae9d458bab1e8c8bd2571
       internalID: 7049505762748845391
       vertices: []
       indices: 
@@ -340,130 +340,20 @@ TextureImporter:
       name: Skyblue Underwear_4
       rect:
         serializedVersion: 2
-        x: 354
-        y: 396
-        width: 9
-        height: 7
+        x: 320
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 827a09c2cc5da59f0800000000000000
+      spriteID: df178bbc60ad0ac4d93c719ee7410d01
       internalID: -478835337463814360
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Underwear_5
-      rect:
-        serializedVersion: 2
-        x: 34
-        y: 332
-        width: 7
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5bf321385800a5e60800000000000000
-      internalID: 7951668665505693621
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Underwear_6
-      rect:
-        serializedVersion: 2
-        x: 114
-        y: 332
-        width: 8
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b31105ad7989221d0800000000000000
-      internalID: -3376968992604286661
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Underwear_7
-      rect:
-        serializedVersion: 2
-        x: 194
-        y: 333
-        width: 9
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e6f4a9cbe06b136b0800000000000000
-      internalID: -5318269510537818258
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Underwear_8
-      rect:
-        serializedVersion: 2
-        x: 274
-        y: 333
-        width: 10
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: efcefb5bb84690110800000000000000
-      internalID: 1227622924647656702
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Underwear_9
-      rect:
-        serializedVersion: 2
-        x: 354
-        y: 332
-        width: 10
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 603242cc7d4382d90800000000000000
-      internalID: -7122384709238906106
       vertices: []
       indices: 
       edges: []
@@ -472,19 +362,19 @@ TextureImporter:
       name: Skyblue Underwear_10
       rect:
         serializedVersion: 2
-        x: 434
-        y: 332
-        width: 9
-        height: 7
+        x: 0
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 87e7ac0404ddb43e0800000000000000
+      spriteID: cd7ac989aafc5324fafb8a540c56deb9
       internalID: -2068316335811953032
       vertices: []
       indices: 
@@ -494,19 +384,19 @@ TextureImporter:
       name: Skyblue Underwear_11
       rect:
         serializedVersion: 2
-        x: 513
-        y: 333
-        width: 10
-        height: 7
+        x: 80
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1e7b7c4ba84f64640800000000000000
+      spriteID: 7088f9d81cd7b0c49b32677711c8af18
       internalID: 5064003707600353249
       vertices: []
       indices: 
@@ -516,19 +406,19 @@ TextureImporter:
       name: Skyblue Underwear_12
       rect:
         serializedVersion: 2
-        x: 594
-        y: 333
-        width: 8
-        height: 7
+        x: 160
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1d18c1c63b4c689a0800000000000000
+      spriteID: 9c9b18a50c4dc5149bde4c0bc76d6d36
       internalID: -6231076759528504879
       vertices: []
       indices: 
@@ -538,19 +428,19 @@ TextureImporter:
       name: Skyblue Underwear_13
       rect:
         serializedVersion: 2
-        x: 34
-        y: 269
-        width: 10
-        height: 8
+        x: 240
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ed9c8b89f4af5ca30800000000000000
+      spriteID: 2744b0c4a28734d41b995a92054f8897
       internalID: 4235066244383427038
       vertices: []
       indices: 
@@ -560,19 +450,19 @@ TextureImporter:
       name: Skyblue Underwear_14
       rect:
         serializedVersion: 2
-        x: 114
-        y: 268
-        width: 10
-        height: 7
+        x: 320
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 29f1bd1eaa6e8c2a0800000000000000
+      spriteID: 81d2d937c0e049040b4df032bced1915
       internalID: -6716865222615031918
       vertices: []
       indices: 
@@ -582,19 +472,19 @@ TextureImporter:
       name: Skyblue Underwear_15
       rect:
         serializedVersion: 2
-        x: 194
-        y: 270
-        width: 7
-        height: 6
+        x: 400
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8a277045cd706e5e0800000000000000
+      spriteID: ee2225a95cb834a4bb03e9d12df8d6cd
       internalID: -1880807151496629592
       vertices: []
       indices: 
@@ -604,19 +494,19 @@ TextureImporter:
       name: Skyblue Underwear_16
       rect:
         serializedVersion: 2
-        x: 275
-        y: 271
-        width: 8
-        height: 6
+        x: 480
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d5e9a037a991ce780800000000000000
+      spriteID: 63ff8a37f2d442f439c4646b63867ea4
       internalID: -8652512632939831715
       vertices: []
       indices: 
@@ -626,64 +516,20 @@ TextureImporter:
       name: Skyblue Underwear_17
       rect:
         serializedVersion: 2
-        x: 355
-        y: 270
-        width: 9
-        height: 7
+        x: 560
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d1dd8c1acb6c3b810800000000000000
+      spriteID: b2819402e2e82624e89bd773bd391595
       internalID: 1779984791211924765
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Underwear_18
-      rect:
-        serializedVersion: 2
-        x: 434
-        y: 268
-        width: 9
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 19cd933fd4b0c1b10800000000000000
-      internalID: 1953448767792995473
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Underwear_19
-      rect:
-        serializedVersion: 2
-        x: 513
-        y: 269
-        width: 8
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c86280c251270bb30800000000000000
-      internalID: 4301063079397435020
       vertices: []
       indices: 
       edges: []
@@ -692,19 +538,19 @@ TextureImporter:
       name: Skyblue Underwear_20
       rect:
         serializedVersion: 2
-        x: 593
-        y: 269
-        width: 10
-        height: 7
+        x: 0
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 47d10adc11f77dc80800000000000000
+      spriteID: d4e4952f07037c74280fedaeb69ce902
       internalID: -8298024073965855372
       vertices: []
       indices: 
@@ -714,19 +560,19 @@ TextureImporter:
       name: Skyblue Underwear_21
       rect:
         serializedVersion: 2
-        x: 34
-        y: 208
-        width: 10
-        height: 8
+        x: 80
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 393dc97b0c223a250800000000000000
+      spriteID: b259224e45b0cb14cb62a9411c4d4f0d
       internalID: 5954641343423501203
       vertices: []
       indices: 
@@ -736,19 +582,19 @@ TextureImporter:
       name: Skyblue Underwear_22
       rect:
         serializedVersion: 2
-        x: 114
-        y: 208
-        width: 10
-        height: 8
+        x: 160
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5abf7e57ddfebb610800000000000000
+      spriteID: da3ebffa44c8e3c4183421613c2fff6c
       internalID: 1638166623924255653
       vertices: []
       indices: 
@@ -758,19 +604,19 @@ TextureImporter:
       name: Skyblue Underwear_23
       rect:
         serializedVersion: 2
-        x: 194
-        y: 208
-        width: 10
-        height: 8
+        x: 240
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 390a9e01d20e01530800000000000000
+      spriteID: ad4292ceeeae49d4a93306ddb1ad7f4c
       internalID: 3823802567799447699
       vertices: []
       indices: 
@@ -780,19 +626,19 @@ TextureImporter:
       name: Skyblue Underwear_24
       rect:
         serializedVersion: 2
-        x: 274
-        y: 208
-        width: 10
-        height: 8
+        x: 320
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e778e7e90ef118e30800000000000000
+      spriteID: 4eade7d702778f844811e5b8c4f2131e
       internalID: 4503916151939434366
       vertices: []
       indices: 
@@ -802,19 +648,19 @@ TextureImporter:
       name: Skyblue Underwear_25
       rect:
         serializedVersion: 2
-        x: 32
-        y: 144
-        width: 10
-        height: 7
+        x: 400
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d8243e9b49b675e00800000000000000
+      spriteID: 8cdcd4ff88d1a6148961c0981ea9da81
       internalID: 1033412926022828685
       vertices: []
       indices: 
@@ -824,19 +670,19 @@ TextureImporter:
       name: Skyblue Underwear_26
       rect:
         serializedVersion: 2
-        x: 112
-        y: 144
-        width: 10
-        height: 7
+        x: 480
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 325ca9e067f949fe0800000000000000
+      spriteID: 3b98517a0bc99cf4d941f42adceed379
       internalID: -1183145472691616477
       vertices: []
       indices: 
@@ -846,64 +692,20 @@ TextureImporter:
       name: Skyblue Underwear_27
       rect:
         serializedVersion: 2
-        x: 192
-        y: 144
-        width: 10
-        height: 7
+        x: 560
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0db9c8122bca7b600800000000000000
+      spriteID: 6e828b4627c861441b6c5c7b71cfb13f
       internalID: 484045366032636880
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Underwear_28
-      rect:
-        serializedVersion: 2
-        x: 272
-        y: 144
-        width: 10
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6d628a7b171544110800000000000000
-      internalID: 1244208945915504342
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Underwear_29
-      rect:
-        serializedVersion: 2
-        x: 34
-        y: 76
-        width: 9
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a8c2c66b9b2f99e60800000000000000
-      internalID: 7969667895052217482
       vertices: []
       indices: 
       edges: []
@@ -912,19 +714,19 @@ TextureImporter:
       name: Skyblue Underwear_30
       rect:
         serializedVersion: 2
-        x: 114
-        y: 76
-        width: 10
-        height: 7
+        x: 0
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 85744d5401d0afd30800000000000000
+      spriteID: d1e4cbac9718b7b4ba8c67382b544f56
       internalID: 4465896344033445720
       vertices: []
       indices: 
@@ -934,19 +736,19 @@ TextureImporter:
       name: Skyblue Underwear_31
       rect:
         serializedVersion: 2
-        x: 198
-        y: 77
-        width: 10
-        height: 7
+        x: 80
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 404d82cc02f587670800000000000000
+      spriteID: c1f3b6188bbf3a8419e710b6005b2bb0
       internalID: 8536677688149595140
       vertices: []
       indices: 
@@ -956,19 +758,19 @@ TextureImporter:
       name: Skyblue Underwear_32
       rect:
         serializedVersion: 2
-        x: 277
-        y: 77
-        width: 11
-        height: 7
+        x: 160
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b1378aeee61d7ef70800000000000000
+      spriteID: 0247c20f4ef8e464f89c33628aa407ff
       internalID: 9216565436817634075
       vertices: []
       indices: 
@@ -978,152 +780,20 @@ TextureImporter:
       name: Skyblue Underwear_33
       rect:
         serializedVersion: 2
-        x: 354
-        y: 76
-        width: 10
-        height: 7
+        x: 240
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 293c775440866bfb0800000000000000
+      spriteID: cc84824135eb4d64bbf0e4a86751db3e
       internalID: -4632400799149341806
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Underwear_34
-      rect:
-        serializedVersion: 2
-        x: 434
-        y: 76
-        width: 10
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 27a6faa725d4c0760800000000000000
-      internalID: 7425394902268078706
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Underwear_35
-      rect:
-        serializedVersion: 2
-        x: 34
-        y: 12
-        width: 9
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 69f0db8e4e98eb730800000000000000
-      internalID: 4016799533911314326
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Underwear_36
-      rect:
-        serializedVersion: 2
-        x: 112
-        y: 10
-        width: 9
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 58ca566e9cc04a700800000000000000
-      internalID: 550579115739425925
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Underwear_37
-      rect:
-        serializedVersion: 2
-        x: 188
-        y: 5
-        width: 9
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1b31776c700445380800000000000000
-      internalID: -8983484954558655567
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Underwear_38
-      rect:
-        serializedVersion: 2
-        x: 348
-        y: 5
-        width: 8
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9f0724a54be79b9c0800000000000000
-      internalID: -3910955488321048327
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skyblue Underwear_39
-      rect:
-        serializedVersion: 2
-        x: 426
-        y: 4
-        width: 9
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: efde0fec4e0185810800000000000000
-      internalID: 1754170629771292158
       vertices: []
       indices: 
       edges: []
@@ -1132,19 +802,19 @@ TextureImporter:
       name: Skyblue Underwear_40
       rect:
         serializedVersion: 2
-        x: 505
-        y: 0
-        width: 250
-        height: 12
+        x: 0
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 23fcb8183abe00fe0800000000000000
+      spriteID: febb95fa06984174892f3daac4643222
       internalID: -1224720011159154894
       vertices: []
       indices: 
@@ -1154,20 +824,416 @@ TextureImporter:
       name: Skyblue Underwear_41
       rect:
         serializedVersion: 2
-        x: 268
-        y: 4
-        width: 8
-        height: 7
+        x: 80
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 85064f7249f1b7070800000000000000
+      spriteID: d0bb1959fee55004ca21f090543c89f8
       internalID: 8105106675569287256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skyblue Underwear_42
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 128
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ec542a218012c14dba7704d12982bbd
+      internalID: -2107176926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skyblue Underwear_43
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 128
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76ebe5c34319aad4a812f8ed4d1d7517
+      internalID: -194895647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skyblue Underwear_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62accc592f3456d469c3f8afad50677a
+      internalID: -1147930520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skyblue Underwear_51
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e820c139a36f68f489c37fb63844d2c3
+      internalID: -55830345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skyblue Underwear_52
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f021993eaa0ee8a45a29f8b301be95b7
+      internalID: 1899922208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skyblue Underwear_53
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3eb799332e5368f43bdc7684a03ca859
+      internalID: 44845408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skyblue Underwear_54
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a1210d24f425b848a248e66bf54cf7c
+      internalID: 265773000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skyblue Underwear_55
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: baff8fdf7d142f149ac02413ee0ea022
+      internalID: -2124006381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skyblue Underwear_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 197b2cb2c952bc54c9a0b8b11ff9e0e4
+      internalID: -204778900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skyblue Underwear_61
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a1287eac8854994f8f6eb57bc9f4810
+      internalID: -462898124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skyblue Underwear_62
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d608ac9421ee684787153cfb8039cc0
+      internalID: -1331394831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skyblue Underwear_63
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddba2b0f1c979cc479426da4d59e7d1a
+      internalID: 1699610270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skyblue Underwear_64
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 769eb11de68455d4c86b4807ea67f846
+      internalID: -464240617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skyblue Underwear_65
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d31e0c4c03a9c274cbaec45ad203476e
+      internalID: 278563640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skyblue Underwear_66
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a948867a52cce8447b68a36a3d767f2a
+      internalID: 2115337567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skyblue Underwear_67
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf81cffebf6d6db4cb118dbecfbc0a05
+      internalID: -1031581449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skyblue Underwear_68
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 400b6c9ccfb9a364289f068d76c1f44a
+      internalID: -1292564027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skyblue Underwear_69
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca6fd1945a2d19d409533031e478b9d5
+      internalID: -1084839009
       vertices: []
       indices: 
       edges: []
@@ -1176,7 +1242,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: bdd93a67e29dcea4487d48c42916ebdf
     internalID: 0
     vertices: []
     indices: 
@@ -1196,8 +1262,6 @@ TextureImporter:
       Skyblue Underwear_15: -1880807151496629592
       Skyblue Underwear_16: -8652512632939831715
       Skyblue Underwear_17: 1779984791211924765
-      Skyblue Underwear_18: 1953448767792995473
-      Skyblue Underwear_19: 4301063079397435020
       Skyblue Underwear_2: -7430200934444476466
       Skyblue Underwear_20: -8298024073965855372
       Skyblue Underwear_21: 5954641343423501203
@@ -1207,27 +1271,32 @@ TextureImporter:
       Skyblue Underwear_25: 1033412926022828685
       Skyblue Underwear_26: -1183145472691616477
       Skyblue Underwear_27: 484045366032636880
-      Skyblue Underwear_28: 1244208945915504342
-      Skyblue Underwear_29: 7969667895052217482
       Skyblue Underwear_3: 7049505762748845391
       Skyblue Underwear_30: 4465896344033445720
       Skyblue Underwear_31: 8536677688149595140
       Skyblue Underwear_32: 9216565436817634075
       Skyblue Underwear_33: -4632400799149341806
-      Skyblue Underwear_34: 7425394902268078706
-      Skyblue Underwear_35: 4016799533911314326
-      Skyblue Underwear_36: 550579115739425925
-      Skyblue Underwear_37: -8983484954558655567
-      Skyblue Underwear_38: -3910955488321048327
-      Skyblue Underwear_39: 1754170629771292158
       Skyblue Underwear_4: -478835337463814360
       Skyblue Underwear_40: -1224720011159154894
       Skyblue Underwear_41: 8105106675569287256
-      Skyblue Underwear_5: 7951668665505693621
-      Skyblue Underwear_6: -3376968992604286661
-      Skyblue Underwear_7: -5318269510537818258
-      Skyblue Underwear_8: 1227622924647656702
-      Skyblue Underwear_9: -7122384709238906106
+      Skyblue Underwear_42: -2107176926
+      Skyblue Underwear_43: -194895647
+      Skyblue Underwear_50: -1147930520
+      Skyblue Underwear_51: -55830345
+      Skyblue Underwear_52: 1899922208
+      Skyblue Underwear_53: 44845408
+      Skyblue Underwear_54: 265773000
+      Skyblue Underwear_55: -2124006381
+      Skyblue Underwear_60: -204778900
+      Skyblue Underwear_61: -462898124
+      Skyblue Underwear_62: -1331394831
+      Skyblue Underwear_63: 1699610270
+      Skyblue Underwear_64: -464240617
+      Skyblue Underwear_65: 278563640
+      Skyblue Underwear_66: 2115337567
+      Skyblue Underwear_67: -1031581449
+      Skyblue Underwear_68: -1292564027
+      Skyblue Underwear_69: -1084839009
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -34,6 +34,12 @@ public class PlayerHealth : MonoBehaviour
         movement = GetComponent<PlayerMovement>();
         playerAnim = GetComponent<PlayerAnimation>();
         sword = GetComponent<PlayerSword>();
+
+        // every player can be poisoned, so this script adds itself in every level
+        if (GetComponent<PlayerPoison>() == null)
+        {
+            gameObject.AddComponent<PlayerPoison>();
+        }
     }
 
     void Update()
@@ -69,6 +75,17 @@ public class PlayerHealth : MonoBehaviour
         movement.Knockback(new Vector2(direction * knockbackForce, knockbackForce * 0.6f), knockbackTime);
 
         StartCoroutine(HurtBlink(true));
+    }
+
+    // poison: no knockback and no blinking, and it always leaves her 1 health
+    public void TakePoisonDamage(int damage)
+    {
+        if (isDead || health <= 1)
+        {
+            return;
+        }
+        health = Mathf.Max(1, health - damage);
+        AudioManager.Play(Sound.Hurt);
     }
 
     // instant death (water, bottomless pits)
@@ -172,6 +189,11 @@ public class PlayerHealth : MonoBehaviour
     public int GetLives()
     {
         return lives;
+    }
+
+    public bool IsInvincible()
+    {
+        return isInvincible;
     }
 
     public bool IsDead()

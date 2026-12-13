@@ -73,7 +73,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -87,7 +87,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -108,10 +108,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -162,287 +162,265 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Furnace and Sawmill_0
+      name: Furnace_00
       rect:
         serializedVersion: 2
-        x: 9
-        y: 63
-        width: 46
-        height: 65
+        x: 0
+        y: 64
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c005371613fe97400800000000000000
-      internalID: 322551843701084172
+      spriteID: 143c95a7ff51e764bbc544fe69e6027e
+      internalID: -813044723
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Furnace and Sawmill_1
+      name: Furnace_01
       rect:
         serializedVersion: 2
-        x: 73
-        y: 63
-        width: 46
-        height: 65
+        x: 64
+        y: 64
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fd8e20449c740a3a0800000000000000
-      internalID: -6656241319498553121
+      spriteID: 7206bf2cf3ff7a44cab078e8770e0684
+      internalID: -2105357508
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Furnace and Sawmill_2
+      name: Furnace_02
       rect:
         serializedVersion: 2
-        x: 137
-        y: 63
-        width: 46
-        height: 65
+        x: 128
+        y: 64
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 703822a96a17a3850800000000000000
-      internalID: 6357518784351339271
+      spriteID: 029d15508f17e384e8a578aa8c747bb1
+      internalID: 1499442771
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Furnace and Sawmill_3
+      name: Furnace_03
       rect:
         serializedVersion: 2
-        x: 201
-        y: 63
-        width: 46
-        height: 65
+        x: 192
+        y: 64
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6eeef36b8d5a75fa0800000000000000
-      internalID: -5811994443909173530
+      spriteID: e626754b54363134c8a1167cea32207c
+      internalID: 393044053
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Furnace and Sawmill_4
+      name: Furnace_04
       rect:
         serializedVersion: 2
-        x: 265
-        y: 63
-        width: 46
-        height: 61
+        x: 256
+        y: 64
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 62d8559abafa18c10800000000000000
-      internalID: 2054116056872881446
+      spriteID: fd75e2ffa9d3a424bbc4340bc7dcf0e4
+      internalID: -1907348453
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Furnace and Sawmill_5
+      name: Furnace_05
       rect:
         serializedVersion: 2
-        x: 281
-        y: 122
-        width: 6
-        height: 6
+        x: 320
+        y: 64
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 78a936418a113a800800000000000000
-      internalID: 622360587101510279
+      spriteID: 042306fe21ddcf64a9efc67db0df553a
+      internalID: 782312345
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Furnace and Sawmill_6
+      name: Sawmill_00
       rect:
         serializedVersion: 2
-        x: 329
-        y: 63
-        width: 46
-        height: 65
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: fa84e94547bfe16c0800000000000000
-      internalID: -4170619727844063057
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Furnace and Sawmill_7
-      rect:
-        serializedVersion: 2
-        x: 3
+        x: 0
         y: 0
-        width: 59
-        height: 55
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6439afcbb360ef7a0800000000000000
-      internalID: -6341624371647704250
+      spriteID: 39dab09380b96df46ab8efadd4629d58
+      internalID: 297042611
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Furnace and Sawmill_8
+      name: Sawmill_01
       rect:
         serializedVersion: 2
-        x: 67
+        x: 64
         y: 0
-        width: 59
-        height: 55
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7ad7c4468f40ac110800000000000000
-      internalID: 1281842508821462439
+      spriteID: 2617d40ac3cac764b9418c8c406eeec2
+      internalID: -1706499830
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Furnace and Sawmill_9
+      name: Sawmill_02
       rect:
         serializedVersion: 2
-        x: 131
+        x: 128
         y: 0
-        width: 59
-        height: 55
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 934e585ca6af045f0800000000000000
-      internalID: -774343799420361671
+      spriteID: 8beeee568b9e2ae43a80ef91c748a696
+      internalID: -139308461
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Furnace and Sawmill_10
+      name: Sawmill_03
       rect:
         serializedVersion: 2
-        x: 195
+        x: 192
         y: 0
-        width: 59
-        height: 55
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 024615705ba7ee490800000000000000
-      internalID: -7715094193708637152
+      spriteID: 9ea4db2078e06c04dae679462c978111
+      internalID: 1879173002
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Furnace and Sawmill_11
+      name: Sawmill_04
       rect:
         serializedVersion: 2
-        x: 259
+        x: 256
         y: 0
-        width: 59
-        height: 55
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1aae6474c19d616d0800000000000000
-      internalID: -3019987784627197279
+      spriteID: 679e36c4e120b0446baa749c82247535
+      internalID: 657917290
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Furnace and Sawmill_12
+      name: Sawmill_05
       rect:
         serializedVersion: 2
-        x: 323
+        x: 320
         y: 0
-        width: 59
-        height: 55
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 032da524e96f34290800000000000000
-      internalID: -7907205361153945040
+      spriteID: 135f1baf6b1ceef439954268222437b3
+      internalID: 1426764473
       vertices: []
       indices: 
       edges: []
@@ -451,7 +429,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: ffab113d0fded074a95405fccae35984
     internalID: 0
     vertices: []
     indices: 
@@ -461,19 +439,18 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Furnace and Sawmill_0: 322551843701084172
-      Furnace and Sawmill_1: -6656241319498553121
-      Furnace and Sawmill_10: -7715094193708637152
-      Furnace and Sawmill_11: -3019987784627197279
-      Furnace and Sawmill_12: -7907205361153945040
-      Furnace and Sawmill_2: 6357518784351339271
-      Furnace and Sawmill_3: -5811994443909173530
-      Furnace and Sawmill_4: 2054116056872881446
-      Furnace and Sawmill_5: 622360587101510279
-      Furnace and Sawmill_6: -4170619727844063057
-      Furnace and Sawmill_7: -6341624371647704250
-      Furnace and Sawmill_8: 1281842508821462439
-      Furnace and Sawmill_9: -774343799420361671
+      Furnace_00: -813044723
+      Furnace_01: -2105357508
+      Furnace_02: 1499442771
+      Furnace_03: 393044053
+      Furnace_04: -1907348453
+      Furnace_05: 782312345
+      Sawmill_00: 297042611
+      Sawmill_01: -1706499830
+      Sawmill_02: -139308461
+      Sawmill_03: 1879173002
+      Sawmill_04: 657917290
+      Sawmill_05: 1426764473
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

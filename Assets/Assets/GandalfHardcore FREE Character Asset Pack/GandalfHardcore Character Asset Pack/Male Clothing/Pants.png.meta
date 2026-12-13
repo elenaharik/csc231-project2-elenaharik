@@ -169,7 +169,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -183,7 +183,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -204,10 +204,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -261,19 +261,19 @@ TextureImporter:
       name: Pants_0
       rect:
         serializedVersion: 2
-        x: 34
-        y: 385
-        width: 12
-        height: 18
+        x: 0
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c855e579aa9ff0b20800000000000000
+      spriteID: 35085d5453e5510469cda8dfa07209f1
       internalID: 3102973179360859532
       vertices: []
       indices: 
@@ -283,19 +283,19 @@ TextureImporter:
       name: Pants_1
       rect:
         serializedVersion: 2
-        x: 114
-        y: 385
-        width: 12
-        height: 18
+        x: 80
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 247f1d903dbc5cb20800000000000000
+      spriteID: 18eeeee1dec9cef4f977c7829ba570f1
       internalID: 3154151221306193730
       vertices: []
       indices: 
@@ -305,19 +305,19 @@ TextureImporter:
       name: Pants_2
       rect:
         serializedVersion: 2
-        x: 194
-        y: 385
-        width: 12
-        height: 18
+        x: 160
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: aa13c125aac38ca40800000000000000
+      spriteID: 8efd55a957e11784e84724c0990079fd
       internalID: 5388623656368484778
       vertices: []
       indices: 
@@ -327,19 +327,19 @@ TextureImporter:
       name: Pants_3
       rect:
         serializedVersion: 2
-        x: 274
-        y: 385
-        width: 12
-        height: 18
+        x: 240
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 81ee196ae90e18c30800000000000000
+      spriteID: 16efe174a6d35384f8e01d8e2d6bbce7
       internalID: 4360012886275386904
       vertices: []
       indices: 
@@ -349,130 +349,20 @@ TextureImporter:
       name: Pants_4
       rect:
         serializedVersion: 2
-        x: 354
-        y: 385
-        width: 12
-        height: 18
+        x: 320
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7a3e9cbf4a78ab4e0800000000000000
+      spriteID: 0fda010d026d73b40aaa1fd3303dcada
       internalID: -1965109144725101657
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Pants_5
-      rect:
-        serializedVersion: 2
-        x: 32
-        y: 321
-        width: 18
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a1f1cf6164f08f450800000000000000
-      internalID: 6122660487117938458
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Pants_6
-      rect:
-        serializedVersion: 2
-        x: 113
-        y: 321
-        width: 14
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4b80ea6cfa9ca9e90800000000000000
-      internalID: -7018075312513742668
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Pants_7
-      rect:
-        serializedVersion: 2
-        x: 194
-        y: 321
-        width: 11
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e663d1203956d31f0800000000000000
-      internalID: -1063582254919502226
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Pants_8
-      rect:
-        serializedVersion: 2
-        x: 274
-        y: 322
-        width: 10
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bdab6878c96141280800000000000000
-      internalID: -9073602487700243749
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Pants_9
-      rect:
-        serializedVersion: 2
-        x: 354
-        y: 321
-        width: 10
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4138d797addbe0ce0800000000000000
-      internalID: -1437002485045820652
       vertices: []
       indices: 
       edges: []
@@ -481,19 +371,19 @@ TextureImporter:
       name: Pants_10
       rect:
         serializedVersion: 2
-        x: 434
-        y: 321
-        width: 10
-        height: 18
+        x: 0
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 39d5735856e950f00800000000000000
+      spriteID: 2a415de14966c9e468a16eeb0915ceb9
       internalID: 1082445444316355987
       vertices: []
       indices: 
@@ -503,19 +393,19 @@ TextureImporter:
       name: Pants_11
       rect:
         serializedVersion: 2
-        x: 512
-        y: 321
-        width: 13
-        height: 19
+        x: 80
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 06b49a54d40da7ef0800000000000000
+      spriteID: 75478b49784cdc9489e89d5f89fc5372
       internalID: -109546210617373856
       vertices: []
       indices: 
@@ -525,19 +415,19 @@ TextureImporter:
       name: Pants_12
       rect:
         serializedVersion: 2
-        x: 592
-        y: 321
-        width: 15
-        height: 19
+        x: 160
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 91a28e1a517297c10800000000000000
+      spriteID: d14af3b04d442e84fb7080c1a30c7596
       internalID: 2051714079108114969
       vertices: []
       indices: 
@@ -547,19 +437,19 @@ TextureImporter:
       name: Pants_13
       rect:
         serializedVersion: 2
-        x: 31
-        y: 258
-        width: 21
-        height: 19
+        x: 240
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 48d406c8fd68fa100800000000000000
+      spriteID: 98bf7450d344cd34ea918e14ff094cac
       internalID: 121464009653243268
       vertices: []
       indices: 
@@ -569,19 +459,19 @@ TextureImporter:
       name: Pants_14
       rect:
         serializedVersion: 2
-        x: 114
-        y: 257
-        width: 16
-        height: 18
+        x: 320
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3347348d926b1ccd0800000000000000
+      spriteID: c54b4e088261dfa418fef7d3e5fd5b4e
       internalID: -2539548424022035405
       vertices: []
       indices: 
@@ -591,19 +481,19 @@ TextureImporter:
       name: Pants_15
       rect:
         serializedVersion: 2
-        x: 194
-        y: 257
-        width: 10
-        height: 19
+        x: 400
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7e838a7e9e2036240800000000000000
+      spriteID: 0b9cdfb11102cde49916c924cb94db58
       internalID: 4783670432834795751
       vertices: []
       indices: 
@@ -613,19 +503,19 @@ TextureImporter:
       name: Pants_16
       rect:
         serializedVersion: 2
-        x: 273
-        y: 257
-        width: 14
-        height: 20
+        x: 480
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 73d735884d6c7e7e0800000000000000
+      spriteID: 8cf80e0858e137244b1be3a4e1236f63
       internalID: -1736200515205497545
       vertices: []
       indices: 
@@ -635,64 +525,20 @@ TextureImporter:
       name: Pants_17
       rect:
         serializedVersion: 2
-        x: 352
-        y: 257
-        width: 18
-        height: 20
+        x: 560
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b88ecf7c362a6ef80800000000000000
+      spriteID: 3dd71eb3a148ea24189c2d52ed2775e5
       internalID: -8077590332201703285
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Pants_18
-      rect:
-        serializedVersion: 2
-        x: 432
-        y: 257
-        width: 12
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6663cc7a1049d56e0800000000000000
-      internalID: -1847157537320978842
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Pants_19
-      rect:
-        serializedVersion: 2
-        x: 511
-        y: 257
-        width: 18
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 40c76e966bbcfdc70800000000000000
-      internalID: 8998134564830739460
       vertices: []
       indices: 
       edges: []
@@ -701,19 +547,19 @@ TextureImporter:
       name: Pants_20
       rect:
         serializedVersion: 2
-        x: 590
-        y: 260
-        width: 19
-        height: 16
+        x: 0
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 26b0b04e2a5c89930800000000000000
+      spriteID: 38001792907c8e941a29679df9f22420
       internalID: 4150284360023214946
       vertices: []
       indices: 
@@ -723,19 +569,19 @@ TextureImporter:
       name: Pants_21
       rect:
         serializedVersion: 2
-        x: 30
-        y: 197
-        width: 18
-        height: 19
+        x: 80
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: febd365f4d926a210800000000000000
+      spriteID: d587d664fdc872c419b5698dd42099b2
       internalID: 1343807533443439599
       vertices: []
       indices: 
@@ -745,19 +591,19 @@ TextureImporter:
       name: Pants_22
       rect:
         serializedVersion: 2
-        x: 110
-        y: 197
-        width: 18
-        height: 19
+        x: 160
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 02f2f0747a8c3e590800000000000000
+      spriteID: 895de8a98daed29429d28bee3eeed6ac
       internalID: -7646047121567699168
       vertices: []
       indices: 
@@ -767,19 +613,19 @@ TextureImporter:
       name: Pants_23
       rect:
         serializedVersion: 2
-        x: 190
-        y: 197
-        width: 18
-        height: 19
+        x: 240
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 453bcce9ac1914680800000000000000
+      spriteID: ec5f06ffcedeea54ba8a977605603fa0
       internalID: -8772570299707378860
       vertices: []
       indices: 
@@ -789,19 +635,19 @@ TextureImporter:
       name: Pants_24
       rect:
         serializedVersion: 2
-        x: 270
-        y: 196
-        width: 18
-        height: 20
+        x: 320
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b48f8cc03f63af440800000000000000
+      spriteID: f4376f5893664f64ba967cfa1ecfbfae
       internalID: 4970345556276213835
       vertices: []
       indices: 
@@ -811,19 +657,19 @@ TextureImporter:
       name: Pants_25
       rect:
         serializedVersion: 2
-        x: 29
-        y: 133
-        width: 14
-        height: 18
+        x: 400
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 08694f50a4c26cb50800000000000000
+      spriteID: ddb698caabc39e548b4c0ab3f869f16a
       internalID: 6613021799279269504
       vertices: []
       indices: 
@@ -833,19 +679,19 @@ TextureImporter:
       name: Pants_26
       rect:
         serializedVersion: 2
-        x: 109
-        y: 133
-        width: 14
-        height: 18
+        x: 480
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 11476f28058bbf160800000000000000
+      spriteID: 4ed0fe7801f9d6342bc139bd148ef746
       internalID: 7060439496767468561
       vertices: []
       indices: 
@@ -855,64 +701,20 @@ TextureImporter:
       name: Pants_27
       rect:
         serializedVersion: 2
-        x: 189
-        y: 133
-        width: 14
-        height: 18
+        x: 560
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3eca04d30f9a22b10800000000000000
+      spriteID: bfd4feedb508779468460619ccba3021
       internalID: 1955312037517110499
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Pants_28
-      rect:
-        serializedVersion: 2
-        x: 269
-        y: 133
-        width: 14
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 19d33d1d694d19a30800000000000000
-      internalID: 4220388070053330321
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Pants_29
-      rect:
-        serializedVersion: 2
-        x: 34
-        y: 65
-        width: 12
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b3eb790a352efeb70800000000000000
-      internalID: 8930605434903445051
       vertices: []
       indices: 
       edges: []
@@ -921,19 +723,19 @@ TextureImporter:
       name: Pants_30
       rect:
         serializedVersion: 2
-        x: 114
-        y: 65
-        width: 13
-        height: 19
+        x: 0
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 84e81c674919079a0800000000000000
+      spriteID: 32512d15feb1d5d46a33f4c79b7e210c
       internalID: -6237325417074553272
       vertices: []
       indices: 
@@ -943,19 +745,19 @@ TextureImporter:
       name: Pants_31
       rect:
         serializedVersion: 2
-        x: 195
-        y: 65
-        width: 15
-        height: 20
+        x: 80
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b7a9437794e59c640800000000000000
+      spriteID: 8e9d2968998cd194386084df7953f52d
       internalID: 5100711722599357051
       vertices: []
       indices: 
@@ -965,19 +767,19 @@ TextureImporter:
       name: Pants_32
       rect:
         serializedVersion: 2
-        x: 275
-        y: 65
-        width: 15
-        height: 20
+        x: 160
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 984c1ca2b9079af90800000000000000
+      spriteID: fcca3aa6123d0b34586339835bb53d92
       internalID: -6941893538875325303
       vertices: []
       indices: 
@@ -987,152 +789,20 @@ TextureImporter:
       name: Pants_33
       rect:
         serializedVersion: 2
-        x: 354
-        y: 65
-        width: 12
-        height: 18
+        x: 240
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 77407d8b7fc448450800000000000000
+      spriteID: 79fd48b162f202c43b818df11d5dc821
       internalID: 6090077222953485431
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Pants_34
-      rect:
-        serializedVersion: 2
-        x: 434
-        y: 65
-        width: 12
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3f75ddf4286c83240800000000000000
-      internalID: 4771782068186994675
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Pants_35
-      rect:
-        serializedVersion: 2
-        x: 34
-        y: 1
-        width: 12
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ecd62e38a8b4bad70800000000000000
-      internalID: 9055414534048738766
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Pants_36
-      rect:
-        serializedVersion: 2
-        x: 112
-        y: 0
-        width: 12
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2d9846ee9ebce95f0800000000000000
-      internalID: -747936282509538862
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Pants_37
-      rect:
-        serializedVersion: 2
-        x: 188
-        y: 0
-        width: 16
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a894085034cc6e3d0800000000000000
-      internalID: -3177627898836137590
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Pants_38
-      rect:
-        serializedVersion: 2
-        x: 268
-        y: 0
-        width: 15
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0244d930cbf745a80800000000000000
-      internalID: -8479011752940583904
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Pants_39
-      rect:
-        serializedVersion: 2
-        x: 348
-        y: 0
-        width: 15
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c62cff9ce3b556ca0800000000000000
-      internalID: -6024308601303088532
       vertices: []
       indices: 
       edges: []
@@ -1141,19 +811,19 @@ TextureImporter:
       name: Pants_40
       rect:
         serializedVersion: 2
-        x: 426
-        y: 0
-        width: 17
-        height: 11
+        x: 0
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7586d24bcd16612c0800000000000000
+      spriteID: 3597ae5ad1d7f2d4088cfb1224365ecf
       internalID: -4461270780320323497
       vertices: []
       indices: 
@@ -1163,19 +833,19 @@ TextureImporter:
       name: Pants_41
       rect:
         serializedVersion: 2
-        x: 505
-        y: 0
-        width: 18
-        height: 12
+        x: 80
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 31594a1ad79dd5dc0800000000000000
+      spriteID: b4673c545047ec84c8c02afc018fadbc
       internalID: -3648520989494176493
       vertices: []
       indices: 
@@ -1185,19 +855,19 @@ TextureImporter:
       name: Pants_42
       rect:
         serializedVersion: 2
-        x: 589
-        y: 0
-        width: 15
-        height: 7
+        x: 160
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 00170061420bffd10800000000000000
+      spriteID: 130826cc8519bc9418f837bc06890e6a
       internalID: 2161640015195566336
       vertices: []
       indices: 
@@ -1207,42 +877,372 @@ TextureImporter:
       name: Pants_43
       rect:
         serializedVersion: 2
-        x: 670
-        y: 0
-        width: 14
-        height: 6
+        x: 240
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 539c051adc37f4a90800000000000000
+      spriteID: 9dc0c3d4fb6564142b86832e5bfb441e
       internalID: -7327510741696591563
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Pants_44
+      name: Pants_50
       rect:
         serializedVersion: 2
-        x: 749
-        y: 0
-        width: 15
-        height: 7
+        x: 0
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1af2d1a08b5657f10800000000000000
-      internalID: 2266829828568985505
+      spriteID: a4106a9808793644886ae789a7a1cf9c
+      internalID: -519522352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pants_51
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94ba1d96e5014964d92fddeeff761f34
+      internalID: 1432292405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pants_52
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e0fbc5236ff8274bb2baa16e6ecf2bd
+      internalID: 1644896009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pants_53
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60970c314ed1aef479f376ab07cd4b37
+      internalID: 1019814721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pants_54
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36a7496e9e3e0e4479a0f57a6730e189
+      internalID: -161522949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pants_55
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 64
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a09663a285917644a8b53403be76da2
+      internalID: 901991536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pants_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75408b676c5a7fe448e16193eec36fb9
+      internalID: 215103879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pants_61
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e210c4e20f3e6d84eb3aca6d8a72c634
+      internalID: 205832760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pants_62
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0945c9054bfba25418fcb78d87478395
+      internalID: -38482199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pants_63
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c93c67ac1ad564f4683c821be18a0069
+      internalID: 5839293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pants_64
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3def80c5d5bbe3469e1897cf97366f1
+      internalID: 1382375762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pants_65
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6c6bcddc69ad604d987be26503ab421
+      internalID: 658099686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pants_66
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7978ef423aaba444ca8391c8528f59b8
+      internalID: 1146141265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pants_67
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23cf0e1dc2b1ea243ae694ecc3ca62d6
+      internalID: -1186987307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pants_68
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6138daa270ecc634884f68773ae7f5b3
+      internalID: 1116182218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pants_69
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7004a1783c4d7b4fa433db9579779ee
+      internalID: -83244486
       vertices: []
       indices: 
       edges: []
@@ -1251,7 +1251,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 52b9cf48f32f65745aee0a353303b4b1
     internalID: 0
     vertices: []
     indices: 
@@ -1271,8 +1271,6 @@ TextureImporter:
       Pants_15: 4783670432834795751
       Pants_16: -1736200515205497545
       Pants_17: -8077590332201703285
-      Pants_18: -1847157537320978842
-      Pants_19: 8998134564830739460
       Pants_2: 5388623656368484778
       Pants_20: 4150284360023214946
       Pants_21: 1343807533443439599
@@ -1282,30 +1280,32 @@ TextureImporter:
       Pants_25: 6613021799279269504
       Pants_26: 7060439496767468561
       Pants_27: 1955312037517110499
-      Pants_28: 4220388070053330321
-      Pants_29: 8930605434903445051
       Pants_3: 4360012886275386904
       Pants_30: -6237325417074553272
       Pants_31: 5100711722599357051
       Pants_32: -6941893538875325303
       Pants_33: 6090077222953485431
-      Pants_34: 4771782068186994675
-      Pants_35: 9055414534048738766
-      Pants_36: -747936282509538862
-      Pants_37: -3177627898836137590
-      Pants_38: -8479011752940583904
-      Pants_39: -6024308601303088532
       Pants_4: -1965109144725101657
       Pants_40: -4461270780320323497
       Pants_41: -3648520989494176493
       Pants_42: 2161640015195566336
       Pants_43: -7327510741696591563
-      Pants_44: 2266829828568985505
-      Pants_5: 6122660487117938458
-      Pants_6: -7018075312513742668
-      Pants_7: -1063582254919502226
-      Pants_8: -9073602487700243749
-      Pants_9: -1437002485045820652
+      Pants_50: -519522352
+      Pants_51: 1432292405
+      Pants_52: 1644896009
+      Pants_53: 1019814721
+      Pants_54: -161522949
+      Pants_55: 901991536
+      Pants_60: 215103879
+      Pants_61: 205832760
+      Pants_62: -38482199
+      Pants_63: 5839293
+      Pants_64: 1382375762
+      Pants_65: 658099686
+      Pants_66: 1146141265
+      Pants_67: -1186987307
+      Pants_68: 1116182218
+      Pants_69: -83244486
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

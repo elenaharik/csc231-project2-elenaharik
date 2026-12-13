@@ -58,7 +58,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -72,7 +72,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -93,10 +93,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -150,19 +150,19 @@ TextureImporter:
       name: Enemy3-Idle_0
       rect:
         serializedVersion: 2
-        x: 10
-        y: 6
-        width: 43
-        height: 55
+        x: 0
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9fba92e1f63d1e3c0800000000000000
+      spriteID: 1f9e6b4100c534f4cb315e75d23d1c79
       internalID: -4331948892352828423
       vertices: []
       indices: 
@@ -172,19 +172,19 @@ TextureImporter:
       name: Enemy3-Idle_1
       rect:
         serializedVersion: 2
-        x: 74
-        y: 5
-        width: 43
-        height: 55
+        x: 64
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2d84d2c306a79d7e0800000000000000
+      spriteID: aad999c6f28af6640ab028778389e109
       internalID: -1740225227256936238
       vertices: []
       indices: 
@@ -194,19 +194,19 @@ TextureImporter:
       name: Enemy3-Idle_2
       rect:
         serializedVersion: 2
-        x: 138
-        y: 4
-        width: 43
-        height: 55
+        x: 128
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: de2c34b49d9714830800000000000000
+      spriteID: e8e4136ad0730db4886cc445e7776411
       internalID: 4053655113787753197
       vertices: []
       indices: 
@@ -216,19 +216,19 @@ TextureImporter:
       name: Enemy3-Idle_3
       rect:
         serializedVersion: 2
-        x: 202
-        y: 3
-        width: 43
-        height: 55
+        x: 192
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 16f18edde9b3d9980800000000000000
+      spriteID: 9c05f6d05ff4edb4bab1ffc09ac84403
       internalID: -8530596565656002719
       vertices: []
       indices: 
@@ -238,19 +238,19 @@ TextureImporter:
       name: Enemy3-Idle_4
       rect:
         serializedVersion: 2
-        x: 266
-        y: 4
-        width: 43
-        height: 55
+        x: 256
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: cc3251ba8e93bfa10800000000000000
+      spriteID: 3963d73cd7169df45be10600aa501404
       internalID: 1944211335605986252
       vertices: []
       indices: 
@@ -260,19 +260,19 @@ TextureImporter:
       name: Enemy3-Idle_5
       rect:
         serializedVersion: 2
-        x: 330
-        y: 6
-        width: 43
-        height: 55
+        x: 320
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e57216b5874011f90800000000000000
+      spriteID: 02f8a55937795e24bb06d7873deb011c
       internalID: -6984796632099248290
       vertices: []
       indices: 
@@ -282,19 +282,19 @@ TextureImporter:
       name: Enemy3-Idle_6
       rect:
         serializedVersion: 2
-        x: 394
-        y: 7
-        width: 43
-        height: 55
+        x: 384
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fd8ced203274bd4a0800000000000000
+      spriteID: 891e0794eb7d05c428d8a3e1222d76d9
       internalID: -6567577415892154145
       vertices: []
       indices: 
@@ -304,19 +304,19 @@ TextureImporter:
       name: Enemy3-Idle_7
       rect:
         serializedVersion: 2
-        x: 458
-        y: 8
-        width: 43
-        height: 54
+        x: 448
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 44c53bc5f35a284f0800000000000000
+      spriteID: 196d9c117c6e4a242a93bade961de41a
       internalID: -827917689925968828
       vertices: []
       indices: 
@@ -326,7 +326,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 8a8eab0d340879142aefeca9854b8c4f
     internalID: 0
     vertices: []
     indices: 

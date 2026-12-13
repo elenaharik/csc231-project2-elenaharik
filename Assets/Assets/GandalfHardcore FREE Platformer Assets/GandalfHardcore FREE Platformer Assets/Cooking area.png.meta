@@ -70,7 +70,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -84,7 +84,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -105,10 +105,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -159,265 +159,265 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Cooking area_0
+      name: CookingArea_00
       rect:
         serializedVersion: 2
         x: 0
         y: 0
         width: 64
-        height: 31
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 71a9d0456bf9ecdb0800000000000000
-      internalID: -4769699349895734761
+      spriteID: 700e08ecd0b19be48840110080cfdca5
+      internalID: 4047375
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Cooking area_1
+      name: CookingArea_01
       rect:
         serializedVersion: 2
         x: 64
         y: 0
         width: 64
-        height: 31
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4304469dfb195e750800000000000000
-      internalID: 6333628704138477620
+      spriteID: 04d95ee2a5b98d540acd7e07c9797a29
+      internalID: 1695755933
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Cooking area_2
+      name: CookingArea_02
       rect:
         serializedVersion: 2
         x: 128
         y: 0
         width: 64
-        height: 32
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e1d8709faa8d41f00800000000000000
-      internalID: 1086731638937193758
+      spriteID: fa2f03a38021a184cac35f213219acbe
+      internalID: -619292450
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Cooking area_3
+      name: CookingArea_03
       rect:
         serializedVersion: 2
         x: 192
         y: 0
         width: 64
-        height: 33
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e3684a8f50aebdd60800000000000000
-      internalID: 7916178081401046590
+      spriteID: 9f0797347b2e46740b32abdc6d6d433c
+      internalID: -258748357
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Cooking area_4
+      name: CookingArea_04
       rect:
         serializedVersion: 2
         x: 256
         y: 0
         width: 64
-        height: 34
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 90dfda2562207ab30800000000000000
-      internalID: 4298406732967574793
+      spriteID: f408d0b4d95c4e7499d7b33cb3e99c9a
+      internalID: -1059331251
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Cooking area_5
+      name: CookingArea_05
       rect:
         serializedVersion: 2
         x: 320
         y: 0
         width: 64
-        height: 34
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 704f4b09eefbefaa0800000000000000
-      internalID: -6125247411826396153
+      spriteID: f64659f11bc38144fb3b4f086e37681c
+      internalID: 1299460053
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Cooking area_6
+      name: CookingArea_06
       rect:
         serializedVersion: 2
         x: 384
         y: 0
         width: 64
-        height: 35
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7f3342535496f37c0800000000000000
-      internalID: -4089434190663896073
+      spriteID: d1032246cd067b1429ba84c3e03f8587
+      internalID: 1144164456
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Cooking area_7
+      name: CookingArea_07
       rect:
         serializedVersion: 2
         x: 448
         y: 0
         width: 64
-        height: 35
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: abe595ab168700630800000000000000
-      internalID: 3891242439181688506
+      spriteID: f41a8c2975105544cb55518a80106124
+      internalID: -1069149190
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Cooking area_8
+      name: CookingArea_08
       rect:
         serializedVersion: 2
         x: 512
         y: 0
         width: 64
-        height: 36
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9644db5296d1d9eb0800000000000000
-      internalID: -4711577297717738391
+      spriteID: 9f4dbd7844808984ba6f1d6940134b32
+      internalID: -1933689942
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Cooking area_9
+      name: CookingArea_09
       rect:
         serializedVersion: 2
         x: 576
         y: 0
         width: 64
-        height: 37
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9d17a1497392ad860800000000000000
-      internalID: 7555396643552129497
+      spriteID: d3ee3cb9e03b21a498a92a437b7a6cb6
+      internalID: 1216030360
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Cooking area_10
+      name: CookingArea_10
       rect:
         serializedVersion: 2
         x: 640
         y: 0
         width: 64
-        height: 31
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0a889f326893a18b0800000000000000
-      internalID: -5180765173044377440
+      spriteID: 27032ec49e72cc34887c7275936d70d8
+      internalID: -595977136
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Cooking area_11
+      name: CookingArea_11
       rect:
         serializedVersion: 2
         x: 704
         y: 0
         width: 64
-        height: 31
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 334ee5530040d3a10800000000000000
-      internalID: 1890671817507398707
+      spriteID: 5763174a02a74704da26d701568620a8
+      internalID: 1063851563
       vertices: []
       indices: 
       edges: []
@@ -426,7 +426,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 6393b28796e0f9447b0744246e27c084
     internalID: 0
     vertices: []
     indices: 
@@ -436,18 +436,18 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Cooking area_0: -4769699349895734761
-      Cooking area_1: 6333628704138477620
-      Cooking area_10: -5180765173044377440
-      Cooking area_11: 1890671817507398707
-      Cooking area_2: 1086731638937193758
-      Cooking area_3: 7916178081401046590
-      Cooking area_4: 4298406732967574793
-      Cooking area_5: -6125247411826396153
-      Cooking area_6: -4089434190663896073
-      Cooking area_7: 3891242439181688506
-      Cooking area_8: -4711577297717738391
-      Cooking area_9: 7555396643552129497
+      CookingArea_00: 4047375
+      CookingArea_01: 1695755933
+      CookingArea_02: -619292450
+      CookingArea_03: -258748357
+      CookingArea_04: -1059331251
+      CookingArea_05: 1299460053
+      CookingArea_06: 1144164456
+      CookingArea_07: -1069149190
+      CookingArea_08: -1933689942
+      CookingArea_09: 1216030360
+      CookingArea_10: -595977136
+      CookingArea_11: 1063851563
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

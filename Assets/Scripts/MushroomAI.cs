@@ -4,6 +4,9 @@ using UnityEngine;
 // - walks back and forth, turns around at edges and walls
 // - when the player is close, it walks toward her
 // - when she is in reach, it attacks
+// The autumn mushroom uses this script too, with "Poisonous" ticked:
+// - its hits also poison her
+// - from far away it throws poison spores (she can parry them, see Parry)
 // Needs: Rigidbody2D, Animator (Idle, Run, Attack, Hit, Die), EnemyHealth
 public class MushroomAI : MonoBehaviour
 {
@@ -24,6 +27,14 @@ public class MushroomAI : MonoBehaviour
     public float hitDelay = 0.5f;       // when in the animation the hit happens
     public float attackCooldown = 1f;
 
+    [Header("Poison (autumn mushroom)")]
+    public bool poisonous = false;
+    public GameObject sporePrefab;
+    public float throwRange = 8f;        // throws when she is closer than this...
+    public float throwMinDistance = 3f;  // ...but further than this (closer = it walks and hits)
+    public float throwCooldown = 3f;
+    public float sporeFlightTime = 1f;   // seconds until the spore reaches her (bigger = easier to dodge)
+
     private Transform player;
     private PlayerHealth playerHealth;
     private Rigidbody2D rb;
@@ -35,6 +46,8 @@ public class MushroomAI : MonoBehaviour
     private string currentState;
     private bool isAttacking;
     private bool hasHit;
+    private bool isThrowing;     // this attack is a spore throw, not a hit
+    private float throwTimer = 1f;
     private float attackTimer;
     private float cooldownTimer;
     private float dustTimer;
@@ -73,6 +86,7 @@ public class MushroomAI : MonoBehaviour
         }
 
         cooldownTimer -= Time.deltaTime;
+        throwTimer -= Time.deltaTime;
 
         // ----- attacking -----
         if (isAttacking)
@@ -83,7 +97,14 @@ public class MushroomAI : MonoBehaviour
             if (!hasHit && attackTimer >= hitDelay)
             {
                 hasHit = true;
-                TryHitPlayer();
+                if (isThrowing)
+                {
+                    ThrowSpore();
+                }
+                else
+                {
+                    TryHitPlayer();
+                }
             }
 
             if (attackTimer >= attackDuration)
@@ -91,6 +112,17 @@ public class MushroomAI : MonoBehaviour
                 isAttacking = false;
                 cooldownTimer = attackCooldown;
             }
+            return;
+        }
+
+        // ----- throwing poison -----
+        if (poisonous && throwTimer <= 0 && CanThrow())
+        {
+            direction = player.position.x > transform.position.x ? 1 : -1;
+            UpdateFacing();
+            throwTimer = throwCooldown;
+            StartAttack();
+            isThrowing = true;
             return;
         }
 
@@ -182,9 +214,36 @@ public class MushroomAI : MonoBehaviour
         return distanceX < chaseRange && distanceY < 1.5f;
     }
 
+    bool CanThrow()
+    {
+        if (player == null || playerHealth.IsDead())
+        {
+            return false;
+        }
+        float distance = Vector2.Distance(player.position, transform.position);
+        return distance < throwRange && distance > throwMinDistance;
+    }
+
+    void ThrowSpore()
+    {
+        Vector2 start = transform.position;
+        GameObject spore = Instantiate(sporePrefab, start, Quaternion.identity);
+        Rigidbody2D sporeBody = spore.GetComponent<Rigidbody2D>();
+
+        // Physics: distance = speed * time + 1/2 * gravity * time^2
+        // We know the distance and the time, so we solve for the speed.
+        Vector2 distance = (Vector2)player.position - start;
+        Vector2 gravity = Physics2D.gravity * sporeBody.gravityScale;
+        float t = sporeFlightTime;
+        sporeBody.linearVelocity = (distance - 0.5f * gravity * t * t) / t;
+
+        spore.GetComponent<Parry>().SetThrower(health); // so a parry sends it back here
+    }
+
     void StartAttack()
     {
         isAttacking = true;
+        isThrowing = false;
         hasHit = false;
         attackTimer = 0;
         currentSpeed = 0;
@@ -209,7 +268,14 @@ public class MushroomAI : MonoBehaviour
 
         if (inReach && inFront)
         {
+            bool safe = playerHealth.IsInvincible(); // her safe time after a hit
             playerHealth.TakeDamage(damage, transform.position);
+
+            PlayerPoison poison = player.GetComponent<PlayerPoison>();
+            if (poisonous && !safe && poison != null)
+            {
+                poison.StartPoison();
+            }
         }
     }
 

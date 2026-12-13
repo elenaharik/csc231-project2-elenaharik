@@ -223,7 +223,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -237,7 +237,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -258,10 +258,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -315,19 +315,19 @@ TextureImporter:
       name: Boots_0
       rect:
         serializedVersion: 2
-        x: 33
-        y: 383
-        width: 7
-        height: 10
+        x: 0
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 541784796b6daad60800000000000000
+      spriteID: 706b3d3a2214c194aa0dba0b9e94af91
       internalID: 7902364575885455685
       vertices: []
       indices: 
@@ -337,19 +337,19 @@ TextureImporter:
       name: Boots_1
       rect:
         serializedVersion: 2
-        x: 40
-        y: 383
-        width: 7
-        height: 10
+        x: 80
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 98728b47df83a1e10800000000000000
+      spriteID: 73d7b4e012575034cba641db9f2dea04
       internalID: 2169108831768422281
       vertices: []
       indices: 
@@ -359,19 +359,19 @@ TextureImporter:
       name: Boots_2
       rect:
         serializedVersion: 2
-        x: 113
-        y: 383
-        width: 7
-        height: 10
+        x: 160
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7abdc170fe445f520800000000000000
+      spriteID: d0a0c1d09f38b984e98961fc216ee898
       internalID: 2735168142104648615
       vertices: []
       indices: 
@@ -381,19 +381,19 @@ TextureImporter:
       name: Boots_3
       rect:
         serializedVersion: 2
-        x: 120
-        y: 383
-        width: 7
-        height: 10
+        x: 240
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 67b72e051c9ca8870800000000000000
+      spriteID: 410a1b7815822a14493f24c27e8b861a
       internalID: 8685976663460313974
       vertices: []
       indices: 
@@ -403,130 +403,20 @@ TextureImporter:
       name: Boots_4
       rect:
         serializedVersion: 2
-        x: 193
-        y: 383
-        width: 7
-        height: 10
+        x: 320
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9d49763e38d543980800000000000000
+      spriteID: ca86423398eb55947865ab880dee9870
       internalID: -8560114170687154983
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Boots_5
-      rect:
-        serializedVersion: 2
-        x: 200
-        y: 383
-        width: 7
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 51e6c4390234e1dc0800000000000000
-      internalID: -3666419239443730923
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Boots_6
-      rect:
-        serializedVersion: 2
-        x: 273
-        y: 383
-        width: 7
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f2d5e091baf4d9d10800000000000000
-      internalID: 2133949394721856815
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Boots_7
-      rect:
-        serializedVersion: 2
-        x: 280
-        y: 383
-        width: 7
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9e94fb5ce8cfc6c70800000000000000
-      internalID: 8965818648321018345
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Boots_8
-      rect:
-        serializedVersion: 2
-        x: 353
-        y: 383
-        width: 7
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 93e7924332a59d550800000000000000
-      internalID: 6186074670415576633
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Boots_9
-      rect:
-        serializedVersion: 2
-        x: 360
-        y: 383
-        width: 7
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 11d80052131c15f00800000000000000
-      internalID: 1103875800500833553
       vertices: []
       indices: 
       edges: []
@@ -535,19 +425,19 @@ TextureImporter:
       name: Boots_10
       rect:
         serializedVersion: 2
-        x: 31
-        y: 319
-        width: 7
-        height: 10
+        x: 0
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8cded1dcc3ecb3f20800000000000000
+      spriteID: 13e24ba37ef606b4fbad6ee9bc1ea6ea
       internalID: 3403540703943192008
       vertices: []
       indices: 
@@ -557,19 +447,19 @@ TextureImporter:
       name: Boots_11
       rect:
         serializedVersion: 2
-        x: 42
-        y: 319
-        width: 8
-        height: 10
+        x: 80
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 61ffc3fc7fa125820800000000000000
+      spriteID: 6177be368d0aa9640bda226fdda013a0
       internalID: 2905414361243516694
       vertices: []
       indices: 
@@ -579,19 +469,19 @@ TextureImporter:
       name: Boots_12
       rect:
         serializedVersion: 2
-        x: 112
-        y: 319
-        width: 7
-        height: 10
+        x: 160
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e868e35d67e196d30800000000000000
+      spriteID: b5e478c222f4f18458c38aa3c80799c9
       internalID: 4425101604600841870
       vertices: []
       indices: 
@@ -601,19 +491,19 @@ TextureImporter:
       name: Boots_13
       rect:
         serializedVersion: 2
-        x: 120
+        x: 240
         y: 320
-        width: 8
-        height: 9
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bc5418e05b4ccaad0800000000000000
+      spriteID: ac5fe06cf02a12649b509e7b3a53917b
       internalID: -2689558595535551029
       vertices: []
       indices: 
@@ -623,19 +513,19 @@ TextureImporter:
       name: Boots_14
       rect:
         serializedVersion: 2
-        x: 194
-        y: 319
-        width: 6
-        height: 10
+        x: 320
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 54bc98cdf5078dfe0800000000000000
+      spriteID: d1590cc06051a0f45a45c7d812a4ec4a
       internalID: -1164056946651051195
       vertices: []
       indices: 
@@ -645,19 +535,19 @@ TextureImporter:
       name: Boots_15
       rect:
         serializedVersion: 2
-        x: 199
-        y: 321
-        width: 7
-        height: 8
+        x: 400
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: cf50ee94ed51d85d0800000000000000
+      spriteID: 79b3a52f669023b42b78dcdc511ffb05
       internalID: -3058764527447439876
       vertices: []
       indices: 
@@ -667,19 +557,19 @@ TextureImporter:
       name: Boots_16
       rect:
         serializedVersion: 2
-        x: 277
+        x: 480
         y: 320
-        width: 7
-        height: 9
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 06243cc38181715d0800000000000000
+      spriteID: 1d29ce60013e0d84fb4f0b255a53ece3
       internalID: -3091976126788844960
       vertices: []
       indices: 
@@ -689,64 +579,20 @@ TextureImporter:
       name: Boots_17
       rect:
         serializedVersion: 2
-        x: 356
-        y: 319
-        width: 9
-        height: 10
+        x: 560
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4c5bbc04315160850800000000000000
+      spriteID: 852b57e9cf81d3742bb6d02591fea6b9
       internalID: 6342780297633576388
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Boots_18
-      rect:
-        serializedVersion: 2
-        x: 436
-        y: 255
-        width: 9
-        height: 74
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 682b3b2601d736220800000000000000
-      internalID: 2477961729312797318
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Boots_19
-      rect:
-        serializedVersion: 2
-        x: 513
-        y: 321
-        width: 6
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2c5a289bb4bf594c0800000000000000
-      internalID: -4281239568092322366
       vertices: []
       indices: 
       edges: []
@@ -755,19 +601,19 @@ TextureImporter:
       name: Boots_20
       rect:
         serializedVersion: 2
-        x: 519
-        y: 319
-        width: 6
-        height: 10
+        x: 0
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2f3fd4b94777c7060800000000000000
+      spriteID: 90e18d471fe14234c866ba14ff25e3a6
       internalID: 6952563267458692082
       vertices: []
       indices: 
@@ -777,19 +623,19 @@ TextureImporter:
       name: Boots_21
       rect:
         serializedVersion: 2
-        x: 592
-        y: 320
-        width: 7
-        height: 9
+        x: 80
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 03fa681b08bb0fcb0800000000000000
+      spriteID: a8039e51889643e4a9e3ff554ea9ec7c
       internalID: -4832156238759940304
       vertices: []
       indices: 
@@ -799,19 +645,19 @@ TextureImporter:
       name: Boots_22
       rect:
         serializedVersion: 2
-        x: 601
-        y: 319
-        width: 7
-        height: 10
+        x: 160
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: abf48b8fe877e54f0800000000000000
+      spriteID: 0cbf8f786cac5334c8329be1b611fe81
       internalID: -838101024702443590
       vertices: []
       indices: 
@@ -821,19 +667,19 @@ TextureImporter:
       name: Boots_23
       rect:
         serializedVersion: 2
-        x: 28
-        y: 255
-        width: 9
-        height: 11
+        x: 240
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1fd7d4db8551edd70800000000000000
+      spriteID: 034548988f45a0a448f54b282d17641a
       internalID: 9069710170448035313
       vertices: []
       indices: 
@@ -843,19 +689,19 @@ TextureImporter:
       name: Boots_24
       rect:
         serializedVersion: 2
-        x: 44
-        y: 261
-        width: 10
-        height: 7
+        x: 320
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 345b499ada160b5c0800000000000000
+      spriteID: c2d4038ffe08b40428851acff264076a
       internalID: -4201751053834341053
       vertices: []
       indices: 
@@ -865,19 +711,19 @@ TextureImporter:
       name: Boots_25
       rect:
         serializedVersion: 2
-        x: 113
-        y: 255
-        width: 18
-        height: 12
+        x: 400
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 28d2e859de55c9130800000000000000
+      spriteID: 4915eb041b30eeb438db346272564259
       internalID: 3574826683130064258
       vertices: []
       indices: 
@@ -887,19 +733,19 @@ TextureImporter:
       name: Boots_26
       rect:
         serializedVersion: 2
-        x: 196
-        y: 255
-        width: 9
-        height: 13
+        x: 480
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d5b6bc8c10f35f540800000000000000
+      spriteID: 4bea3f2839daec4479af8a7e36648741
       internalID: 5041004634807429981
       vertices: []
       indices: 
@@ -909,64 +755,20 @@ TextureImporter:
       name: Boots_27
       rect:
         serializedVersion: 2
-        x: 275
-        y: 259
-        width: 6
-        height: 9
+        x: 560
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8e9a6c4c29cf14ca0800000000000000
+      spriteID: 878d9d4dffb19d14d854610d6ba88837
       internalID: -6034264318402975256
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Boots_28
-      rect:
-        serializedVersion: 2
-        x: 281
-        y: 255
-        width: 6
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d1a3d506ae6fa8f40800000000000000
-      internalID: 5731664962281880093
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Boots_29
-      rect:
-        serializedVersion: 2
-        x: 349
-        y: 255
-        width: 9
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 83d08b7fee888e090800000000000000
-      internalID: -8004997777711428296
       vertices: []
       indices: 
       edges: []
@@ -975,19 +777,19 @@ TextureImporter:
       name: Boots_30
       rect:
         serializedVersion: 2
-        x: 362
-        y: 257
-        width: 10
-        height: 8
+        x: 0
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 178172bc1fc90d440800000000000000
+      spriteID: 5805e514929e81045b2e3351bf565de3
       internalID: 4958635752044304497
       vertices: []
       indices: 
@@ -997,19 +799,19 @@ TextureImporter:
       name: Boots_31
       rect:
         serializedVersion: 2
-        x: 513
-        y: 260
-        width: 8
-        height: 7
+        x: 80
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e7be9dfa1ff19e3f0800000000000000
+      spriteID: 9f24f436f5c4f444cb71a22eeeacc521
       internalID: -871129930021606530
       vertices: []
       indices: 
@@ -1019,19 +821,19 @@ TextureImporter:
       name: Boots_32
       rect:
         serializedVersion: 2
-        x: 516
-        y: 0
-        width: 253
-        height: 266
+        x: 160
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 45e4822602317f9c0800000000000000
+      spriteID: 2a0201f63245e9545b28322d2fece7f2
       internalID: -3893622323031814572
       vertices: []
       indices: 
@@ -1041,152 +843,20 @@ TextureImporter:
       name: Boots_33
       rect:
         serializedVersion: 2
-        x: 523
-        y: 255
-        width: 6
-        height: 10
+        x: 240
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 046364968dbbfd6c0800000000000000
+      spriteID: d5978c3f2f708684097db3d2448f0c03
       internalID: -4116364996239804864
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Boots_34
-      rect:
-        serializedVersion: 2
-        x: 590
-        y: 258
-        width: 7
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f7dedded96b0d6a00800000000000000
-      internalID: 751269262179298687
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Boots_35
-      rect:
-        serializedVersion: 2
-        x: 34
-        y: 199
-        width: 6
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b4adce0c139fcc350800000000000000
-      internalID: 6038475192482454091
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Boots_36
-      rect:
-        serializedVersion: 2
-        x: 43
-        y: 193
-        width: 6
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1a3df78587653c8c0800000000000000
-      internalID: -3980242570784549983
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Boots_37
-      rect:
-        serializedVersion: 2
-        x: 114
-        y: 199
-        width: 6
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 40d00ad86ce6ec600800000000000000
-      internalID: 490451208488619268
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Boots_38
-      rect:
-        serializedVersion: 2
-        x: 123
-        y: 193
-        width: 6
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ec377ceb0dd52bbd0800000000000000
-      internalID: -2615925282413513778
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Boots_39
-      rect:
-        serializedVersion: 2
-        x: 194
-        y: 199
-        width: 6
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ce0f300c3311a84d0800000000000000
-      internalID: -3131671676920270612
       vertices: []
       indices: 
       edges: []
@@ -1195,19 +865,19 @@ TextureImporter:
       name: Boots_40
       rect:
         serializedVersion: 2
-        x: 203
-        y: 193
-        width: 6
-        height: 9
+        x: 0
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 58dd31accd383da80800000000000000
+      spriteID: 43811ad64aa6a2f44a64886ac88c2dbe
       internalID: -8443259892083204731
       vertices: []
       indices: 
@@ -1217,19 +887,19 @@ TextureImporter:
       name: Boots_41
       rect:
         serializedVersion: 2
-        x: 274
-        y: 199
-        width: 6
-        height: 7
+        x: 80
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1ba12e1846910bbb0800000000000000
+      spriteID: 0ff9cbb546aa7394aa6a99350b1f24ac
       internalID: -4922406473249449295
       vertices: []
       indices: 
@@ -1239,19 +909,19 @@ TextureImporter:
       name: Boots_42
       rect:
         serializedVersion: 2
-        x: 283
-        y: 193
-        width: 6
-        height: 9
+        x: 160
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 51c6584bf1d580550800000000000000
+      spriteID: 6470a4a9711694246affae264b8e4e88
       internalID: 6127249683791571989
       vertices: []
       indices: 
@@ -1261,152 +931,20 @@ TextureImporter:
       name: Boots_43
       rect:
         serializedVersion: 2
-        x: 30
-        y: 129
-        width: 14
-        height: 13
+        x: 240
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 49ec63b11cca00850800000000000000
+      spriteID: 04c3dc0161e88e648927dd559a658e5c
       internalID: 6341258220722900628
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Boots_44
-      rect:
-        serializedVersion: 2
-        x: 110
-        y: 129
-        width: 14
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f777e493a0013b890800000000000000
-      internalID: -7443588123016136833
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Boots_45
-      rect:
-        serializedVersion: 2
-        x: 190
-        y: 129
-        width: 14
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0b4d846c0489c5ac0800000000000000
-      internalID: -3865046976218737488
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Boots_46
-      rect:
-        serializedVersion: 2
-        x: 270
-        y: 129
-        width: 14
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e5e3631bc3e4185c0800000000000000
-      internalID: -4215001753663947170
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Boots_47
-      rect:
-        serializedVersion: 2
-        x: 33
-        y: 63
-        width: 7
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3ef05b85d42853a40800000000000000
-      internalID: 5347323401284685795
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Boots_48
-      rect:
-        serializedVersion: 2
-        x: 40
-        y: 63
-        width: 7
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 36e6f8974e7f9d8e0800000000000000
-      internalID: -1668029626300010909
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Boots_49
-      rect:
-        serializedVersion: 2
-        x: 113
-        y: 63
-        width: 7
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 484e86c962fcab760800000000000000
-      internalID: 7474514296314586244
       vertices: []
       indices: 
       edges: []
@@ -1415,19 +953,19 @@ TextureImporter:
       name: Boots_50
       rect:
         serializedVersion: 2
-        x: 120
-        y: 63
-        width: 8
-        height: 10
+        x: 0
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 76d88ddc521144fa0800000000000000
+      spriteID: 0d5030798a0595d49a44af51ade5fb7f
       internalID: -5817505964590854809
       vertices: []
       indices: 
@@ -1437,19 +975,19 @@ TextureImporter:
       name: Boots_51
       rect:
         serializedVersion: 2
-        x: 193
-        y: 0
-        width: 14
-        height: 73
+        x: 80
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d597ef8f105c5c540800000000000000
+      spriteID: d616217788a088b4b8f511b7e6f58216
       internalID: 5027641171292092765
       vertices: []
       indices: 
@@ -1459,19 +997,19 @@ TextureImporter:
       name: Boots_52
       rect:
         serializedVersion: 2
-        x: 204
-        y: 63
-        width: 7
-        height: 10
+        x: 160
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4dbf43fba55b2cb70800000000000000
+      spriteID: 19aff4b229d59c148899dfc899475c36
       internalID: 8917889613506608084
       vertices: []
       indices: 
@@ -1481,19 +1019,19 @@ TextureImporter:
       name: Boots_53
       rect:
         serializedVersion: 2
-        x: 273
-        y: 0
-        width: 14
-        height: 73
+        x: 240
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8c54aeba3f553a4c0800000000000000
+      spriteID: d2ed58dec9f6d9d45ada219c1b94f09d
       internalID: -4277480716022168120
       vertices: []
       indices: 
@@ -1503,19 +1041,19 @@ TextureImporter:
       name: Boots_54
       rect:
         serializedVersion: 2
-        x: 283
-        y: 63
-        width: 8
-        height: 10
+        x: 320
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 960589cb16daa7740800000000000000
+      spriteID: ae9a535b06928b243b27ce5328b82ec3
       internalID: 5150619759139115113
       vertices: []
       indices: 
@@ -1525,108 +1063,20 @@ TextureImporter:
       name: Boots_55
       rect:
         serializedVersion: 2
-        x: 353
-        y: 0
-        width: 14
-        height: 73
+        x: 400
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: cfcf64cbd2dbd4b00800000000000000
+      spriteID: ac7c84367cc40a145a8f50217e786870
       internalID: 814515111753874684
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Boots_56
-      rect:
-        serializedVersion: 2
-        x: 360
-        y: 63
-        width: 8
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 33c675fb60564db30800000000000000
-      internalID: 4311181822954794035
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Boots_57
-      rect:
-        serializedVersion: 2
-        x: 433
-        y: 0
-        width: 14
-        height: 73
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5bee559031359e4a0800000000000000
-      internalID: -6563623640689676619
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Boots_58
-      rect:
-        serializedVersion: 2
-        x: 440
-        y: 63
-        width: 8
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 53a2c5a05c4f8e370800000000000000
-      internalID: 8352194636078131765
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Boots_59
-      rect:
-        serializedVersion: 2
-        x: 33
-        y: 0
-        width: 7
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 659eaf20f2c528ea0800000000000000
-      internalID: -5872029607154489002
       vertices: []
       indices: 
       edges: []
@@ -1635,19 +1085,19 @@ TextureImporter:
       name: Boots_60
       rect:
         serializedVersion: 2
-        x: 40
+        x: 0
         y: 0
-        width: 7
-        height: 9
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9f0228232767695b0800000000000000
+      spriteID: 005567d2b297fd549a614de96363b78f
       internalID: -5361968073492258567
       vertices: []
       indices: 
@@ -1657,19 +1107,19 @@ TextureImporter:
       name: Boots_61
       rect:
         serializedVersion: 2
-        x: 113
+        x: 80
         y: 0
-        width: 8
-        height: 7
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 60f445ff8aaabd020800000000000000
+      spriteID: 6fb3cec7bfeec7a4c9e784092d4b95b6
       internalID: 2367673671928270598
       vertices: []
       indices: 
@@ -1679,20 +1129,174 @@ TextureImporter:
       name: Boots_62
       rect:
         serializedVersion: 2
-        x: 117
+        x: 160
         y: 0
-        width: 10
-        height: 7
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9b3174fbb2f86f310800000000000000
+      spriteID: 4014ba7e95a307a40b39b6935de67fe1
       internalID: 1438494549046924217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boots_63
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e34fb915336e19f4fa26207fe0d99ff8
+      internalID: 664413480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boots_64
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8493b2bb027d37c4cb1c545f53eb1952
+      internalID: -767007631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boots_65
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a4155c76c39d2849b6773c888777310
+      internalID: -243011284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boots_66
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16609e577d26f334d9cfb89b86c76eb6
+      internalID: -792911669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boots_67
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c73cbef0fdbd70f499738ae51d1cbc3e
+      internalID: -1395940537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boots_68
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9decf55cd2af78549bda7e35dcc46d09
+      internalID: -1951389648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boots_69
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a4a974b026f44147b41cdbefc94dcfa
+      internalID: -652058130
       vertices: []
       indices: 
       edges: []
@@ -1701,7 +1305,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: add9dc1615d981c438d934ddc423b057
     internalID: 0
     vertices: []
     indices: 
@@ -1721,8 +1325,6 @@ TextureImporter:
       Boots_15: -3058764527447439876
       Boots_16: -3091976126788844960
       Boots_17: 6342780297633576388
-      Boots_18: 2477961729312797318
-      Boots_19: -4281239568092322366
       Boots_2: 2735168142104648615
       Boots_20: 6952563267458692082
       Boots_21: -4832156238759940304
@@ -1732,48 +1334,32 @@ TextureImporter:
       Boots_25: 3574826683130064258
       Boots_26: 5041004634807429981
       Boots_27: -6034264318402975256
-      Boots_28: 5731664962281880093
-      Boots_29: -8004997777711428296
       Boots_3: 8685976663460313974
       Boots_30: 4958635752044304497
       Boots_31: -871129930021606530
       Boots_32: -3893622323031814572
       Boots_33: -4116364996239804864
-      Boots_34: 751269262179298687
-      Boots_35: 6038475192482454091
-      Boots_36: -3980242570784549983
-      Boots_37: 490451208488619268
-      Boots_38: -2615925282413513778
-      Boots_39: -3131671676920270612
       Boots_4: -8560114170687154983
       Boots_40: -8443259892083204731
       Boots_41: -4922406473249449295
       Boots_42: 6127249683791571989
       Boots_43: 6341258220722900628
-      Boots_44: -7443588123016136833
-      Boots_45: -3865046976218737488
-      Boots_46: -4215001753663947170
-      Boots_47: 5347323401284685795
-      Boots_48: -1668029626300010909
-      Boots_49: 7474514296314586244
-      Boots_5: -3666419239443730923
       Boots_50: -5817505964590854809
       Boots_51: 5027641171292092765
       Boots_52: 8917889613506608084
       Boots_53: -4277480716022168120
       Boots_54: 5150619759139115113
       Boots_55: 814515111753874684
-      Boots_56: 4311181822954794035
-      Boots_57: -6563623640689676619
-      Boots_58: 8352194636078131765
-      Boots_59: -5872029607154489002
-      Boots_6: 2133949394721856815
       Boots_60: -5361968073492258567
       Boots_61: 2367673671928270598
       Boots_62: 1438494549046924217
-      Boots_7: 8965818648321018345
-      Boots_8: 6186074670415576633
-      Boots_9: 1103875800500833553
+      Boots_63: 664413480
+      Boots_64: -767007631
+      Boots_65: -243011284
+      Boots_66: -792911669
+      Boots_67: -1395940537
+      Boots_68: -1951389648
+      Boots_69: -652058130
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

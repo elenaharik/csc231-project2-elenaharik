@@ -223,7 +223,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -237,7 +237,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -258,10 +258,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -315,19 +315,19 @@ TextureImporter:
       name: Orange Socks_0
       rect:
         serializedVersion: 2
-        x: 33
-        y: 383
-        width: 8
-        height: 9
+        x: 0
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d20aef2c1a6dc0dd0800000000000000
+      spriteID: 7d2098b59a18d7a40be7789232dac04e
       internalID: -2518402101357404115
       vertices: []
       indices: 
@@ -337,19 +337,19 @@ TextureImporter:
       name: Orange Socks_1
       rect:
         serializedVersion: 2
-        x: 40
-        y: 383
-        width: 8
-        height: 9
+        x: 80
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 45b7af594bb2b2570800000000000000
+      spriteID: 6b32a594f1083be4aa0b7084bc71619d
       internalID: 8442889981046455124
       vertices: []
       indices: 
@@ -359,19 +359,19 @@ TextureImporter:
       name: Orange Socks_2
       rect:
         serializedVersion: 2
-        x: 113
-        y: 383
-        width: 8
-        height: 9
+        x: 160
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c81cecb18f6bb5e90800000000000000
+      spriteID: b9fb80c74b70b6e4188dd1e4f7b76244
       internalID: -7035828816101588596
       vertices: []
       indices: 
@@ -381,19 +381,19 @@ TextureImporter:
       name: Orange Socks_3
       rect:
         serializedVersion: 2
-        x: 120
-        y: 383
-        width: 8
-        height: 9
+        x: 240
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f16ee2af86cc887f0800000000000000
+      spriteID: 41ac650236be61d4fac725288974b875
       internalID: -610012998262659553
       vertices: []
       indices: 
@@ -403,130 +403,20 @@ TextureImporter:
       name: Orange Socks_4
       rect:
         serializedVersion: 2
-        x: 193
-        y: 383
-        width: 8
-        height: 9
+        x: 320
+        y: 384
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 756de556e5a06e5a0800000000000000
+      spriteID: 453ad3c5a42668d44b49dcf652d5473c
       internalID: -6492490412264073641
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Socks_5
-      rect:
-        serializedVersion: 2
-        x: 200
-        y: 383
-        width: 8
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bf6fbd32b3e4c24a0800000000000000
-      internalID: -6616827736602446085
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Socks_6
-      rect:
-        serializedVersion: 2
-        x: 273
-        y: 383
-        width: 8
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 34d7092e0f491bd60800000000000000
-      internalID: 7904262583326113091
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Socks_7
-      rect:
-        serializedVersion: 2
-        x: 280
-        y: 383
-        width: 8
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 05212b845a3ec7fe0800000000000000
-      internalID: -1189825902503914928
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Socks_8
-      rect:
-        serializedVersion: 2
-        x: 353
-        y: 383
-        width: 8
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d173bfca165e5a8b0800000000000000
-      internalID: -5141451191896819939
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Socks_9
-      rect:
-        serializedVersion: 2
-        x: 360
-        y: 383
-        width: 8
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0add8cd7782f6bdd0800000000000000
-      internalID: -2470520681821315680
       vertices: []
       indices: 
       edges: []
@@ -535,19 +425,19 @@ TextureImporter:
       name: Orange Socks_10
       rect:
         serializedVersion: 2
-        x: 33
-        y: 322
-        width: 8
-        height: 8
+        x: 0
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e28bbf785f3357650800000000000000
+      spriteID: 2f5290a8ca5d2b9409d4c4037e7d25fd
       internalID: 6229942789178374190
       vertices: []
       indices: 
@@ -557,19 +447,19 @@ TextureImporter:
       name: Orange Socks_11
       rect:
         serializedVersion: 2
-        x: 40
-        y: 319
-        width: 9
-        height: 9
+        x: 80
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 531b488eedac6c3d0800000000000000
+      spriteID: fa239c945f761ee48b3bcf7d6e1b8324
       internalID: -3186636627585486539
       vertices: []
       indices: 
@@ -579,19 +469,19 @@ TextureImporter:
       name: Orange Socks_12
       rect:
         serializedVersion: 2
-        x: 109
-        y: 319
-        width: 9
-        height: 9
+        x: 160
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 329d1ff244e5b39a0800000000000000
+      spriteID: 1782e17c5eac87b4bb2ed876d6af9076
       internalID: -6252300010718635741
       vertices: []
       indices: 
@@ -601,19 +491,19 @@ TextureImporter:
       name: Orange Socks_13
       rect:
         serializedVersion: 2
-        x: 121
-        y: 319
-        width: 9
-        height: 9
+        x: 240
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ea79455c0b6a1abe0800000000000000
+      spriteID: a3bcf1ba8c9369442af1a2f0222d32ac
       internalID: -1467708725390960722
       vertices: []
       indices: 
@@ -623,19 +513,19 @@ TextureImporter:
       name: Orange Socks_14
       rect:
         serializedVersion: 2
-        x: 195
-        y: 319
-        width: 6
-        height: 9
+        x: 320
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c0152a3221e2f4390800000000000000
+      spriteID: 0e00b12a40150d94a8c9d8b75e1d204c
       internalID: -7831990571531874036
       vertices: []
       indices: 
@@ -645,19 +535,19 @@ TextureImporter:
       name: Orange Socks_15
       rect:
         serializedVersion: 2
-        x: 200
-        y: 323
-        width: 10
-        height: 8
+        x: 400
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a1e1677d44c433a70800000000000000
+      spriteID: 93fe5a5fce5ee6c479cdcbe57730749c
       internalID: 8805465554995781146
       vertices: []
       indices: 
@@ -667,19 +557,19 @@ TextureImporter:
       name: Orange Socks_16
       rect:
         serializedVersion: 2
-        x: 277
-        y: 319
-        width: 9
-        height: 13
+        x: 480
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0c02962e7d90753d0800000000000000
+      spriteID: 68a502f455f6cb34fac8b6522ed8fbc1
       internalID: -3218092585911770944
       vertices: []
       indices: 
@@ -689,64 +579,20 @@ TextureImporter:
       name: Orange Socks_17
       rect:
         serializedVersion: 2
-        x: 351
-        y: 319
-        width: 9
-        height: 9
+        x: 560
+        y: 320
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ca2f315731aa338f0800000000000000
+      spriteID: f1c29139a28bab14988ddac62853241f
       internalID: -561918527945837908
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Socks_18
-      rect:
-        serializedVersion: 2
-        x: 361
-        y: 319
-        width: 8
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4d78904511666be10800000000000000
-      internalID: 2213068491509565396
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Socks_19
-      rect:
-        serializedVersion: 2
-        x: 434
-        y: 319
-        width: 9
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8d65bd59be7385a70800000000000000
-      internalID: 8815857755548767960
       vertices: []
       indices: 
       edges: []
@@ -755,19 +601,19 @@ TextureImporter:
       name: Orange Socks_20
       rect:
         serializedVersion: 2
-        x: 442
-        y: 324
-        width: 10
-        height: 7
+        x: 0
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: dafc4534303d29c80800000000000000
+      spriteID: d6ada9d49ad685e4f95403dd2a0c96c8
       internalID: -8317353550831890515
       vertices: []
       indices: 
@@ -777,19 +623,19 @@ TextureImporter:
       name: Orange Socks_21
       rect:
         serializedVersion: 2
-        x: 518
-        y: 319
-        width: 11
-        height: 10
+        x: 80
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d4c0fc218e31787b0800000000000000
+      spriteID: 3e9239e0c01326846adb5ddb115fc03a
       internalID: -5222183355443901363
       vertices: []
       indices: 
@@ -799,19 +645,19 @@ TextureImporter:
       name: Orange Socks_22
       rect:
         serializedVersion: 2
-        x: 599
-        y: 319
-        width: 8
-        height: 9
+        x: 160
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0e26670113f3ebd00800000000000000
+      spriteID: f7c33124d8059a24495a41455ecd8802
       internalID: 990298448030229216
       vertices: []
       indices: 
@@ -821,19 +667,19 @@ TextureImporter:
       name: Orange Socks_23
       rect:
         serializedVersion: 2
-        x: 33
-        y: 259
-        width: 8
-        height: 8
+        x: 240
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ab79d6d77c5311970800000000000000
+      spriteID: 477ef8259d2037d479c064cdcf11b296
       internalID: 8723813084112459706
       vertices: []
       indices: 
@@ -843,19 +689,19 @@ TextureImporter:
       name: Orange Socks_24
       rect:
         serializedVersion: 2
-        x: 41
-        y: 255
-        width: 9
-        height: 9
+        x: 320
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e3091353efb160000800000000000000
+      spriteID: 0c28ae5b920405f41b9ac48d0a6d4782
       internalID: 1719628488347710
       vertices: []
       indices: 
@@ -865,19 +711,19 @@ TextureImporter:
       name: Orange Socks_25
       rect:
         serializedVersion: 2
-        x: 109
-        y: 255
-        width: 9
-        height: 9
+        x: 400
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3f096b67f67d4d330800000000000000
+      spriteID: 8a02e8f79db864040812b016d3fac457
       internalID: 3734846864730001651
       vertices: []
       indices: 
@@ -887,19 +733,19 @@ TextureImporter:
       name: Orange Socks_26
       rect:
         serializedVersion: 2
-        x: 122
-        y: 258
-        width: 9
-        height: 8
+        x: 480
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1290c8298c8e28df0800000000000000
+      spriteID: 98540d4d27f68554686d4e9dbca66060
       internalID: -179325086991644383
       vertices: []
       indices: 
@@ -909,64 +755,20 @@ TextureImporter:
       name: Orange Socks_27
       rect:
         serializedVersion: 2
-        x: 195
-        y: 255
-        width: 6
-        height: 9
+        x: 560
+        y: 256
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 370ccfd8f9d810e00800000000000000
+      spriteID: a00e4dcd529c9ea4881ecc35c2aa6946
       internalID: 1009243507929170035
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Socks_28
-      rect:
-        serializedVersion: 2
-        x: 200
-        y: 259
-        width: 10
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: aaa210b031b235fd0800000000000000
-      internalID: -2354490819395638614
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Socks_29
-      rect:
-        serializedVersion: 2
-        x: 277
-        y: 255
-        width: 9
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5c9a06c550a415ec0800000000000000
-      internalID: -3579998841897702971
       vertices: []
       indices: 
       edges: []
@@ -975,19 +777,19 @@ TextureImporter:
       name: Orange Socks_30
       rect:
         serializedVersion: 2
-        x: 350
-        y: 259
-        width: 9
-        height: 11
+        x: 0
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 30d0d239e6de4ef30800000000000000
+      spriteID: 93e5f5c6ba733a54ba0c38726016f38a
       internalID: 4604065778250878211
       vertices: []
       indices: 
@@ -997,19 +799,19 @@ TextureImporter:
       name: Orange Socks_31
       rect:
         serializedVersion: 2
-        x: 363
-        y: 255
-        width: 7
-        height: 9
+        x: 80
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0df93f4dff504d250800000000000000
+      spriteID: 8d2b616e443ba6440b52467bee2c1cdf
       internalID: 5968402002520285136
       vertices: []
       indices: 
@@ -1019,19 +821,19 @@ TextureImporter:
       name: Orange Socks_32
       rect:
         serializedVersion: 2
-        x: 434
-        y: 255
-        width: 9
-        height: 9
+        x: 160
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b82ce619ec92b9c90800000000000000
+      spriteID: 2e964f0aa10b3194f84ee07982f6368e
       internalID: -7162084815222685045
       vertices: []
       indices: 
@@ -1041,152 +843,20 @@ TextureImporter:
       name: Orange Socks_33
       rect:
         serializedVersion: 2
-        x: 442
-        y: 260
-        width: 10
-        height: 7
+        x: 240
+        y: 192
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 56b884c5ff61dc2d0800000000000000
+      spriteID: 0e27b1c979d62b9498deac2677ac5c81
       internalID: -3256921669498270875
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Socks_34
-      rect:
-        serializedVersion: 2
-        x: 518
-        y: 255
-        width: 11
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 014ce8bb4ded9a450800000000000000
-      internalID: 6100652175511176208
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Socks_35
-      rect:
-        serializedVersion: 2
-        x: 519
-        y: 0
-        width: 250
-        height: 264
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a52e83d5601d2dab0800000000000000
-      internalID: -4984692012281699750
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Socks_36
-      rect:
-        serializedVersion: 2
-        x: 35
-        y: 195
-        width: 12
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e5e9139d1a50ca4e0800000000000000
-      internalID: -1969192744375968162
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Socks_37
-      rect:
-        serializedVersion: 2
-        x: 115
-        y: 195
-        width: 12
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b17eb5968f6a7e680800000000000000
-      internalID: -8725822167157315813
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Socks_38
-      rect:
-        serializedVersion: 2
-        x: 195
-        y: 195
-        width: 12
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 404bac85bd2968480800000000000000
-      internalID: -8897262543038663676
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Socks_39
-      rect:
-        serializedVersion: 2
-        x: 275
-        y: 195
-        width: 12
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 203580eedcd40bf00800000000000000
-      internalID: 1130489053327151874
       vertices: []
       indices: 
       edges: []
@@ -1195,19 +865,19 @@ TextureImporter:
       name: Orange Socks_40
       rect:
         serializedVersion: 2
-        x: 27
+        x: 0
         y: 128
-        width: 8
-        height: 12
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 95a1575c547e9c320800000000000000
+      spriteID: ea71803558a7c8843af8e56fd174a2b5
       internalID: 2578846548497865305
       vertices: []
       indices: 
@@ -1217,19 +887,19 @@ TextureImporter:
       name: Orange Socks_41
       rect:
         serializedVersion: 2
-        x: 39
-        y: 136
-        width: 6
-        height: 8
+        x: 80
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5e49c99cde630bf60800000000000000
+      spriteID: 706765c380c98424c9fe289d8b610e19
       internalID: 8047992929028707557
       vertices: []
       indices: 
@@ -1239,19 +909,19 @@ TextureImporter:
       name: Orange Socks_42
       rect:
         serializedVersion: 2
-        x: 107
+        x: 160
         y: 128
-        width: 8
-        height: 12
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: aebb43dc6cd8e7440800000000000000
+      spriteID: 0ddef94400b34be468c8ca69c138e2e4
       internalID: 4935538126630468586
       vertices: []
       indices: 
@@ -1261,152 +931,20 @@ TextureImporter:
       name: Orange Socks_43
       rect:
         serializedVersion: 2
-        x: 119
-        y: 136
-        width: 6
-        height: 8
+        x: 240
+        y: 128
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d1a3a9df5c6fded50800000000000000
+      spriteID: 472e127f1c690b74c8a3a0e19ce1745b
       internalID: 6768337145231456797
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Socks_44
-      rect:
-        serializedVersion: 2
-        x: 187
-        y: 128
-        width: 8
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 526be21062acd6490800000000000000
-      internalID: -7751317119057349083
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Socks_45
-      rect:
-        serializedVersion: 2
-        x: 199
-        y: 136
-        width: 6
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1261431e32bbb3140800000000000000
-      internalID: 4700556398867781153
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Socks_46
-      rect:
-        serializedVersion: 2
-        x: 267
-        y: 128
-        width: 8
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a4b2f9de183d8d890800000000000000
-      internalID: -7432958629984130230
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Socks_47
-      rect:
-        serializedVersion: 2
-        x: 279
-        y: 136
-        width: 6
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9861cf543d61ca480800000000000000
-      internalID: -8886702868040771959
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Socks_48
-      rect:
-        serializedVersion: 2
-        x: 33
-        y: 63
-        width: 8
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8eb999eae0d6cb030800000000000000
-      internalID: 3511801719268416488
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Socks_49
-      rect:
-        serializedVersion: 2
-        x: 40
-        y: 63
-        width: 8
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 29258777095b14c30800000000000000
-      internalID: 4341951147846161042
       vertices: []
       indices: 
       edges: []
@@ -1415,19 +953,19 @@ TextureImporter:
       name: Orange Socks_50
       rect:
         serializedVersion: 2
-        x: 113
-        y: 63
-        width: 8
-        height: 9
+        x: 0
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9313165420587e710800000000000000
+      spriteID: 453bcd111e40d734bb565eed9107e21a
       internalID: 1722491627292930361
       vertices: []
       indices: 
@@ -1437,19 +975,19 @@ TextureImporter:
       name: Orange Socks_51
       rect:
         serializedVersion: 2
-        x: 121
-        y: 63
-        width: 8
-        height: 9
+        x: 80
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b19f15aee36a7a560800000000000000
+      spriteID: 3a516dbbdfb95124e998b263baae5219
       internalID: 7325006108090824987
       vertices: []
       indices: 
@@ -1459,19 +997,19 @@ TextureImporter:
       name: Orange Socks_52
       rect:
         serializedVersion: 2
-        x: 193
-        y: 63
-        width: 8
-        height: 9
+        x: 160
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 92bb81c0fec2985a0800000000000000
+      spriteID: f4a1b9e69a04c074886ed45319c9d39a
       internalID: -6518629580430329047
       vertices: []
       indices: 
@@ -1481,19 +1019,19 @@ TextureImporter:
       name: Orange Socks_53
       rect:
         serializedVersion: 2
-        x: 200
-        y: 0
-        width: 12
-        height: 72
+        x: 240
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c1c740e1219f0d6d0800000000000000
+      spriteID: d6ffb351dab6a204d9a0743765f19334
       internalID: -2967598298228818916
       vertices: []
       indices: 
@@ -1503,19 +1041,19 @@ TextureImporter:
       name: Orange Socks_54
       rect:
         serializedVersion: 2
-        x: 273
-        y: 63
-        width: 8
-        height: 9
+        x: 320
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5cce39f9895306900800000000000000
+      spriteID: 4d980535f27218844a4bbe8bdf90449b
       internalID: 675598873734147269
       vertices: []
       indices: 
@@ -1525,108 +1063,20 @@ TextureImporter:
       name: Orange Socks_55
       rect:
         serializedVersion: 2
-        x: 280
-        y: 0
-        width: 12
-        height: 72
+        x: 400
+        y: 64
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5afdde328d7b8a7c0800000000000000
+      spriteID: 4da212e0a2d159345ac6376bfea0899e
       internalID: -4059792925130891355
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Socks_56
-      rect:
-        serializedVersion: 2
-        x: 353
-        y: 63
-        width: 8
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e9e0a53bb6d1d2930800000000000000
-      internalID: 4119981582521601694
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Socks_57
-      rect:
-        serializedVersion: 2
-        x: 360
-        y: 0
-        width: 11
-        height: 72
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5be4120313ecf3030800000000000000
-      internalID: 3476724148009520821
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Socks_58
-      rect:
-        serializedVersion: 2
-        x: 433
-        y: 0
-        width: 17
-        height: 72
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2e32560888c7e85c0800000000000000
-      internalID: -4211291675833326622
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Orange Socks_59
-      rect:
-        serializedVersion: 2
-        x: 441
-        y: 63
-        width: 9
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8f9c18352d8a089a0800000000000000
-      internalID: -6232796262983153160
       vertices: []
       indices: 
       edges: []
@@ -1635,19 +1085,19 @@ TextureImporter:
       name: Orange Socks_60
       rect:
         serializedVersion: 2
-        x: 33
+        x: 0
         y: 0
-        width: 8
-        height: 8
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2ef0def3e2befc050800000000000000
+      spriteID: df8a7115ace11af4a865658130b756cd
       internalID: 5823131427086864354
       vertices: []
       indices: 
@@ -1657,19 +1107,19 @@ TextureImporter:
       name: Orange Socks_61
       rect:
         serializedVersion: 2
-        x: 40
+        x: 80
         y: 0
-        width: 8
-        height: 8
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0f25ce0b90d49dd10800000000000000
+      spriteID: 6faf81cc03fb1854495d0fbe1834762d
       internalID: 2150835001064444656
       vertices: []
       indices: 
@@ -1679,20 +1129,174 @@ TextureImporter:
       name: Orange Socks_62
       rect:
         serializedVersion: 2
-        x: 113
+        x: 160
         y: 0
-        width: 16
-        height: 6
+        width: 80
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 934e2952db8eaf5a0800000000000000
+      spriteID: 53fd18585bf986a4ab059e731b5a917a
       internalID: -6486616414196931527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Socks_63
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13853cceca8750e4cb1bde0e3434b49c
+      internalID: -2082971794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Socks_64
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43e63cdf45762e64f9d9015ed7c31553
+      internalID: -1504884962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Socks_65
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f28c384b7bf0ee47a13c7524d0e4825
+      internalID: -481572614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Socks_66
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51f0c95b5743f63498ca71287b8917b0
+      internalID: 732107854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Socks_67
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b485e605f112949438d4697f8754ac07
+      internalID: -105140593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Socks_68
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f4fe34409c5dc84d8595028ee5113d2
+      internalID: 11040398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Socks_69
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afffaedd3adcd7841bb98e40c310efbc
+      internalID: -670529856
       vertices: []
       indices: 
       edges: []
@@ -1701,7 +1305,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 0223f9cb3c40ca549bdf47f5118a9b18
     internalID: 0
     vertices: []
     indices: 
@@ -1721,8 +1325,6 @@ TextureImporter:
       Orange Socks_15: 8805465554995781146
       Orange Socks_16: -3218092585911770944
       Orange Socks_17: -561918527945837908
-      Orange Socks_18: 2213068491509565396
-      Orange Socks_19: 8815857755548767960
       Orange Socks_2: -7035828816101588596
       Orange Socks_20: -8317353550831890515
       Orange Socks_21: -5222183355443901363
@@ -1732,48 +1334,32 @@ TextureImporter:
       Orange Socks_25: 3734846864730001651
       Orange Socks_26: -179325086991644383
       Orange Socks_27: 1009243507929170035
-      Orange Socks_28: -2354490819395638614
-      Orange Socks_29: -3579998841897702971
       Orange Socks_3: -610012998262659553
       Orange Socks_30: 4604065778250878211
       Orange Socks_31: 5968402002520285136
       Orange Socks_32: -7162084815222685045
       Orange Socks_33: -3256921669498270875
-      Orange Socks_34: 6100652175511176208
-      Orange Socks_35: -4984692012281699750
-      Orange Socks_36: -1969192744375968162
-      Orange Socks_37: -8725822167157315813
-      Orange Socks_38: -8897262543038663676
-      Orange Socks_39: 1130489053327151874
       Orange Socks_4: -6492490412264073641
       Orange Socks_40: 2578846548497865305
       Orange Socks_41: 8047992929028707557
       Orange Socks_42: 4935538126630468586
       Orange Socks_43: 6768337145231456797
-      Orange Socks_44: -7751317119057349083
-      Orange Socks_45: 4700556398867781153
-      Orange Socks_46: -7432958629984130230
-      Orange Socks_47: -8886702868040771959
-      Orange Socks_48: 3511801719268416488
-      Orange Socks_49: 4341951147846161042
-      Orange Socks_5: -6616827736602446085
       Orange Socks_50: 1722491627292930361
       Orange Socks_51: 7325006108090824987
       Orange Socks_52: -6518629580430329047
       Orange Socks_53: -2967598298228818916
       Orange Socks_54: 675598873734147269
       Orange Socks_55: -4059792925130891355
-      Orange Socks_56: 4119981582521601694
-      Orange Socks_57: 3476724148009520821
-      Orange Socks_58: -4211291675833326622
-      Orange Socks_59: -6232796262983153160
-      Orange Socks_6: 7904262583326113091
       Orange Socks_60: 5823131427086864354
       Orange Socks_61: 2150835001064444656
       Orange Socks_62: -6486616414196931527
-      Orange Socks_7: -1189825902503914928
-      Orange Socks_8: -5141451191896819939
-      Orange Socks_9: -2470520681821315680
+      Orange Socks_63: -2082971794
+      Orange Socks_64: -1504884962
+      Orange Socks_65: -481572614
+      Orange Socks_66: 732107854
+      Orange Socks_67: -105140593
+      Orange Socks_68: 11040398
+      Orange Socks_69: -670529856
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
