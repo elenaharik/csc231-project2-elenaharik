@@ -31,7 +31,7 @@ Tools & Credits
 
 Game design, level design, character look, story and all ideas my idea. I built Elizabeth's look by combining and recoloring the layers of the GandalfHardcore character pack, designed the level, and made every creative decision in the game.
 
-Code and effects support: Claude, which helped me write and fix the C# scripts (player movement, double jump, sword attack, health, enemies, herbs, checkpoint, portal, camera, parallax, menus, HUD, tutorial signs, parry, poison, the poison rain when a flyer explodes, autumn enemies, breaking leaf platforms, the cold, the burning sword, the blizzard, ice enemies, ice spikes, ice walls and the fire flower in level 3), made the particle effects (dust, sword glint, falling leaves, wind, poison drops and bubbles, flames, ice pieces and cold smoke), drew the poison puddle, the small poison drops, the herb shield leaves, the leaf platforms, the flames on the sword, the ice spikes, the ice wall and the ice block, and built the editor tools that set up the UI. I directed all of it.
+Code and effects support: Claude, which helped me write and fix the C# scripts (player movement, double jump, sword attack, health, enemies, herbs, checkpoint, portal, camera, parallax, menus, HUD, tutorial signs, parry, poison, the poison rain when a flyer explodes, autumn enemies, breaking leaf platforms, the cold, the burning sword, the blizzard, ice enemies, ice spikes, ice walls, the fire flower, the final boss fight and the winter note in level 3), made the particle effects (dust, sword glint, falling leaves, wind, poison drops and bubbles, flames, ice pieces and cold smoke), drew the poison puddle, the small poison drops, the herb shield leaves, the leaf platforms, the flames on the sword, the ice spikes, the ice wall and the ice block, and built the editor tools that set up the UI. I directed all of it.
 
 Engine: Unity 6 (6000.3), 2D URP
 
@@ -43,7 +43,9 @@ MonoPixelArt Forest Monsters (free version): the mushroom enemy, and the purple 
 
 MonoPixelArt Flying Forest Monsters (free version): the flying monster enemy, and the bomb flyer in level 2 and the ice flyer in level 3 (recolored). https://monopixelart.itch.io/flying-enemies | License: free for any project, commercial or not, no reselling or redistributing.
 
-Wooden UI (buttons, panels, icons, sliders, vine): made with code by Claude for this game. The herb and face icons are cut from the art above.
+CraftPix Forest Bosses (free version, Free Game Assets): the two masked men in the final boss fight (recolored and redrawn with the help of Claude: the skull masks, the two of them together, the glowing eyes and the purple corruption). License: https://craftpix.net/file-licenses/
+
+Wooden UI (buttons, panels, icons, the small pictures in the winter note, sliders, vine): made with code by Claude for this game. The herb and face icons are cut from the art above.
 
 Fonts
 

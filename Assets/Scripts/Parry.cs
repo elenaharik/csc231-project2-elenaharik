@@ -9,7 +9,9 @@ public class Parry : MonoBehaviour
     public int damage = 1;              // damage to the enemy when it is sent back
     public float returnSpeed = 12f;
     public int fireDamage = 2;          // damage when she parries it with a burning sword
-    public bool isIce;                  // ticked = it needs a burning sword to send it back
+    public bool isIce;                  // ticked = ice splash, unticked = poison splash
+    public bool isFire;                 // ticked = the masked men's fire: it lights her sword
+    public Sprite parriedPicture;       // optional: the picture changes to this after the parry (purple fire -> orange fire)
 
     private EnemyHealth thrower;        // the enemy that threw it
     private bool wasParried;
@@ -55,6 +57,11 @@ public class Parry : MonoBehaviour
     public void SendBack(bool onFire)
     {
         wasParried = true;
+        isFireball = isFire;
+        if (parriedPicture != null)
+        {
+            GetComponent<SpriteRenderer>().sprite = parriedPicture;
+        }
 
         // ice without fire: it just breaks
         if (isIce && !onFire)
@@ -83,7 +90,8 @@ public class Parry : MonoBehaviour
         // after the parry, it always flies toward the enemy that threw it
         if (wasParried && thrower != null && !thrower.IsDead())
         {
-            Vector2 direction = (thrower.transform.position - transform.position).normalized;
+            Vector3 middle = thrower.GetComponent<Collider2D>().bounds.center; // the middle of its body
+            Vector2 direction = (middle - transform.position).normalized;
             rb.linearVelocity = direction * returnSpeed;
         }
 

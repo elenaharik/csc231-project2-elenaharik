@@ -26,6 +26,12 @@ public static class Effects
         new Color(1f, 0.5f, 0.1f),     // orange
         new Color(0.85f, 0.25f, 0.05f) // red
     };
+    static readonly Color[] corruptColors =
+    {
+        new Color(0.91f, 0.61f, 1f),
+        new Color(0.65f, 0.25f, 0.88f),
+        new Color(0.36f, 0.1f, 0.55f)
+    };
     static readonly Color[] iceColors =
     {
         new Color(1f, 1f, 1f),
@@ -140,7 +146,8 @@ public static class Effects
     }
 
     // little flames that fly up (burning sword, fireball). Many at once = a burst.
-    public static void Flames(Vector2 position, int count)
+    // isCorrupt = the purple fire of the masked men
+    public static void Flames(Vector2 position, int count, bool isCorrupt = false)
     {
         for (int i = 0; i < count; i++)
         {
@@ -149,7 +156,8 @@ public static class Effects
             {
                 velocity *= 1.6f;
             }
-            Color color = fireColors[Random.Range(0, fireColors.Length)];
+            Color[] colors = isCorrupt ? corruptColors : fireColors;
+            Color color = colors[Random.Range(0, colors.Length)];
             SimpleParticle flame = Spawn(DotSprite, position, velocity, color, PoisonOrder + 1);
             flame.life = Random.Range(0.3f, 0.6f);
             flame.startSize = Random.Range(0.6f, 1.1f);
@@ -190,6 +198,21 @@ public static class Effects
         puff.life = Random.Range(0.4f, 0.7f);
         puff.startSize = Random.Range(0.6f, 1f);
         puff.endSize = Random.Range(1.2f, 1.7f);
+        puff.fadeSpeed = 2f;
+    }
+
+    // one puff of dark purple smoke that rises from the masked men
+    public static void CorruptSmoke(Vector2 position, float speed)
+    {
+        Vector2 velocity = new Vector2(Random.Range(-0.3f, 0.3f), Random.Range(0.5f, 1f) * speed);
+        Color color = Random.value < 0.35f ? corruptColors[1] : new Color(0.16f, 0.06f, 0.24f);
+        color.a = 0.6f;
+        int order = Random.value < 0.75f ? 1 : PoisonOrder; // most of it is behind him
+        SimpleParticle puff = Spawn(PuffSprite, position, velocity, color, order);
+        puff.life = Random.Range(0.6f, 1.1f);
+        puff.startSize = Random.Range(0.5f, 0.9f);
+        puff.endSize = 0.1f;
+        puff.sway = 0.3f;
         puff.fadeSpeed = 2f;
     }
 

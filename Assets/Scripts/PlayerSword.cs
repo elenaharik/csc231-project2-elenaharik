@@ -127,6 +127,14 @@ public class PlayerSword : MonoBehaviour
             if (projectile != null && !projectile.WasParried() && !IsBehind(projectile.transform.position))
             {
                 projectile.SendBack(IsOnFire());
+
+                // hitting the masked men's fire lights her sword (winter level)
+                PlayerCold cold = GetComponent<PlayerCold>();
+                if (projectile.isFire && cold != null)
+                {
+                    cold.LightFire();
+                }
+
                 parryDelayTimer = 0; // good timing: she can parry again right away
                 Effects.Glint(projectile.transform.position, 1.3f);
             }

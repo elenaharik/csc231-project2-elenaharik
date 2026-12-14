@@ -185,7 +185,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4289914623
+    rgba: 4290964991
   m_fontColor: {r: 1, g: 0.93, b: 0.76, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -3119,7 +3119,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 4
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 4171c90b19eba92469a18857db1573d1, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -4943,7 +4943,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4286635007
   m_fontColor: {r: 1, g: 0.86, b: 0.5, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -5449,7 +5449,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4289914623
+    rgba: 4290964991
   m_fontColor: {r: 1, g: 0.93, b: 0.76, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -7167,6 +7167,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3fd78ccf18918aa47841662824f67db7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ForestAmbience
+  isWinter: 0
+  maxFlakes: 90
+  flakesPerSecond: 14
   maxLeaves: 14
   leavesPerSecond: 1.2
   leafColors:
@@ -9757,7 +9760,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4289914623
+    rgba: 4290964991
   m_fontColor: {r: 1, g: 0.93, b: 0.76, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -10748,7 +10751,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 4
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 4171c90b19eba92469a18857db1573d1, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}

@@ -10,10 +10,12 @@ public class EnemyHealth : MonoBehaviour
     public float knockbackForce = 1.5f;
     public float hurtTime = 0.3f;        // enemy stops moving for this long after a hit
     public float destroyDelay = 1.5f;    // time for the death animation before it disappears
+    public bool keepBody = false;        // ticked = the body stays on the ground and never disappears
 
     private int health;
     private bool isDead;
     private float hurtTimer;
+    private float floorHeight;           // where the body must lie
     private SpriteRenderer sr;
     private Rigidbody2D rb;
     private Animator anim;
@@ -31,6 +33,14 @@ public class EnemyHealth : MonoBehaviour
         if (hurtTimer > 0)
         {
             hurtTimer -= Time.deltaTime;
+        }
+
+        // if it died in the air, the body falls down to the floor
+        if (isDead && keepBody && transform.position.y > floorHeight)
+        {
+            Vector3 position = transform.position;
+            position.y = Mathf.MoveTowards(position.y, floorHeight, 8f * Time.deltaTime);
+            transform.position = position;
         }
     }
 
@@ -80,7 +90,22 @@ public class EnemyHealth : MonoBehaviour
             rb.bodyType = RigidbodyType2D.Kinematic;
         }
 
-        Destroy(gameObject, destroyDelay);
+        if (keepBody)
+        {
+            FindFloor();
+        }
+        else
+        {
+            Destroy(gameObject, destroyDelay);
+        }
+    }
+
+    // looks for the ground under the body
+    void FindFloor()
+    {
+        Vector2 origin = (Vector2)transform.position + Vector2.up * 0.5f;
+        RaycastHit2D hit = Physics2D.Raycast(origin, Vector2.down, 10f, LayerMask.GetMask("ground"));
+        floorHeight = hit ? hit.point.y : transform.position.y;
     }
 
     void PlayAnimation(string state)
@@ -102,6 +127,12 @@ public class EnemyHealth : MonoBehaviour
     public bool IsDead()
     {
         return isDead;
+    }
+
+    // the boss bar uses this
+    public int GetHealth()
+    {
+        return health;
     }
 
     public bool IsHurt()
