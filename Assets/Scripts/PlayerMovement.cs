@@ -22,6 +22,10 @@ public class PlayerMovement : MonoBehaviour
     public float groundCheckRadius = 0.15f;
     public LayerMask groundLayer;
 
+    [Header("Frozen feet (winter)")]
+    public float iceGrip = 8f;     // how fast she speeds up and stops on ice (smaller = more slippery)
+    public float iceAirGrip = 20f;
+
     [Header("Jump Help")]
     public float coyoteTime = 0.1f;     // can still jump a moment after walking off a ledge
     public float jumpBufferTime = 0.1f; // jump pressed a moment before landing still counts
@@ -34,11 +38,16 @@ public class PlayerMovement : MonoBehaviour
     private float coyoteCounter;
     private float jumpBufferCounter;
     private float knockbackTimer; // while > 0 she is pushed back and can't steer
+    private float slideSpeed;     // her speed while she slides on ice
     private float airTime;        // how long she has been in the air (for the landing sound)
     private float runDustTimer;   // time until the next little dust puff while running
 
     [HideInInspector]
     public bool canMove = true; // PlayerHealth turns this off when she dies
+    [HideInInspector]
+    public bool isFrozen;       // PlayerCold: she is inside a block of ice
+    [HideInInspector]
+    public bool isSlippery;     // PlayerCold: her feet are frozen, she slides
 
     void Start()
     {
@@ -85,7 +94,7 @@ public class PlayerMovement : MonoBehaviour
         {
             knockbackTimer -= Time.deltaTime;
         }
-        if (!canMove || knockbackTimer > 0)
+        if (!canMove || isFrozen || knockbackTimer > 0)
         {
             moveInput = 0;
             jumpPressed = false;
@@ -164,7 +173,7 @@ public class PlayerMovement : MonoBehaviour
         // fall faster than rising
         if (rb.linearVelocity.y < 0)
         {
-            rb.gravityScale = fallGravity;
+            rb.gravityScale = fallGravity * Winter.fallSpeed; // 1, or less in a blizzard (she floats down)
         }
         else
         {
@@ -191,7 +200,29 @@ public class PlayerMovement : MonoBehaviour
         }
 
         // physics movement goes in FixedUpdate
-        rb.linearVelocity = new Vector2(moveInput * moveSpeed, rb.linearVelocity.y);
+        float speed = moveInput * moveSpeed;
+
+        // the blizzard pushes her (0 when there is no wind)
+        // if she stands still on the ground it can't push her, unless her feet are frozen
+        bool standsStill = isGrounded && moveInput == 0 && !isSlippery;
+        if (canMove && !isFrozen && !standsStill)
+        {
+            speed += isGrounded ? Winter.pushOnGround : Winter.pushInAir;
+        }
+
+        // with frozen feet the speed only changes slowly, so she slides
+        if (isSlippery && !isFrozen)
+        {
+            float grip = isGrounded ? iceGrip : iceAirGrip;
+            slideSpeed = Mathf.MoveTowards(slideSpeed, speed, grip * Time.fixedDeltaTime);
+            speed = slideSpeed;
+        }
+        else
+        {
+            slideSpeed = speed;
+        }
+
+        rb.linearVelocity = new Vector2(speed, rb.linearVelocity.y);
     }
 
     // PlayerHealth calls this when she gets hit

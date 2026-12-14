@@ -9,6 +9,7 @@ public class Checkpoint : MonoBehaviour
     public Vector3 respawnOffset = new Vector3(0, 1f, 0);   // so she appears above the ground, not inside it
 
     private bool isLit;
+    private GameObject visitor;         // the player while she stands at the fire
     private SpriteRenderer sr;
     private Animator anim;
 
@@ -25,8 +26,34 @@ public class Checkpoint : MonoBehaviour
         }
     }
 
+    void Update()
+    {
+        // winter level: the fire warms her and lights her sword, as long as she stands here
+        if (visitor != null)
+        {
+            PlayerCold cold = visitor.GetComponent<PlayerCold>();
+            if (cold != null)
+            {
+                cold.LightFire();
+            }
+        }
+    }
+
+    void OnTriggerExit2D(Collider2D other)
+    {
+        if (other.CompareTag("Player"))
+        {
+            visitor = null;
+        }
+    }
+
     void OnTriggerEnter2D(Collider2D other)
     {
+        if (other.CompareTag("Player"))
+        {
+            visitor = other.gameObject;
+        }
+
         if (isLit || !other.CompareTag("Player"))
         {
             return;

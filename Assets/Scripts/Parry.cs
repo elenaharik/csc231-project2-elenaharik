@@ -7,9 +7,12 @@ public class Parry : MonoBehaviour
 {
     public int damage = 1;              // damage to the enemy when it is sent back
     public float returnSpeed = 12f;
+    public int fireDamage = 2;          // damage when she parries it with a burning sword
+    public bool isIce;                  // ticked = ice splash, unticked = poison splash
 
     private EnemyHealth thrower;        // the enemy that threw it
     private bool wasParried;
+    private bool isFireball;
     private Rigidbody2D rb;
 
     void Awake()
@@ -48,9 +51,18 @@ public class Parry : MonoBehaviour
     }
 
     // the player's sword calls this
-    public void SendBack()
+    public void SendBack(bool onFire)
     {
         wasParried = true;
+
+        // a burning sword turns an ice bomb into a fireball
+        if (onFire && isIce)
+        {
+            isFireball = true;
+            damage = fireDamage;
+            GetComponent<SpriteRenderer>().sprite = Resources.Load<Sprite>("Fireball");
+        }
+
         rb.gravityScale = 0;
         rb.linearVelocity = Vector2.up * returnSpeed; // goes straight up if the enemy is already gone
         AudioManager.Play(Sound.EnemyHit);
@@ -63,6 +75,11 @@ public class Parry : MonoBehaviour
         {
             Vector2 direction = (thrower.transform.position - transform.position).normalized;
             rb.linearVelocity = direction * returnSpeed;
+        }
+
+        if (isFireball)
+        {
+            Effects.Flames(transform.position, 1); // a trail of fire
         }
     }
 
@@ -77,7 +94,18 @@ public class Parry : MonoBehaviour
         if (enemy != null)
         {
             enemy.TakeDamage(damage, transform.position);
-            Effects.PoisonSplash(transform.position, 10);
+            if (isFireball)
+            {
+                Effects.Flames(transform.position, 16);
+            }
+            else if (isIce)
+            {
+                Effects.IceSplash(transform.position, 10);
+            }
+            else
+            {
+                Effects.PoisonSplash(transform.position, 10);
+            }
             Destroy(gameObject);
         }
     }

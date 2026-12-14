@@ -19,6 +19,20 @@ public static class Effects
     static readonly Color glintColor = new Color(1f, 0.97f, 0.8f, 1f);
 
     static readonly Color poisonColor = new Color(0.72f, 0.94f, 0.29f, 1f);
+    static readonly Color[] fireColors =
+    {
+        new Color(1f, 0.95f, 0.6f),    // light yellow
+        new Color(1f, 0.75f, 0.2f),    // yellow
+        new Color(1f, 0.5f, 0.1f),     // orange
+        new Color(0.85f, 0.25f, 0.05f) // red
+    };
+    static readonly Color[] iceColors =
+    {
+        new Color(1f, 1f, 1f),
+        new Color(0.8f, 0.94f, 1f),
+        new Color(0.6f, 0.84f, 1f)
+    };
+    static readonly Color herbColor = new Color(1f, 0.88f, 0.45f, 1f);
 
     static readonly Color[] autumnColors =
     {
@@ -32,6 +46,7 @@ public static class Effects
     static Sprite dropSprite;
     static Sprite bubbleSprite;
     static Sprite leafSprite;
+    static Sprite puffSprite;
     static Sprite lineSprite;
 
     // ---------------------------------------------------------------
@@ -124,6 +139,72 @@ public static class Effects
         bubble.fadeSpeed = 6f;
     }
 
+    // little flames that fly up (burning sword, fireball). Many at once = a burst.
+    public static void Flames(Vector2 position, int count)
+    {
+        for (int i = 0; i < count; i++)
+        {
+            Vector2 velocity = new Vector2(Random.Range(-1f, 1f), Random.Range(0.8f, 2.2f));
+            if (count > 1)
+            {
+                velocity *= 1.6f;
+            }
+            Color color = fireColors[Random.Range(0, fireColors.Length)];
+            SimpleParticle flame = Spawn(DotSprite, position, velocity, color, PoisonOrder + 1);
+            flame.life = Random.Range(0.3f, 0.6f);
+            flame.startSize = Random.Range(0.6f, 1.1f);
+            flame.endSize = 0.1f;
+            flame.gravity = -2f; // fire goes up
+            flame.fadeSpeed = 3f;
+        }
+    }
+
+    // small pieces of ice that fly away and fall
+    public static void IceSplash(Vector2 position, int count)
+    {
+        for (int i = 0; i < count; i++)
+        {
+            Vector2 velocity = new Vector2(Random.Range(-3f, 3f), Random.Range(1f, 4f));
+            if (count == 1)
+            {
+                velocity *= 0.4f;
+            }
+            Color color = iceColors[Random.Range(0, iceColors.Length)];
+            SimpleParticle piece = Spawn(DotSprite, position, velocity, color, PoisonOrder);
+            piece.life = Random.Range(0.3f, 0.6f);
+            piece.startSize = Random.Range(0.5f, 1f);
+            piece.endSize = 0.3f;
+            piece.gravity = 10f;
+            piece.spin = Random.Range(-300f, 300f);
+            piece.fadeSpeed = 4f;
+        }
+    }
+
+    // one puff of icy smoke (cold cloud)
+    public static void ColdPuff(Vector2 position)
+    {
+        Vector2 velocity = new Vector2(Random.Range(-0.3f, 0.3f), Random.Range(0f, 0.5f));
+        Color color = iceColors[Random.Range(0, iceColors.Length)];
+        color.a = 0.75f;
+        SimpleParticle puff = Spawn(PuffSprite, position, velocity, color, PoisonOrder);
+        puff.life = Random.Range(0.4f, 0.7f);
+        puff.startSize = Random.Range(0.6f, 1f);
+        puff.endSize = Random.Range(1.2f, 1.7f);
+        puff.fadeSpeed = 2f;
+    }
+
+    // a small gold bubble that floats up from her while a herb protects her
+    public static void HerbBubble(Vector2 position)
+    {
+        Vector2 velocity = Vector2.up * Random.Range(0.9f, 1.4f);
+        SimpleParticle bubble = Spawn(BubbleSprite, position, velocity, herbColor, PoisonOrder);
+        bubble.life = Random.Range(0.6f, 0.9f);
+        bubble.startSize = 0.4f;
+        bubble.endSize = Random.Range(0.7f, 1f);
+        bubble.sway = 0.25f;
+        bubble.fadeSpeed = 4f;
+    }
+
     // ---------------------------------------------------------------
     // helpers
     // ---------------------------------------------------------------
@@ -145,6 +226,32 @@ public static class Effects
     }
 
     // tiny pixel pictures: '#' = solid, '+' = half see-through, '.' = empty
+    public static Sprite PuffSprite
+    {
+        get
+        {
+            if (puffSprite == null)
+            {
+                puffSprite = MakeSprite(new string[] {
+                    "....######....",
+                    "..##########..",
+                    ".############.",
+                    ".############.",
+                    "##############",
+                    "##############",
+                    "##############",
+                    "#############m",
+                    "############mm",
+                    "###########mmm",
+                    ".########mmmm.",
+                    ".mmmmmmmmmmmm.",
+                    "..mmmmmmmmmm..",
+                    "....mmmmmm...." }, 24);
+            }
+            return puffSprite;
+        }
+    }
+
     public static Sprite DotSprite
     {
         get

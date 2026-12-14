@@ -77,14 +77,23 @@ public class PlayerHealth : MonoBehaviour
         StartCoroutine(HurtBlink(true));
     }
 
-    // poison: no knockback and no blinking, and it always leaves her 1 health
+    // poison: no knockback and no blinking, but it can kill her
     public void TakePoisonDamage(int damage)
     {
-        if (isDead || health <= 1)
+        if (isDead)
         {
             return;
         }
-        health = Mathf.Max(1, health - damage);
+
+        health -= damage;
+
+        if (health <= 0)
+        {
+            health = 0;
+            Die();
+            return;
+        }
+
         AudioManager.Play(Sound.Hurt);
     }
 

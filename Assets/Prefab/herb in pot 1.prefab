@@ -107,3 +107,4 @@ MonoBehaviour:
   floatHeight: 0
   floatSpeed: 0
   pickupEffect: {fileID: 0}
+  immunityTime: 5

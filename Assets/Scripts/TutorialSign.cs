@@ -1,7 +1,7 @@
 using TMPro;
 using UnityEngine;
 
-// A floating hint in the level, like "SPACE to jump".
+// A wooden sign with a hint in the level, like "SPACE to jump".
 // It fades in when the player comes close and fades out when she walks away.
 // Make an empty object, put this script on it, and type the message.
 public class TutorialSign : MonoBehaviour
@@ -25,7 +25,7 @@ public class TutorialSign : MonoBehaviour
             player = playerObject.transform;
         }
 
-        text = MakeWorldText(transform, offset, message, textSize);
+        text = MakeWorldText(transform, offset + Vector3.up * 0.5f, message, textSize); // a bit higher, so the board is above her head
         box = MakeBox(text);
         SetAlpha(0);
     }
@@ -49,10 +49,12 @@ public class TutorialSign : MonoBehaviour
     void SetAlpha(float a)
     {
         text.alpha = a;
-        box.color = new Color(0f, 0f, 0f, 0.55f * a);
+        box.color = new Color(1f, 1f, 1f, a);
     }
 
     // ---------- helpers (the portal uses these too) ----------
+
+    public static readonly Color darkBrown = new Color(0.25f, 0.13f, 0.07f);
 
     // text that lives in the level (not on the screen UI)
     public static TextMeshPro MakeWorldText(Transform parent, Vector3 localPosition, string message, float size)
@@ -69,35 +71,34 @@ public class TutorialSign : MonoBehaviour
         t.text = message;
         t.fontSize = size;
         t.alignment = TextAlignmentOptions.Center;
-        t.color = new Color(1f, 0.95f, 0.82f);
-        t.rectTransform.sizeDelta = new Vector2(8f, 2f);
+        t.color = darkBrown;
+        t.rectTransform.sizeDelta = new Vector2(6f, 2f); // longer messages go on a second line
         t.sortingOrder = 20; // in front of everything in the level
         return t;
     }
 
-    // dark see-through box behind the text so it is easy to read
+    // wooden board behind the text, the same one as in the menus
     public static SpriteRenderer MakeBox(TextMeshPro t)
     {
-        GameObject go = new GameObject("HintBox");
+        GameObject go = new GameObject("HintBoard");
         go.transform.SetParent(t.transform, false);
 
         SpriteRenderer sr = go.AddComponent<SpriteRenderer>();
-        Texture2D white = Texture2D.whiteTexture;
-        sr.sprite = Sprite.Create(white, new Rect(0, 0, white.width, white.height), new Vector2(0.5f, 0.5f), white.width); // 1x1 unit square
-        sr.color = new Color(0f, 0f, 0f, 0.55f);
-        sr.sortingOrder = 19; // just behind the text
+        sr.sprite = Resources.Load<Sprite>("SignBoard"); // the picture in Assets/Resources
+        sr.drawMode = SpriteDrawMode.Sliced;             // only the middle stretches, the corners keep their shape
+        sr.sortingOrder = 19;                            // just behind the text
 
         FitBox(t, sr);
         return sr;
     }
 
-    // makes the box the same size as the text (call again when the text changes)
+    // makes the board big enough for the text (call again when the text changes)
     public static void FitBox(TextMeshPro t, SpriteRenderer box)
     {
         t.ForceMeshUpdate();
         Bounds bounds = t.textBounds;
         box.transform.localPosition = bounds.center;
-        box.transform.localScale = new Vector3(bounds.size.x + 0.4f, bounds.size.y + 0.25f, 1f);
+        box.size = new Vector2(bounds.size.x + 0.9f, bounds.size.y + 0.75f);
     }
 
     // shows where the sign is in the Scene view

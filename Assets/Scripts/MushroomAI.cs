@@ -7,6 +7,7 @@ using UnityEngine;
 // The autumn mushroom uses this script too, with "Poisonous" ticked:
 // - its hits also poison her
 // - from far away it throws poison spores (she can parry them, see Parry)
+// The ice mushroom has an "Ice Spikes Prefab": from far away it makes ice spikes under her (see IceSpikes)
 // Needs: Rigidbody2D, Animator (Idle, Run, Attack, Hit, Die), EnemyHealth
 public class MushroomAI : MonoBehaviour
 {
@@ -30,6 +31,7 @@ public class MushroomAI : MonoBehaviour
     [Header("Poison (autumn mushroom)")]
     public bool poisonous = false;
     public GameObject sporePrefab;
+    public GameObject iceSpikesPrefab;   // only for the ice mushroom
     public float throwRange = 8f;        // throws when she is closer than this...
     public float throwMinDistance = 3f;  // ...but further than this (closer = it walks and hits)
     public float throwCooldown = 3f;
@@ -117,8 +119,9 @@ public class MushroomAI : MonoBehaviour
             return;
         }
 
-        // ----- throwing poison -----
-        if (poisonous && throwTimer <= 0 && CanThrow())
+        // ----- throwing poison or making ice spikes -----
+        bool attacksFromFar = poisonous || iceSpikesPrefab != null;
+        if (attacksFromFar && throwTimer <= 0 && CanThrow())
         {
             direction = player.position.x > transform.position.x ? 1 : -1;
             UpdateFacing();
@@ -228,6 +231,12 @@ public class MushroomAI : MonoBehaviour
 
     void ThrowSpore()
     {
+        if (iceSpikesPrefab != null)
+        {
+            IceSpikes.Create(iceSpikesPrefab, player.position, groundLayer);
+            return;
+        }
+
         float flightTime = firstThrow ? sporeFlightTime : Parry.TrickTime(sporeFlightTime, trickChance);
         firstThrow = false;
 

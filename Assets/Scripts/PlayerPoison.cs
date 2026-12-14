@@ -2,13 +2,17 @@ using UnityEngine;
 
 // Poison on the player: she glows green, bubbles come off her, and she slowly loses health.
 // - getting poisoned again only restarts the timer, it doesn't get stronger
-// - picking up a herb cures it
-// - it stops at 1 health, so poison alone never kills her
+// - picking up a herb cures it, and for a while she can't be poisoned again (see HerbShield)
+// - it can kill her
 public class PlayerPoison : MonoBehaviour
 {
     public int ticks = 2;               // how many times it takes health
     public float timeBetweenTicks = 1.5f;
     public Color poisonTint = new Color(0.75f, 1f, 0.6f);
+
+    private float immunityLeft;         // seconds, 0 = not protected
+    private HerbShield shield;
+    private bool levelHasPoison;
 
     private int ticksLeft;
     private float tickTimer;
@@ -20,12 +24,44 @@ public class PlayerPoison : MonoBehaviour
     {
         health = GetComponent<PlayerHealth>();
         sr = GetComponent<SpriteRenderer>();
+
+        // only Level 2 has poison, in the other levels the shield would only confuse the player
+        levelHasPoison = FindAnyObjectByType<BomberAI>() != null && FindAnyObjectByType<Winter>() == null;
+        shield = gameObject.AddComponent<HerbShield>();
+    }
+
+    // a herb calls this
+    public void StartImmunity(float seconds)
+    {
+        if (levelHasPoison)
+        {
+            immunityLeft = seconds;
+        }
+    }
+
+    public bool IsImmune()
+    {
+        return immunityLeft > 0;
+    }
+
+    void UpdateShield()
+    {
+        if (health.IsDead())
+        {
+            immunityLeft = 0;
+        }
+
+        immunityLeft = Mathf.Max(0, immunityLeft - Time.deltaTime);
+
+        // it blinks during the last 1.5 seconds, so she knows it is almost over
+        bool blinkedOff = immunityLeft < 1.5f && Mathf.Sin(Time.time * 25f) > 0;
+        shield.Show(immunityLeft > 0 && !blinkedOff);
     }
 
     // the mushroom, its spores, the bombs and the puddles call this
     public void StartPoison()
     {
-        if (health.IsDead())
+        if (health.IsDead() || IsImmune())
         {
             return;
         }
@@ -50,6 +86,8 @@ public class PlayerPoison : MonoBehaviour
 
     void Update()
     {
+        UpdateShield();
+
         if (ticksLeft <= 0)
         {
             return;
@@ -77,8 +115,9 @@ public class PlayerPoison : MonoBehaviour
             health.TakePoisonDamage(1);
             ticksLeft--;
 
-            if (ticksLeft <= 0)
+            if (ticksLeft <= 0 || health.IsDead())
             {
+                ticksLeft = 0;
                 sr.color = Color.white;
             }
         }

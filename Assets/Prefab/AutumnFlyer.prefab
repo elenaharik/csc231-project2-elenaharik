@@ -232,3 +232,8 @@ MonoBehaviour:
   windUpTime: 0.6
   cooldown: 2
   bombFlightTime: 1.3
+  trickChance: 0.5
+  doubleChance: 0.4
+  dropPrefab: {fileID: 3491995623028179066, guid: bd9b2bd681b75cb45b5e81a494ae00d7, type: 3}
+  dropCount: 6
+  dropSpread: 3

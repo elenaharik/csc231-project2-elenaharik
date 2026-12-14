@@ -9,6 +9,7 @@ public class PlayerSword : MonoBehaviour
     public float attackRange = 0.6f;
     public LayerMask enemyLayer;
     public int damage = 1;
+    public int fireDamage = 2;         // against ice enemies, while her sword burns (winter level)
 
     [Header("Parry")]
     public float parryDistance = 1.3f;    // how close a projectile must be
@@ -45,7 +46,7 @@ public class PlayerSword : MonoBehaviour
         bool attackPressed = Keyboard.current.jKey.wasPressedThisFrame
                           || Mouse.current.leftButton.wasPressedThisFrame;
 
-        if (attackPressed && cooldownTimer <= 0)
+        if (attackPressed && cooldownTimer <= 0 && !movement.isFrozen)
         {
             Swing();
         }
@@ -81,17 +82,39 @@ public class PlayerSword : MonoBehaviour
         // the sword blade glints at the end of the swing
         Effects.Glint(attackPoint.position, 0.8f);
 
+        bool onFire = IsOnFire();
+        IceWall lastWall = null;
+
         foreach (Collider2D hit in hits)
         {
             EnemyHealth enemy = hit.GetComponentInParent<EnemyHealth>();
             if (enemy != null)
             {
-                enemy.TakeDamage(damage, transform.position);
+                bool burnsIt = onFire && enemy.isIce;
+                enemy.TakeDamage(burnsIt ? fireDamage : damage, transform.position);
+                if (burnsIt)
+                {
+                    Effects.Flames(hit.transform.position, 10);
+                }
 
                 // a bigger sparkle where the sword hit the enemy
                 Effects.Glint(hit.ClosestPoint(attackPoint.position), 1.3f);
             }
+
+            IceWall wall = hit.GetComponentInParent<IceWall>();
+            if (wall != null && wall != lastWall) // one swing = one hit
+            {
+                wall.Hit(onFire, attackPoint.position);
+                lastWall = wall;
+            }
         }
+    }
+
+    // only in the winter level, after touching a campfire
+    bool IsOnFire()
+    {
+        PlayerCold cold = GetComponent<PlayerCold>();
+        return cold != null && cold.IsOnFire();
     }
 
     // a projectile close to her, in front or above, is sent back to its enemy
@@ -103,7 +126,7 @@ public class PlayerSword : MonoBehaviour
             Parry projectile = hit.GetComponent<Parry>();
             if (projectile != null && !projectile.WasParried() && !IsBehind(projectile.transform.position))
             {
-                projectile.SendBack();
+                projectile.SendBack(IsOnFire());
                 parryDelayTimer = 0; // good timing: she can parry again right away
                 Effects.Glint(projectile.transform.position, 1.3f);
             }

@@ -6,6 +6,7 @@ using UnityEngine;
 public class EnemyHealth : MonoBehaviour
 {
     public int maxHealth = 3;
+    public bool isIce = false;           // ice enemies take more damage from the burning sword
     public float knockbackForce = 1.5f;
     public float hurtTime = 0.3f;        // enemy stops moving for this long after a hit
     public float destroyDelay = 1.5f;    // time for the death animation before it disappears

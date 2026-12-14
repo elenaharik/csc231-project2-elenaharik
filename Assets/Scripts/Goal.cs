@@ -54,7 +54,9 @@ public class Goal : MonoBehaviour
 
         if (herbs < herbsNeeded)
         {
-            newText = "Find all " + herbsNeeded + " herbs!  (" + herbs + " / " + herbsNeeded + ")";
+            // there can be more herbs in the level than she needs
+            string all = GameManager.instance.GetTotalHerbs() > herbsNeeded ? "" : "all ";
+            newText = "Find " + all + herbsNeeded + " herbs!  (" + herbs + " / " + herbsNeeded + ")";
         }
         if (enemies > 0)
         {
@@ -77,19 +79,19 @@ public class Goal : MonoBehaviour
             lastText = newText;
         }
 
-        // color: red warning, green when open, cream otherwise
+        // color: red warning, green when open, brown otherwise
         if (warningTimer > 0)
         {
             warningTimer -= Time.deltaTime;
-            message.color = new Color(1f, 0.4f, 0.35f);
+            message.color = new Color(0.8f, 0.1f, 0.05f);
         }
         else if (isOpen)
         {
-            message.color = new Color(0.6f, 1f, 0.6f);
+            message.color = new Color(0.15f, 0.45f, 0.1f);
         }
         else
         {
-            message.color = new Color(1f, 0.95f, 0.82f);
+            message.color = TutorialSign.darkBrown;
         }
     }
 

@@ -20,6 +20,9 @@ public class Herb : MonoBehaviour
     public float pickupTime = 0.2f;    // how long the pickup flash lasts
     public GameObject pickupEffect;    // optional: sparkles (we add these in the polish step)
 
+    [Header("Poison")]
+    public float immunityTime = 5f;   // poison can't touch her for this many seconds
+
     private bool collected;
     private float glowOffset;
     private SpriteRenderer sr;
@@ -112,11 +115,12 @@ public class Herb : MonoBehaviour
         collected = true;
         AudioManager.Play(Sound.Collect);
 
-        // herbs cure poison
+        // herbs cure poison and protect her from it for a while
         PlayerPoison poison = other.GetComponent<PlayerPoison>();
         if (poison != null)
         {
             poison.Cure();
+            poison.StartImmunity(immunityTime);
         }
 
         if (GameManager.instance == null)

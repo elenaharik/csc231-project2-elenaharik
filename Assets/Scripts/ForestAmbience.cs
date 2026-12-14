@@ -2,10 +2,15 @@ using System.Collections.Generic;
 using UnityEngine;
 
 // Makes the forest feel alive: leaves slowly fall across the screen,
-// and every few seconds a gust of wind blows them (with faint wind lines).
+// (or snow in the winter level), and every few seconds a gust of wind blows them (with faint wind lines).
 // Put this on the Main Camera.
 public class ForestAmbience : MonoBehaviour
 {
+    [Header("Snow")]
+    public bool isWinter = false;     // ticked = snow falls instead of leaves
+    public int maxFlakes = 90;
+    public float flakesPerSecond = 14f;
+
     [Header("Leaves")]
     public int maxLeaves = 14;
     public float leavesPerSecond = 1.2f;
@@ -25,9 +30,16 @@ public class ForestAmbience : MonoBehaviour
     private float leafTimer;
     private float gustTimer;
     private float gustTimeLeft;
+    private float blizzardLineTimer;
 
     void Start()
     {
+        if (isWinter)
+        {
+            maxLeaves = maxFlakes;
+            leavesPerSecond = flakesPerSecond;
+        }
+
         cam = GetComponent<Camera>();
         gustTimer = gustEvery;
         Effects.wind = 0;
@@ -43,7 +55,14 @@ public class ForestAmbience : MonoBehaviour
         if (leafTimer <= 0 && leaves.Count < maxLeaves)
         {
             leafTimer = 1f / leavesPerSecond;
-            SpawnLeaf();
+            if (isWinter)
+            {
+                SpawnSnow();
+            }
+            else
+            {
+                SpawnLeaf();
+            }
         }
 
         // ----- wind gusts -----
@@ -54,7 +73,7 @@ public class ForestAmbience : MonoBehaviour
             gustTimeLeft = gustLength;
             for (int i = 0; i < 3; i++)
             {
-                SpawnWindLine();
+                SpawnWindLine(1);
             }
         }
 
@@ -63,6 +82,16 @@ public class ForestAmbience : MonoBehaviour
         {
             gustTimeLeft -= Time.deltaTime;
             targetWind = gustStrength;
+        }
+        if (Winter.windDirection != 0)
+        {
+            targetWind = Winter.windDirection * 8f; // blizzard
+            blizzardLineTimer -= Time.deltaTime;
+            if (blizzardLineTimer <= 0)
+            {
+                blizzardLineTimer = 0.08f;
+                SpawnWindLine(Winter.windDirection * 3f);
+            }
         }
         Effects.wind = Mathf.Lerp(Effects.wind, targetWind, Time.deltaTime * 2f);
     }
@@ -91,15 +120,37 @@ public class ForestAmbience : MonoBehaviour
         leaves.Add(leaf);
     }
 
-    void SpawnWindLine()
+    void SpawnSnow()
     {
         float halfHeight = cam.orthographicSize;
         float halfWidth = halfHeight * cam.aspect;
 
-        float x = cam.transform.position.x - halfWidth + Random.Range(0f, halfWidth);
+        // some snow starts outside the screen, the wind blows it in
+        float x = cam.transform.position.x + Random.Range(-halfWidth * 1.6f, halfWidth * 1.6f);
+        float y = cam.transform.position.y + halfHeight + 0.3f;
+        Vector2 velocity = new Vector2(Random.Range(-0.2f, 0.2f), Random.Range(-1f, -2f));
+
+        SimpleParticle flake = Effects.Spawn(Effects.DotSprite, new Vector2(x, y), velocity, new Color(1f, 1f, 1f, 0.9f), 3);
+        flake.life = 9f;
+        flake.startSize = Random.Range(0.3f, 0.8f); // small ones look further away
+        flake.endSize = flake.startSize;
+        flake.sway = Random.Range(0.2f, 0.6f);
+        flake.useWind = true;
+        flake.fadeSpeed = 6f;
+        leaves.Add(flake);
+    }
+
+    // speed: 1 = a light gust to the right, -3 = strong wind to the left
+    void SpawnWindLine(float speed)
+    {
+        float halfHeight = cam.orthographicSize;
+        float halfWidth = halfHeight * cam.aspect;
+
+        // it starts on the side where the wind comes from
+        float x = cam.transform.position.x - Mathf.Sign(speed) * Random.Range(0f, halfWidth);
         float y = cam.transform.position.y + Random.Range(-halfHeight * 0.6f, halfHeight * 0.8f);
 
-        SimpleParticle line = Effects.Spawn(Effects.LineSprite, new Vector2(x, y), new Vector2(Random.Range(5f, 7f), 0), new Color(1f, 1f, 1f, 0.3f), 3);
+        SimpleParticle line = Effects.Spawn(Effects.LineSprite, new Vector2(x, y), new Vector2(Random.Range(5f, 7f) * speed, 0), new Color(1f, 1f, 1f, Mathf.Abs(speed) > 1 ? 0.6f : 0.3f), 3);
         line.life = Random.Range(1.2f, 1.6f);
         line.startSize = 1f;              // stays 1 pixel thin
         line.endSize = 1f;

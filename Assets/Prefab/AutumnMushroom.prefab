@@ -109,7 +109,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: caab2a1856d732b4b98e34812fe99685, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
-  maxHealth: 3
+  maxHealth: 4
   knockbackForce: 4
   hurtTime: 0.3
   destroyDelay: 1.5
@@ -240,6 +240,7 @@ MonoBehaviour:
   throwMinDistance: 3
   throwCooldown: 3
   sporeFlightTime: 1
+  trickChance: 0.5
 --- !u!114 &6014896625200081276
 MonoBehaviour:
   m_ObjectHideFlags: 0

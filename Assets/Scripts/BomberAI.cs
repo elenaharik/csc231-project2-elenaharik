@@ -1,9 +1,10 @@
 using UnityEngine;
 
-// Autumn flyer:
+// Autumn flyer (the ice flyer uses this too, with ice bombs):
 // - stays high in the air, flying left and right around where you place it
 // - when the player is close, it follows above her and throws poison bombs
 // - the sword can't reach it, so she has to parry its bombs (see Parry)
+// - when it dies it explodes, and poison drops rain down and leave puddles (see PoisonDrop)
 // Needs: Rigidbody2D (Kinematic), Animator (Fly, SmashStart, Hit, Die), EnemyHealth
 public class BomberAI : MonoBehaviour
 {
@@ -22,12 +23,18 @@ public class BomberAI : MonoBehaviour
     [Range(0, 1)] public float trickChance = 0.5f;  // how often a throw is extra fast or slow
     [Range(0, 1)] public float doubleChance = 0.4f; // how often it throws two bombs
 
+    [Header("Explosion when it dies")]
+    public GameObject dropPrefab;       // empty = it doesn't explode (ice flyer)
+    public int dropCount = 6;
+    public float dropSpread = 3f;       // how fast the drops fly left and right (bigger = wider rain)
+
     private Vector2 startPosition;
     private int direction = 1;
     private float cooldownTimer = 1f;
     private float windUpTimer;
     private float bobTimer;
     private bool isWindingUp;
+    private bool hasExploded;
     private bool firstThrow = true;     // the first bomb is always simple, so she can learn
     private string currentState;
 
@@ -54,6 +61,12 @@ public class BomberAI : MonoBehaviour
 
     void FixedUpdate()
     {
+        if (health.IsDead() && !hasExploded && dropPrefab != null)
+        {
+            hasExploded = true;
+            Explode();
+        }
+
         if (health.IsDead() || health.IsHurt())
         {
             isWindingUp = false;
@@ -164,6 +177,20 @@ public class BomberAI : MonoBehaviour
         Vector2 start = (Vector2)transform.position + Vector2.down * 0.8f;
         GameObject bomb = Instantiate(bombPrefab, start, Quaternion.identity);
         bomb.GetComponent<Parry>().Throw(health, target, flightTime);
+    }
+
+    // throws poison drops up in the air. They fall back down like rain.
+    void Explode()
+    {
+        Effects.PoisonSplash(transform.position, 30);
+
+        for (int i = 0; i < dropCount; i++)
+        {
+            GameObject drop = Instantiate(dropPrefab, transform.position, Quaternion.identity);
+            // a different height for each one, so they don't all land at the same time
+            Vector2 speed = new Vector2(Random.Range(-dropSpread, dropSpread), Random.Range(2f, 7f));
+            drop.GetComponent<Rigidbody2D>().linearVelocity = speed;
+        }
     }
 
     void UpdateFacing()
