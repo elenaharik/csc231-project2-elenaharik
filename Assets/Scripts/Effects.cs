@@ -3,6 +3,9 @@ using UnityEngine;
 // Small visual effects that any script can make with one line:
 //   Effects.Dust(position, 6);     a puff of dust
 //   Effects.Glint(position);       a sword sparkle
+//   Effects.Leaves(position, 1.5f, 10);  leaves falling off something
+//   Effects.PoisonSplash(position, 8);  green drops flying out
+//   Effects.PoisonBubble(position);     one green bubble floating up
 // The tiny pixel-art pictures are drawn here in code, so nothing needs to be set up in Unity.
 public static class Effects
 {
@@ -10,12 +13,24 @@ public static class Effects
 
     // sorting order: drawn in front of the ground and characters
     const int EffectsOrder = 5;
+    const int PoisonOrder = 12; // also in front of the tall grass, so poison is always easy to see
 
     static readonly Color dustColor = new Color(0.85f, 0.78f, 0.65f, 0.8f);
     static readonly Color glintColor = new Color(1f, 0.97f, 0.8f, 1f);
 
+    static readonly Color poisonColor = new Color(0.72f, 0.94f, 0.29f, 1f);
+
+    static readonly Color[] autumnColors =
+    {
+        new Color(0.93f, 0.63f, 0.2f),  // yellow
+        new Color(0.87f, 0.42f, 0.14f), // orange
+        new Color(0.73f, 0.2f, 0.13f)   // red
+    };
+
     static Sprite dotSprite;
     static Sprite starSprite;
+    static Sprite dropSprite;
+    static Sprite bubbleSprite;
     static Sprite leafSprite;
     static Sprite lineSprite;
 
@@ -23,8 +38,8 @@ public static class Effects
     // effects
     // ---------------------------------------------------------------
 
-    // puffs of dust that spread sideways and float up a little (brown, unless you give another color)
-    public static void Dust(Vector2 position, int count, float spread = 0.3f, float speed = 1f, float size = 1f, Color? color = null)
+    // puffs of dust that spread sideways and float up a little
+    public static void Dust(Vector2 position, int count, float spread = 0.3f, float speed = 1f, float size = 1f)
     {
         for (int i = 0; i < count; i++)
         {
@@ -32,7 +47,7 @@ public static class Effects
             Vector2 velocity = new Vector2(side * Random.Range(0.4f, 1f) * speed, Random.Range(0.2f, 0.7f) * speed);
             Vector2 start = position + new Vector2(Random.Range(-spread, spread), 0.05f);
 
-            SimpleParticle p = Spawn(DotSprite, start, velocity, color ?? dustColor, EffectsOrder);
+            SimpleParticle p = Spawn(DotSprite, start, velocity, dustColor, EffectsOrder);
             p.life = Random.Range(0.3f, 0.5f);
             p.startSize = size * Random.Range(0.8f, 1.2f);
             p.endSize = p.startSize * 1.8f;
@@ -60,6 +75,53 @@ public static class Effects
             spark.endSize = 0.1f;
             spark.drag = 6f;
         }
+    }
+
+    // autumn leaves falling off something (halfWidth = how far left and right they start)
+    public static void Leaves(Vector2 position, float halfWidth, int count)
+    {
+        for (int i = 0; i < count; i++)
+        {
+            Vector2 start = position + new Vector2(Random.Range(-halfWidth, halfWidth), Random.Range(-0.2f, 0.2f));
+            Vector2 velocity = new Vector2(Random.Range(-1.2f, 1.2f), Random.Range(-0.5f, 1.5f));
+            Color color = autumnColors[Random.Range(0, autumnColors.Length)];
+
+            SimpleParticle leaf = Spawn(LeafSprite, start, velocity, color, EffectsOrder + 1);
+            leaf.life = Random.Range(0.8f, 1.3f);
+            leaf.startSize = Random.Range(0.7f, 1.1f);
+            leaf.endSize = leaf.startSize;
+            leaf.gravity = 3.5f;
+            leaf.spin = Random.Range(-200f, 200f);
+            leaf.flutter = Random.Range(3f, 7f);
+            leaf.fadeSpeed = 3f;
+        }
+    }
+
+    // poison drops that jump out and fall down
+    public static void PoisonSplash(Vector2 position, int count)
+    {
+        for (int i = 0; i < count; i++)
+        {
+            Vector2 velocity = new Vector2(Random.Range(-3f, 3f), Random.Range(1.5f, 4.5f));
+            SimpleParticle drop = Spawn(DropSprite, position, velocity, poisonColor, PoisonOrder);
+            drop.life = Random.Range(0.35f, 0.55f);
+            drop.gravity = 14f;
+            drop.startSize = Random.Range(0.8f, 1.2f);
+            drop.endSize = 0.5f;
+            drop.fadeSpeed = 5f;
+        }
+    }
+
+    // one small bubble that floats up and pops
+    public static void PoisonBubble(Vector2 position)
+    {
+        Vector2 velocity = Vector2.up * Random.Range(0.5f, 0.9f);
+        SimpleParticle bubble = Spawn(BubbleSprite, position, velocity, poisonColor, PoisonOrder);
+        bubble.life = Random.Range(0.6f, 0.9f);
+        bubble.startSize = 0.5f;
+        bubble.endSize = Random.Range(0.9f, 1.2f);
+        bubble.sway = 0.25f;
+        bubble.fadeSpeed = 6f;
     }
 
     // ---------------------------------------------------------------
@@ -118,6 +180,44 @@ public static class Effects
         }
     }
 
+    // a round poison drop with a dark outline
+    public static Sprite DropSprite
+    {
+        get
+        {
+            if (dropSprite == null)
+            {
+                dropSprite = MakeSprite(new string[] {
+                    ".kkk.",
+                    "k##mk",
+                    "k#mdk",
+                    "kmddk",
+                    ".kkk." }, 32);
+            }
+            return dropSprite;
+        }
+    }
+
+    // a poison bubble: you can see through the middle
+    public static Sprite BubbleSprite
+    {
+        get
+        {
+            if (bubbleSprite == null)
+            {
+                bubbleSprite = MakeSprite(new string[] {
+                    "..kkk..",
+                    ".kmmmk.",
+                    "km##+mk",
+                    "km#++mk",
+                    "km+++dk",
+                    ".kmddk.",
+                    "..kkk.." }, 32);
+            }
+            return bubbleSprite;
+        }
+    }
+
     // a leaf: pointed tip on the right, little stem on the left,
     // darker middle vein (d) and a slightly darker bottom half (m)
     public static Sprite LeafSprite
@@ -155,7 +255,7 @@ public static class Effects
 
     // turns the text picture into a sprite
     //   '#' = solid   '+' = half see-through   '.' = empty
-    //   'm' = a bit darker   'd' = darker (vein)   's' = darkest (stem)
+    //   'm' = a bit darker   'd' = darker (vein)   's' = darkest (stem)   'k' = black outline
     // the color of the sprite renderer tints it (green leaf, white wind...)
     static Sprite MakeSprite(string[] rows, int pixelsPerUnit = 16)
     {
@@ -176,6 +276,7 @@ public static class Effects
                     case '+': pixel = new Color(1f, 1f, 1f, 0.5f); break;
                     case 'm': pixel = new Color(0.82f, 0.82f, 0.82f, 1f); break;
                     case 'd': pixel = new Color(0.6f, 0.6f, 0.6f, 1f); break;
+                    case 'k': pixel = new Color(0.05f, 0.1f, 0.1f, 1f); break;
                     case 's': pixel = new Color(0.45f, 0.4f, 0.35f, 1f); break;
                 }
                 texture.SetPixel(x, y, pixel);

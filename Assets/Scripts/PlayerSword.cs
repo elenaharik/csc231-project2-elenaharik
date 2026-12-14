@@ -11,8 +11,9 @@ public class PlayerSword : MonoBehaviour
     public int damage = 1;
 
     [Header("Parry")]
-    public float parryReach = 1.6f;     // how close a projectile must be
-    public float parryTime = 0.25f;     // the parry works for this long after she presses attack
+    public float parryDistance = 1.3f;    // how close a projectile must be
+    public float parryWindow = 0.15f;     // the parry works for this long after she presses attack
+    public float missedParryDelay = 0.8f; // after a miss she can't parry for this long (stops button spamming)
 
     [Header("Timing")]
     public float attackDuration = 0.4f; // how long the attack animation lasts
@@ -20,12 +21,15 @@ public class PlayerSword : MonoBehaviour
     public float cooldown = 0.45f;      // time before she can attack again
 
     private PlayerAnimation playerAnim;
+    private PlayerMovement movement;
     private float cooldownTimer;
-    private float parryTimer;
+    private float parryTimer;       // above 0 = she is parrying right now
+    private float parryDelayTimer;  // above 0 = she missed and has to wait
 
     void Start()
     {
         playerAnim = GetComponent<PlayerAnimation>();
+        movement = GetComponent<PlayerMovement>();
     }
 
     void Update()
@@ -46,6 +50,7 @@ public class PlayerSword : MonoBehaviour
             Swing();
         }
 
+        parryDelayTimer -= Time.deltaTime;
         if (parryTimer > 0)
         {
             parryTimer -= Time.deltaTime;
@@ -56,7 +61,14 @@ public class PlayerSword : MonoBehaviour
     void Swing()
     {
         cooldownTimer = cooldown;
-        parryTimer = parryTime;
+
+        // the sword always works, but the parry only if she didn't just miss one
+        if (parryDelayTimer <= 0)
+        {
+            parryTimer = parryWindow;
+            parryDelayTimer = missedParryDelay; // a good parry removes this again
+        }
+
         playerAnim.PlayAction("Attack", attackDuration);
         AudioManager.Play(Sound.Swing);
         Invoke("DealDamage", hitDelay);
@@ -82,19 +94,29 @@ public class PlayerSword : MonoBehaviour
         }
     }
 
-    // any projectile close to her (in front, behind or above) is sent back to its enemy
+    // a projectile close to her, in front or above, is sent back to its enemy
     void ParryProjectiles()
     {
-        Collider2D[] hits = Physics2D.OverlapCircleAll(transform.position, parryReach, enemyLayer);
+        Collider2D[] hits = Physics2D.OverlapCircleAll(transform.position, parryDistance, enemyLayer);
         foreach (Collider2D hit in hits)
         {
             Parry projectile = hit.GetComponent<Parry>();
-            if (projectile != null && !projectile.WasParried())
+            if (projectile != null && !projectile.WasParried() && !IsBehind(projectile.transform.position))
             {
                 projectile.SendBack();
+                parryDelayTimer = 0; // good timing: she can parry again right away
                 Effects.Glint(projectile.transform.position, 1.3f);
             }
         }
+    }
+
+    // behind her back, and not above her head
+    bool IsBehind(Vector2 point)
+    {
+        float facing = movement.IsFacingRight() ? 1 : -1;
+        float inFront = (point.x - transform.position.x) * facing;
+        float above = point.y - transform.position.y;
+        return inFront < -0.2f && above < Mathf.Abs(inFront);
     }
 
     // red circle in the Scene view shows how far the sword reaches

@@ -1,6 +1,6 @@
 using UnityEngine;
 
-// Poison on the player: she turns green and slowly loses health.
+// Poison on the player: she glows green, bubbles come off her, and she slowly loses health.
 // - getting poisoned again only restarts the timer, it doesn't get stronger
 // - picking up a herb cures it
 // - it stops at 1 health, so poison alone never kills her
@@ -9,8 +9,6 @@ public class PlayerPoison : MonoBehaviour
     public int ticks = 2;               // how many times it takes health
     public float timeBetweenTicks = 1.5f;
     public Color poisonTint = new Color(0.75f, 1f, 0.6f);
-
-    private static readonly Color bubbleColor = new Color(0.6f, 0.9f, 0.25f, 0.9f);
 
     private int ticksLeft;
     private float tickTimer;
@@ -24,7 +22,7 @@ public class PlayerPoison : MonoBehaviour
         sr = GetComponent<SpriteRenderer>();
     }
 
-    // the mushroom, its spores and the bombs call this
+    // the mushroom, its spores, the bombs and the puddles call this
     public void StartPoison()
     {
         if (health.IsDead())
@@ -63,12 +61,13 @@ public class PlayerPoison : MonoBehaviour
             return;
         }
 
-        // little green bubbles
+        // little green bubbles around her body
         bubbleTimer -= Time.deltaTime;
         if (bubbleTimer <= 0)
         {
-            bubbleTimer = 0.25f;
-            Effects.Dust(transform.position, 1, 0.3f, 0.6f, 0.8f, bubbleColor);
+            bubbleTimer = 0.2f;
+            Vector2 offset = new Vector2(Random.Range(-0.4f, 0.4f), Random.Range(-0.5f, 0.6f));
+            Effects.PoisonBubble((Vector2)transform.position + offset);
         }
 
         tickTimer -= Time.deltaTime;
@@ -90,7 +89,9 @@ public class PlayerPoison : MonoBehaviour
     {
         if (ticksLeft > 0 && sr.color != Color.red)
         {
-            sr.color = poisonTint;
+            // the green slowly gets stronger and weaker
+            float strength = 0.65f + 0.35f * Mathf.Sin(Time.time * 5f);
+            sr.color = Color.Lerp(Color.white, poisonTint, strength);
         }
     }
 }

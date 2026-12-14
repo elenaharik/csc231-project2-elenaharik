@@ -175,6 +175,7 @@ MonoBehaviour:
   groundLayer:
     serializedVersion: 2
     m_Bits: 64
+  puddlePrefab: {fileID: 1933948429504392898, guid: e5d81c7725a755a4e95a109e9407b8da, type: 3}
 --- !u!114 &3854705317965436145
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -189,4 +190,3 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Parry
   damage: 1
   returnSpeed: 12
-  burstColor: {r: 0.6, g: 0.9, b: 0.25, a: 0.9}

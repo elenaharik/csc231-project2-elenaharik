@@ -19,6 +19,8 @@ public class BomberAI : MonoBehaviour
     public float windUpTime = 0.6f;     // warning before the throw
     public float cooldown = 2f;         // time between bombs
     public float bombFlightTime = 1.3f; // seconds until the bomb reaches her (bigger = easier)
+    [Range(0, 1)] public float trickChance = 0.5f;  // how often a throw is extra fast or slow
+    [Range(0, 1)] public float doubleChance = 0.4f; // how often it throws two bombs
 
     private Vector2 startPosition;
     private int direction = 1;
@@ -26,6 +28,7 @@ public class BomberAI : MonoBehaviour
     private float windUpTimer;
     private float bobTimer;
     private bool isWindingUp;
+    private bool firstThrow = true;     // the first bomb is always simple, so she can learn
     private string currentState;
 
     private Rigidbody2D rb;
@@ -131,18 +134,36 @@ public class BomberAI : MonoBehaviour
 
     void ThrowBomb()
     {
+        if (firstThrow)
+        {
+            firstThrow = false;
+            ThrowAt(player.position, bombFlightTime);
+            return;
+        }
+
+        ThrowAt(player.position, Parry.TrickTime(bombFlightTime, trickChance));
+        if (Random.value < doubleChance)
+        {
+            Invoke("ThrowSecondBomb", 0.4f);
+        }
+    }
+
+    // the second bomb lands next to her, so she has to parry one and stay away from the other
+    void ThrowSecondBomb()
+    {
+        if (health.IsDead() || playerHealth.IsDead())
+        {
+            return;
+        }
+        float side = Random.value < 0.5f ? -1.8f : 1.8f;
+        ThrowAt((Vector2)player.position + Vector2.right * side, bombFlightTime);
+    }
+
+    void ThrowAt(Vector2 target, float flightTime)
+    {
         Vector2 start = (Vector2)transform.position + Vector2.down * 0.8f;
         GameObject bomb = Instantiate(bombPrefab, start, Quaternion.identity);
-
-        // Physics: distance = speed * time + 1/2 * gravity * time^2
-        // We know the distance and the time, so we solve for the speed.
-        Vector2 distance = (Vector2)player.position - start;
-        Rigidbody2D bombBody = bomb.GetComponent<Rigidbody2D>();
-        Vector2 gravity = Physics2D.gravity * bombBody.gravityScale;
-        float t = bombFlightTime;
-        bombBody.linearVelocity = (distance - 0.5f * gravity * t * t) / t;
-
-        bomb.GetComponent<Parry>().SetThrower(health); // so a parry sends it back here
+        bomb.GetComponent<Parry>().Throw(health, target, flightTime);
     }
 
     void UpdateFacing()

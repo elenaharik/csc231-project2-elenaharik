@@ -7,7 +7,6 @@ public class Parry : MonoBehaviour
 {
     public int damage = 1;              // damage to the enemy when it is sent back
     public float returnSpeed = 12f;
-    public Color burstColor = new Color(0.6f, 0.9f, 0.25f, 0.9f);
 
     private EnemyHealth thrower;        // the enemy that threw it
     private bool wasParried;
@@ -18,10 +17,28 @@ public class Parry : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
     }
 
-    // the enemy calls this right after it throws
-    public void SetThrower(EnemyHealth enemy)
+    // the enemy calls this to throw it at a target
+    // flightTime = seconds until it gets there (bigger = slower and higher)
+    public void Throw(EnemyHealth enemy, Vector2 target, float flightTime)
     {
         thrower = enemy;
+
+        // Physics: distance = speed * time + 1/2 * gravity * time^2
+        // We know the distance and the time, so we solve for the speed.
+        Vector2 distance = target - (Vector2)transform.position;
+        Vector2 gravity = Physics2D.gravity * rb.gravityScale;
+        rb.linearVelocity = (distance - 0.5f * gravity * flightTime * flightTime) / flightTime;
+    }
+
+    // Trick throws: sometimes fast, sometimes slow, so she can't learn one rhythm.
+    // chance 0 = never, 1 = always
+    public static float TrickTime(float normalTime, float chance)
+    {
+        if (Random.value >= chance)
+        {
+            return normalTime;
+        }
+        return Random.value < 0.5f ? normalTime * 0.75f : normalTime * 1.4f;
     }
 
     // the projectile scripts check this, so a parried projectile can't hurt her anymore
@@ -60,7 +77,7 @@ public class Parry : MonoBehaviour
         if (enemy != null)
         {
             enemy.TakeDamage(damage, transform.position);
-            Effects.Dust(transform.position, 12, 0.3f, 2f, 1.2f, burstColor);
+            Effects.PoisonSplash(transform.position, 10);
             Destroy(gameObject);
         }
     }

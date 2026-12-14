@@ -34,6 +34,7 @@ public class MushroomAI : MonoBehaviour
     public float throwMinDistance = 3f;  // ...but further than this (closer = it walks and hits)
     public float throwCooldown = 3f;
     public float sporeFlightTime = 1f;   // seconds until the spore reaches her (bigger = easier to dodge)
+    [Range(0, 1)] public float trickChance = 0.5f; // how often a throw is extra fast or slow
 
     private Transform player;
     private PlayerHealth playerHealth;
@@ -48,6 +49,7 @@ public class MushroomAI : MonoBehaviour
     private bool hasHit;
     private bool isThrowing;     // this attack is a spore throw, not a hit
     private float throwTimer = 1f;
+    private bool firstThrow = true; // the first spore is always simple, so she can learn
     private float attackTimer;
     private float cooldownTimer;
     private float dustTimer;
@@ -226,18 +228,11 @@ public class MushroomAI : MonoBehaviour
 
     void ThrowSpore()
     {
-        Vector2 start = transform.position;
-        GameObject spore = Instantiate(sporePrefab, start, Quaternion.identity);
-        Rigidbody2D sporeBody = spore.GetComponent<Rigidbody2D>();
+        float flightTime = firstThrow ? sporeFlightTime : Parry.TrickTime(sporeFlightTime, trickChance);
+        firstThrow = false;
 
-        // Physics: distance = speed * time + 1/2 * gravity * time^2
-        // We know the distance and the time, so we solve for the speed.
-        Vector2 distance = (Vector2)player.position - start;
-        Vector2 gravity = Physics2D.gravity * sporeBody.gravityScale;
-        float t = sporeFlightTime;
-        sporeBody.linearVelocity = (distance - 0.5f * gravity * t * t) / t;
-
-        spore.GetComponent<Parry>().SetThrower(health); // so a parry sends it back here
+        GameObject spore = Instantiate(sporePrefab, transform.position, Quaternion.identity);
+        spore.GetComponent<Parry>().Throw(health, player.position, flightTime);
     }
 
     void StartAttack()

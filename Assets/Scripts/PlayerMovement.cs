@@ -228,6 +228,11 @@ public class PlayerMovement : MonoBehaviour
         return isGrounded;
     }
 
+    public bool IsFacingRight()
+    {
+        return facingRight;
+    }
+
     public float GetMoveInput()
     {
         return moveInput;

@@ -31,7 +31,7 @@ Tools & Credits
 
 Game design, level design, character look, story and all ideas my idea. I built Elizabeth's look by combining and recoloring the layers of the GandalfHardcore character pack, designed the level, and made every creative decision in the game.
 
-Code and effects support: Claude, which helped me write and fix the C# scripts (player movement, double jump, sword attack, health, enemies, herbs, checkpoint, portal, camera, parallax, menus, HUD, tutorial signs), made the particle effects (dust, sword glint, falling leaves, wind), and built the editor tools that set up the UI. I directed all of it.
+Code and effects support: Claude, which helped me write and fix the C# scripts (player movement, double jump, sword attack, health, enemies, herbs, checkpoint, portal, camera, parallax, menus, HUD, tutorial signs, parry, poison, autumn enemies, breaking leaf platforms), made the particle effects (dust, sword glint, falling leaves, wind, poison drops and bubbles), drew the poison puddle and the leaf platforms, and built the editor tools that set up the UI. I directed all of it.
 
 Engine: Unity 6 (6000.3), 2D URP
 

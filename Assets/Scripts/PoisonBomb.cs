@@ -1,7 +1,7 @@
 using UnityEngine;
 
 // The poison bomb that the autumn flyer throws.
-// It bursts on the ground or on the player: it hurts and poisons her.
+// It bursts on the player (it hurts and poisons her) or on the ground (it leaves a puddle).
 // She can also parry it with her sword (see Parry).
 // The collider on this object must have "Is Trigger" ticked.
 public class PoisonBomb : MonoBehaviour
@@ -9,8 +9,7 @@ public class PoisonBomb : MonoBehaviour
     public int damage = 1;
     public float lifeTime = 6f;
     public LayerMask groundLayer;
-
-    private static readonly Color poisonColor = new Color(0.6f, 0.9f, 0.25f, 0.9f);
+    public GameObject puddlePrefab;    // left on the floor when it misses her
 
     private Parry parry;
 
@@ -50,13 +49,14 @@ public class PoisonBomb : MonoBehaviour
         }
         else if (((1 << other.gameObject.layer) & groundLayer) != 0) // is it on the ground layer?
         {
+            PoisonPuddle.Leave(puddlePrefab, transform.position, groundLayer);
             Burst();
         }
     }
 
     void Burst()
     {
-        Effects.Dust(transform.position, 14, 0.4f, 2.2f, 1.4f, poisonColor);
+        Effects.PoisonSplash(transform.position, 12);
         AudioManager.Play(Sound.Land);
         Destroy(gameObject);
     }

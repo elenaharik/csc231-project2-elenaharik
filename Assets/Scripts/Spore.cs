@@ -1,15 +1,14 @@
 using UnityEngine;
 
 // The poison spore that the autumn mushroom throws.
-// It bursts when it touches the player or the ground.
+// It bursts when it touches the player or the ground, and leaves a puddle on the ground.
 // She can also parry it with her sword (see Parry).
 // The collider on this object must have "Is Trigger" ticked.
 public class Spore : MonoBehaviour
 {
     public float lifeTime = 4f;
     public LayerMask groundLayer;
-
-    private static readonly Color sporeColor = new Color(0.6f, 0.9f, 0.25f, 0.9f);
+    public GameObject puddlePrefab;    // left on the floor when it misses her
 
     private Parry parry;
 
@@ -38,13 +37,14 @@ public class Spore : MonoBehaviour
         }
         else if (((1 << other.gameObject.layer) & groundLayer) != 0) // is it on the ground layer?
         {
+            PoisonPuddle.Leave(puddlePrefab, transform.position, groundLayer);
             Burst();
         }
     }
 
     void Burst()
     {
-        Effects.Dust(transform.position, 8, 0.2f, 1.5f, 1f, sporeColor);
+        Effects.PoisonSplash(transform.position, 7);
         Destroy(gameObject);
     }
 }
