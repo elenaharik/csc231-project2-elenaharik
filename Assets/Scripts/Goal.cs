@@ -1,15 +1,21 @@
+using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 
 // The portal at the end of the level.
 // When she walks into it, the level is complete.
-// It can need a number of herbs first: a message above the portal tells the player.
+// Before it opens she needs:
+// - the herbs
+// - to beat every enemy on the last platform (enemies before it can be skipped)
+// A message above the portal tells the player what is missing.
 // The collider on this object must have "Is Trigger" ticked.
 public class Goal : MonoBehaviour
 {
     public int herbsNeeded = 0;                         // 0 = she can finish without herbs
+    public float lastPlatformLength = 26f;              // enemies that start this close to the portal must be beaten
     public Vector3 messageOffset = new Vector3(0, 2.2f, 0); // where the message floats above the portal
 
+    private List<EnemyHealth> guards = new List<EnemyHealth>(); // the enemies on the last platform
     private bool reached;
     private TextMeshPro message;
     private SpriteRenderer box;
@@ -18,7 +24,16 @@ public class Goal : MonoBehaviour
 
     void Start()
     {
-        if (herbsNeeded > 0)
+        // remember which enemies start close to the portal
+        foreach (EnemyHealth enemy in FindObjectsByType<EnemyHealth>(FindObjectsSortMode.None))
+        {
+            if (Mathf.Abs(enemy.transform.position.x - transform.position.x) < lastPlatformLength)
+            {
+                guards.Add(enemy);
+            }
+        }
+
+        if (herbsNeeded > 0 || guards.Count > 0)
         {
             message = TutorialSign.MakeWorldText(transform, messageOffset, "", 3.5f);
             box = TutorialSign.MakeBox(message);
@@ -33,13 +48,23 @@ public class Goal : MonoBehaviour
         }
 
         int herbs = GameManager.instance.GetHerbs();
-        string newText;
+        int enemies = GuardsLeft();
+        bool isOpen = herbs >= herbsNeeded && enemies == 0;
+        string newText = "";
 
         if (herbs < herbsNeeded)
         {
             newText = "Find all " + herbsNeeded + " herbs!  (" + herbs + " / " + herbsNeeded + ")";
         }
-        else
+        if (enemies > 0)
+        {
+            if (newText != "")
+            {
+                newText += "\n"; // second line
+            }
+            newText += "Defeat the enemies!  (" + enemies + " left)";
+        }
+        if (isOpen)
         {
             newText = "The portal is open!";
         }
@@ -58,7 +83,7 @@ public class Goal : MonoBehaviour
             warningTimer -= Time.deltaTime;
             message.color = new Color(1f, 0.4f, 0.35f);
         }
-        else if (herbs >= herbsNeeded)
+        else if (isOpen)
         {
             message.color = new Color(0.6f, 1f, 0.6f);
         }
@@ -75,13 +100,36 @@ public class Goal : MonoBehaviour
             return;
         }
 
-        if (GameManager.instance.GetHerbs() < herbsNeeded)
+        if (GameManager.instance.GetHerbs() < herbsNeeded || GuardsLeft() > 0)
         {
-            warningTimer = 1f; // not enough herbs: flash the message red
+            warningTimer = 1f; // something is missing: flash the message red
             return;
         }
 
         reached = true;
         GameManager.instance.LevelComplete();
+    }
+
+    // how many enemies on the last platform are still alive
+    int GuardsLeft()
+    {
+        int count = 0;
+        foreach (EnemyHealth enemy in guards)
+        {
+            bool isBeaten = enemy == null || enemy.IsDead()
+                         || enemy.transform.position.y < transform.position.y - 20f; // fell off the level
+            if (!isBeaten)
+            {
+                count++;
+            }
+        }
+        return count;
+    }
+
+    // Scene view: the red line shows which enemies must be beaten (left and right of the portal)
+    void OnDrawGizmosSelected()
+    {
+        Gizmos.color = Color.red;
+        Gizmos.DrawLine(transform.position + Vector3.left * lastPlatformLength, transform.position + Vector3.right * lastPlatformLength);
     }
 }
