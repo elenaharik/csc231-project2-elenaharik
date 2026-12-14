@@ -2341,6 +2341,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 401508574444623777, guid: 206ea0696a723ba48ba095eec41c7b5c, type: 3}
+      propertyPath: m_SortingOrder
+      value: 4
+      objectReference: {fileID: 0}
     - target: {fileID: 2113749106916079808, guid: 206ea0696a723ba48ba095eec41c7b5c, type: 3}
       propertyPath: m_Name
       value: FlyingMon (4)
@@ -3479,6 +3483,10 @@ PrefabInstance:
     - target: {fileID: 317374934648849017, guid: 6473ce06c6e27f145a822ebcf16d09ea, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2392812689224757606, guid: 6473ce06c6e27f145a822ebcf16d09ea, type: 3}
+      propertyPath: m_SortingOrder
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 4393733025272979558, guid: 6473ce06c6e27f145a822ebcf16d09ea, type: 3}
       propertyPath: m_Name
@@ -8182,6 +8190,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2392812689224757606, guid: 6473ce06c6e27f145a822ebcf16d09ea, type: 3}
+      propertyPath: m_SortingOrder
+      value: 4
+      objectReference: {fileID: 0}
     - target: {fileID: 4393733025272979558, guid: 6473ce06c6e27f145a822ebcf16d09ea, type: 3}
       propertyPath: m_Name
       value: Mushroom
@@ -10091,6 +10103,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3586683413904750050, guid: 8fb27cb0baa926444a2c9339d4f03c4a, type: 3}
+      propertyPath: m_SortingOrder
+      value: 15
+      objectReference: {fileID: 0}
     - target: {fileID: 7366548359942255968, guid: 8fb27cb0baa926444a2c9339d4f03c4a, type: 3}
       propertyPath: m_Name
       value: ForestGrassTuft1
@@ -10744,6 +10760,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 468767957202753259, guid: ce9c2992d2a266a45a0ba64c172a3637, type: 3}
+      propertyPath: m_SortingOrder
+      value: 15
+      objectReference: {fileID: 0}
     - target: {fileID: 3496889977421039230, guid: ce9c2992d2a266a45a0ba64c172a3637, type: 3}
       propertyPath: m_LocalPosition.x
       value: 114.338936
@@ -12562,6 +12582,10 @@ PrefabInstance:
     - target: {fileID: 5156963804808769047, guid: a7ee61f7e5abd0842ac3f2b0c4d0ffee, type: 3}
       propertyPath: m_Name
       value: ForestGrassStones2 (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7262089512607451575, guid: a7ee61f7e5abd0842ac3f2b0c4d0ffee, type: 3}
+      propertyPath: m_SortingOrder
+      value: 15
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -19008,6 +19032,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 401508574444623777, guid: 206ea0696a723ba48ba095eec41c7b5c, type: 3}
+      propertyPath: m_SortingOrder
+      value: 4
+      objectReference: {fileID: 0}
     - target: {fileID: 2113749106916079808, guid: 206ea0696a723ba48ba095eec41c7b5c, type: 3}
       propertyPath: m_Name
       value: FlyingMon (3)
@@ -20579,6 +20607,10 @@ PrefabInstance:
     - target: {fileID: 317374934648849017, guid: 6473ce06c6e27f145a822ebcf16d09ea, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2392812689224757606, guid: 6473ce06c6e27f145a822ebcf16d09ea, type: 3}
+      propertyPath: m_SortingOrder
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 4393733025272979558, guid: 6473ce06c6e27f145a822ebcf16d09ea, type: 3}
       propertyPath: m_Name
@@ -23169,6 +23201,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 401508574444623777, guid: 206ea0696a723ba48ba095eec41c7b5c, type: 3}
+      propertyPath: m_SortingOrder
+      value: 4
+      objectReference: {fileID: 0}
     - target: {fileID: 2113749106916079808, guid: 206ea0696a723ba48ba095eec41c7b5c, type: 3}
       propertyPath: m_Name
       value: FlyingMon (2)
@@ -23326,6 +23362,10 @@ PrefabInstance:
     - target: {fileID: 317374934648849017, guid: 6473ce06c6e27f145a822ebcf16d09ea, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2392812689224757606, guid: 6473ce06c6e27f145a822ebcf16d09ea, type: 3}
+      propertyPath: m_SortingOrder
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 4393733025272979558, guid: 6473ce06c6e27f145a822ebcf16d09ea, type: 3}
       propertyPath: m_Name
@@ -25587,6 +25627,7 @@ MonoBehaviour:
   winHerbsText: {fileID: 872085121}
   nextLevelButton: {fileID: 949476148}
   mainMenuScene: MainMenu
+  endingScene: Ending
 --- !u!1 &1982933114
 GameObject:
   m_ObjectHideFlags: 0
@@ -26351,6 +26392,10 @@ PrefabInstance:
     - target: {fileID: 317374934648849017, guid: 6473ce06c6e27f145a822ebcf16d09ea, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2392812689224757606, guid: 6473ce06c6e27f145a822ebcf16d09ea, type: 3}
+      propertyPath: m_SortingOrder
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 4393733025272979558, guid: 6473ce06c6e27f145a822ebcf16d09ea, type: 3}
       propertyPath: m_Name
@@ -27125,6 +27170,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 401508574444623777, guid: 206ea0696a723ba48ba095eec41c7b5c, type: 3}
+      propertyPath: m_SortingOrder
+      value: 4
+      objectReference: {fileID: 0}
     - target: {fileID: 2113749106916079808, guid: 206ea0696a723ba48ba095eec41c7b5c, type: 3}
       propertyPath: m_Name
       value: FlyingMon (1)
@@ -27546,6 +27595,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 401508574444623777, guid: 206ea0696a723ba48ba095eec41c7b5c, type: 3}
+      propertyPath: m_SortingOrder
+      value: 4
+      objectReference: {fileID: 0}
     - target: {fileID: 2113749106916079808, guid: 206ea0696a723ba48ba095eec41c7b5c, type: 3}
       propertyPath: m_Name
       value: FlyingMon

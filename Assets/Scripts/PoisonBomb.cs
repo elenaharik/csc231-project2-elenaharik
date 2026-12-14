@@ -57,7 +57,7 @@ public class PoisonBomb : MonoBehaviour
     void Burst()
     {
         Effects.PoisonSplash(transform.position, 12);
-        AudioManager.Play(Sound.Land);
+        AudioManager.Play(Sound.Splash);
         Destroy(gameObject);
     }
 }

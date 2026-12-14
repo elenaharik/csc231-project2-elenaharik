@@ -1,14 +1,14 @@
 using UnityEngine;
 
-// Dark smoke that comes off the masked men, because they are corrupted.
+// Dark purple stars that fly up from the masked men, because they are corrupted.
 // When one of them is defeated, the corruption leaves his body and flies away.
 public class Corruption : MonoBehaviour
 {
-    public float timeBetweenPuffs = 0.07f;
+    public float timeBetweenStars = 0.04f;
     public float height = 2.2f;      // how tall he is
-    public float leaveTime = 1.2f;   // how long the smoke pours out after he is defeated
+    public float leaveTime = 1.2f;   // how long the stars pour out after he is defeated
 
-    private float puffTimer;
+    private float starTimer;
     private EnemyHealth health;
     private SpriteRenderer sr;
 
@@ -35,14 +35,14 @@ public class Corruption : MonoBehaviour
             }
         }
 
-        puffTimer -= Time.deltaTime;
-        if (puffTimer <= 0)
+        starTimer -= Time.deltaTime;
+        if (starTimer <= 0)
         {
-            puffTimer = isLeaving ? timeBetweenPuffs / 3f : timeBetweenPuffs;
+            starTimer = isLeaving ? timeBetweenStars / 3f : timeBetweenStars;
 
             // somewhere on his body
-            Vector2 position = (Vector2)transform.position + new Vector2(Random.Range(-0.6f, 0.6f), Random.Range(0.2f, height));
-            Effects.CorruptSmoke(position, isLeaving ? 4f : 1f);
+            Vector2 position = (Vector2)transform.position + new Vector2(Random.Range(-0.9f, 0.9f), Random.Range(0.2f, height));
+            Effects.CorruptStar(position, isLeaving ? 3f : 1f);
         }
     }
 }

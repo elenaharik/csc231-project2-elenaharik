@@ -32,6 +32,12 @@ public static class Effects
         new Color(0.65f, 0.25f, 0.88f),
         new Color(0.36f, 0.1f, 0.55f)
     };
+    static readonly Color[] corruptStarColors =
+    {
+        new Color(0.55f, 0.3f, 0.75f, 0.95f), // purple
+        new Color(0.4f, 0.25f, 0.6f, 0.95f),
+        new Color(0.23f, 0.18f, 0.33f, 0.95f) // almost black
+    };
     static readonly Color[] iceColors =
     {
         new Color(1f, 1f, 1f),
@@ -53,6 +59,8 @@ public static class Effects
     static Sprite bubbleSprite;
     static Sprite leafSprite;
     static Sprite puffSprite;
+    static Sprite plusSprite;
+    static Sprite bigPlusSprite;
     static Sprite lineSprite;
 
     // ---------------------------------------------------------------
@@ -201,19 +209,19 @@ public static class Effects
         puff.fadeSpeed = 2f;
     }
 
-    // one puff of dark purple smoke that rises from the masked men
-    public static void CorruptSmoke(Vector2 position, float speed)
+    // one dark purple star that rises from the masked men
+    public static void CorruptStar(Vector2 position, float speed)
     {
-        Vector2 velocity = new Vector2(Random.Range(-0.3f, 0.3f), Random.Range(0.5f, 1f) * speed);
-        Color color = Random.value < 0.35f ? corruptColors[1] : new Color(0.16f, 0.06f, 0.24f);
-        color.a = 0.6f;
-        int order = Random.value < 0.75f ? 1 : PoisonOrder; // most of it is behind him
-        SimpleParticle puff = Spawn(PuffSprite, position, velocity, color, order);
-        puff.life = Random.Range(0.6f, 1.1f);
-        puff.startSize = Random.Range(0.5f, 0.9f);
-        puff.endSize = 0.1f;
-        puff.sway = 0.3f;
-        puff.fadeSpeed = 2f;
+        Vector2 velocity = new Vector2(Random.Range(-0.2f, 0.2f), Random.Range(0.6f, 1.1f) * speed);
+        bool isBig = Random.value < 0.2f;
+        Color color = corruptStarColors[Random.Range(0, corruptStarColors.Length)];
+        int order = Random.value < 0.6f ? -1 : PoisonOrder; // some are behind him, some in front
+        SimpleParticle star = Spawn(isBig ? BigPlusSprite : PlusSprite, position, velocity, color, order);
+        star.life = Random.Range(0.9f, 1.5f);
+        star.startSize = 1f;
+        star.endSize = 1f;
+        star.sway = 0.2f;
+        star.fadeSpeed = 3f;
     }
 
     // a small gold bubble that floats up from her while a herb protects her
@@ -272,6 +280,39 @@ public static class Effects
                     "....mmmmmm...." }, 24);
             }
             return puffSprite;
+        }
+    }
+
+    // the small star of the corruption
+    public static Sprite PlusSprite
+    {
+        get
+        {
+            if (plusSprite == null)
+            {
+                plusSprite = MakeSprite(new string[] {
+                    ".#.",
+                    "###",
+                    ".#." }, 22);
+            }
+            return plusSprite;
+        }
+    }
+
+    public static Sprite BigPlusSprite
+    {
+        get
+        {
+            if (bigPlusSprite == null)
+            {
+                bigPlusSprite = MakeSprite(new string[] {
+                    "..#..",
+                    ".###.",
+                    "#####",
+                    ".###.",
+                    "..#.." }, 22);
+            }
+            return bigPlusSprite;
         }
     }
 

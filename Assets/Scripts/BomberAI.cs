@@ -177,12 +177,14 @@ public class BomberAI : MonoBehaviour
         Vector2 start = (Vector2)transform.position + Vector2.down * 0.8f;
         GameObject bomb = Instantiate(bombPrefab, start, Quaternion.identity);
         bomb.GetComponent<Parry>().Throw(health, target, flightTime);
+        AudioManager.Play(Sound.EnemyAttack);
     }
 
     // throws poison drops up in the air. They fall back down like rain.
     void Explode()
     {
         Effects.PoisonSplash(transform.position, 30);
+        AudioManager.Play(Sound.Explosion);
 
         for (int i = 0; i < dropCount; i++)
         {

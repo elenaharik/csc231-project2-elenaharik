@@ -264,7 +264,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ac6c155a08443434993a3ea541a44eb5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Corruption
-  timeBetweenPuffs: 0.07
+  timeBetweenStars: 0.04
   height: 1.6
   leaveTime: 1.2
 --- !u!1 &2182428696036163284
@@ -566,6 +566,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ac6c155a08443434993a3ea541a44eb5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Corruption
-  timeBetweenPuffs: 0.07
+  timeBetweenStars: 0.04
   height: 2.8
   leaveTime: 1.2

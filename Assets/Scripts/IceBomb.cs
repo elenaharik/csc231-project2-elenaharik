@@ -47,7 +47,7 @@ public class IceBomb : MonoBehaviour
         hasBurst = true;
         Instantiate(cloudPrefab, transform.position, Quaternion.identity);
         Effects.IceSplash(transform.position, 12);
-        AudioManager.Play(Sound.Land);
+        AudioManager.Play(Sound.IceBreak);
         Destroy(gameObject);
     }
 }

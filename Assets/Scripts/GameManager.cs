@@ -17,6 +17,7 @@ public class GameManager : MonoBehaviour
 
     [Header("Scenes")]
     public string mainMenuScene = "MainMenu";
+    public string endingScene = "Ending"; // the cutscene after the last level
 
     private int herbsCollected;
     private int totalHerbs;
@@ -79,6 +80,14 @@ public class GameManager : MonoBehaviour
         AudioManager.StopMusic();
         AudioManager.Play(Sound.Win);
         SaveData.CompleteLevel(levelNumber, herbsCollected); // unlocks the next level
+
+        // the last level has no win screen: the story ends with the cutscene
+        bool isLastLevel = levelNumber == SaveData.LevelScenes.Length - 1;
+        if (isLastLevel && Application.CanStreamedLevelBeLoaded(endingScene))
+        {
+            SceneManager.LoadScene(endingScene);
+            return;
+        }
 
         if (winHerbsText != null)
         {

@@ -67,7 +67,7 @@ public class Parry : MonoBehaviour
         if (isIce && !onFire)
         {
             Effects.IceSplash(transform.position, 16);
-            AudioManager.Play(Sound.Land);
+            AudioManager.Play(Sound.IceBreak);
             Destroy(gameObject);
             return;
         }

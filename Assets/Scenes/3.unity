@@ -129,7 +129,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 875375015294129578, guid: cd6a49961ecefc16ccf9e15995025e95, type: 3}
       propertyPath: m_SortingOrder
-      value: -4
+      value: -9
       objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: cd6a49961ecefc16ccf9e15995025e95, type: 3}
       propertyPath: m_Name
@@ -188,6 +188,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 8214585ccefbf1e28e88154a2d99975e, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 8214585ccefbf1e28e88154a2d99975e, type: 3}
       propertyPath: m_Name
       value: WinterOldTentLeft (1)
@@ -367,6 +371,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: c07ee6d7411e37ebc7ae50386cf3ff25, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: c07ee6d7411e37ebc7ae50386cf3ff25, type: 3}
       propertyPath: m_Name
       value: WinterChoppingBlockAxe
@@ -426,7 +434,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1404850656059201275, guid: b27438215db1b4b41ba1ba29c347de8f, type: 3}
       propertyPath: m_SortingOrder
-      value: 2
+      value: -3
       objectReference: {fileID: 0}
     - target: {fileID: 5842167044946062912, guid: b27438215db1b4b41ba1ba29c347de8f, type: 3}
       propertyPath: m_Name
@@ -485,6 +493,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2641269633564850830, guid: dbf5c663f3320f344b063827b5c98f88, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 6120241789627128135, guid: dbf5c663f3320f344b063827b5c98f88, type: 3}
       propertyPath: m_Name
       value: WinterRock (3)
@@ -672,6 +684,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 4f5200c655a58f536518a9f01a2d0572, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 4f5200c655a58f536518a9f01a2d0572, type: 3}
       propertyPath: m_Name
       value: WinterAngelStatue
@@ -773,6 +789,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: WinterRockPile
       objectReference: {fileID: 0}
+    - target: {fileID: 8345429624730594642, guid: c628774dec9b9924c89cd49e5389809d, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -832,7 +852,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3505990647487939199, guid: ea79b84df952015418a6f45fc3e3187b, type: 3}
       propertyPath: m_SortingOrder
-      value: -1
+      value: -6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -901,6 +921,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: d5b02efd25b16744009cbbdc8d412f5c, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: d5b02efd25b16744009cbbdc8d412f5c, type: 3}
       propertyPath: m_Name
       value: WinterAppleBasket
@@ -1019,6 +1043,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 75070a27881eba8c80e76f1bedf06a9c, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 75070a27881eba8c80e76f1bedf06a9c, type: 3}
       propertyPath: m_Name
       value: WinterBottles
@@ -1076,6 +1104,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2641269633564850830, guid: dbf5c663f3320f344b063827b5c98f88, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 6120241789627128135, guid: dbf5c663f3320f344b063827b5c98f88, type: 3}
       propertyPath: m_Name
       value: WinterRock
@@ -1330,6 +1362,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 97087ca4ed5a0f27b7e92b45cec142e1, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 97087ca4ed5a0f27b7e92b45cec142e1, type: 3}
       propertyPath: m_Name
       value: WinterChair (1)
@@ -1387,6 +1423,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 5c0b25aae3b075977b2ab30113ab1b2e, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 5c0b25aae3b075977b2ab30113ab1b2e, type: 3}
       propertyPath: m_Name
       value: WinterSmallTable
@@ -1446,7 +1486,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 875375015294129578, guid: 8214585ccefbf1e28e88154a2d99975e, type: 3}
       propertyPath: m_SortingOrder
-      value: -3
+      value: -8
       objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 8214585ccefbf1e28e88154a2d99975e, type: 3}
       propertyPath: m_Name
@@ -1566,6 +1606,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 400098121406285535, guid: a1581270bdd553340a986875fd95ccb1, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 926926574229928200, guid: a1581270bdd553340a986875fd95ccb1, type: 3}
       propertyPath: m_Name
       value: WinterRockSmall (2)
@@ -1625,7 +1669,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 875375015294129578, guid: 97087ca4ed5a0f27b7e92b45cec142e1, type: 3}
       propertyPath: m_SortingOrder
-      value: 3
+      value: -2
       objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 97087ca4ed5a0f27b7e92b45cec142e1, type: 3}
       propertyPath: m_Name
@@ -1770,7 +1814,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -5
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 155247828a506904c8f43b1d3ece89d5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -1895,6 +1939,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: WinterSnowPileBig (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 8356187983370366094, guid: 91744005e97ed454194aa1e417dc04fc, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1952,6 +2000,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: WinterPine
       objectReference: {fileID: 0}
+    - target: {fileID: 6743053473784856623, guid: cd43c5749cfe0d94fb15deaaacab68bc, type: 3}
+      propertyPath: m_SortingOrder
+      value: -7
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1965,6 +2017,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 3620de239b29341b4e448a7d2e3a1568, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 3620de239b29341b4e448a7d2e3a1568, type: 3}
       propertyPath: m_Name
       value: WinterTableWithFood
@@ -2022,6 +2078,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: c81037ccb28729c76c0256e4ab9fc299, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: c81037ccb28729c76c0256e4ab9fc299, type: 3}
       propertyPath: m_Name
       value: WinterGrave2
@@ -2311,7 +2371,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -5
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 155247828a506904c8f43b1d3ece89d5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -2403,6 +2463,10 @@ PrefabInstance:
     - target: {fileID: 3145511355123550529, guid: ea79b84df952015418a6f45fc3e3187b, type: 3}
       propertyPath: m_Name
       value: herb in pot 1 (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3505990647487939199, guid: ea79b84df952015418a6f45fc3e3187b, type: 3}
+      propertyPath: m_SortingOrder
+      value: -5
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2557,7 +2621,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -5
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 4bd85ff5d9bd58b4d8922861124563e3, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -2577,6 +2641,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 97087ca4ed5a0f27b7e92b45cec142e1, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 97087ca4ed5a0f27b7e92b45cec142e1, type: 3}
       propertyPath: m_Name
       value: WinterChair
@@ -2848,7 +2916,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 10
+  m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 3244099481481404330, guid: caffd5a3fd162c545a7031f8bca50c03, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -3020,6 +3088,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 400098121406285535, guid: a1581270bdd553340a986875fd95ccb1, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 926926574229928200, guid: a1581270bdd553340a986875fd95ccb1, type: 3}
       propertyPath: m_Name
       value: WinterRockSmall (3)
@@ -3117,6 +3189,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3156561855768217409, guid: 2fd99aa4f9f02f840a832ab1893cbdc8, type: 3}
+      propertyPath: m_SortingOrder
+      value: -5
+      objectReference: {fileID: 0}
     - target: {fileID: 3434218751547745035, guid: 2fd99aa4f9f02f840a832ab1893cbdc8, type: 3}
       propertyPath: m_Name
       value: Campfire sheet_0
@@ -3173,6 +3249,10 @@ PrefabInstance:
     - target: {fileID: 694038514194013393, guid: 8de351f8c78695843a8c6d47952878a4, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3752210619469761812, guid: 8de351f8c78695843a8c6d47952878a4, type: 3}
+      propertyPath: m_SortingOrder
+      value: -7
       objectReference: {fileID: 0}
     - target: {fileID: 3832406338904151255, guid: 8de351f8c78695843a8c6d47952878a4, type: 3}
       propertyPath: m_Name
@@ -3353,6 +3433,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7956545332491674211, guid: a853acc4fd7004c428d6a2634d996033, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3366,6 +3450,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2641269633564850830, guid: dbf5c663f3320f344b063827b5c98f88, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 6120241789627128135, guid: dbf5c663f3320f344b063827b5c98f88, type: 3}
       propertyPath: m_Name
       value: WinterRock (2)
@@ -3598,6 +3686,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: f7420a0665a527fa4f8ad565e7d2c775, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: f7420a0665a527fa4f8ad565e7d2c775, type: 3}
       propertyPath: m_Name
       value: WinterStoneUrn
@@ -3712,7 +3804,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -5
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 4bd85ff5d9bd58b4d8922861124563e3, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -3982,7 +4074,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7956545332491674211, guid: a853acc4fd7004c428d6a2634d996033, type: 3}
       propertyPath: m_SortingOrder
-      value: 3
+      value: -2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -4159,6 +4251,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5848470043313060995, guid: a5048f9ad891cbd43b985715286dba7b, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 7280926871812240815, guid: a5048f9ad891cbd43b985715286dba7b, type: 3}
       propertyPath: m_Name
       value: WinterFern (2)
@@ -4241,6 +4337,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: d5b02efd25b16744009cbbdc8d412f5c, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: d5b02efd25b16744009cbbdc8d412f5c, type: 3}
       propertyPath: m_Name
       value: WinterAppleBasket (1)
@@ -4355,6 +4455,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 4e5863296e9769ad7cf861219ffb78bc, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 4e5863296e9769ad7cf861219ffb78bc, type: 3}
       propertyPath: m_Name
       value: WinterGrave1 (1)
@@ -4456,6 +4560,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: WinterRockPile (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 8345429624730594642, guid: c628774dec9b9924c89cd49e5389809d, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4469,6 +4577,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 339de6b9282686046291600bac1f1ba0, type: 3}
+      propertyPath: m_SortingOrder
+      value: -5
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 339de6b9282686046291600bac1f1ba0, type: 3}
       propertyPath: m_Name
       value: WinterCypress (1)
@@ -4565,6 +4677,10 @@ PrefabInstance:
     - target: {fileID: 351663296875686155, guid: 2fd99aa4f9f02f840a832ab1893cbdc8, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3156561855768217409, guid: 2fd99aa4f9f02f840a832ab1893cbdc8, type: 3}
+      propertyPath: m_SortingOrder
+      value: -5
       objectReference: {fileID: 0}
     - target: {fileID: 3434218751547745035, guid: 2fd99aa4f9f02f840a832ab1893cbdc8, type: 3}
       propertyPath: m_Name
@@ -4945,6 +5061,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 99eeb705d3bfc5e0c5bef29bfeba37f1, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 99eeb705d3bfc5e0c5bef29bfeba37f1, type: 3}
       propertyPath: m_Name
       value: WinterBarrel
@@ -5120,6 +5240,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 10be0ab6f25bd17ca29725d577b9b086, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 10be0ab6f25bd17ca29725d577b9b086, type: 3}
       propertyPath: m_Name
       value: WinterGraveCross
@@ -5223,7 +5347,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3505990647487939199, guid: ea79b84df952015418a6f45fc3e3187b, type: 3}
       propertyPath: m_SortingOrder
-      value: -1
+      value: -6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -5332,6 +5456,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 821223852664787881, guid: d525b1448670b80ff989c06e77c6df71, type: 3}
+      propertyPath: m_SortingOrder
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2513682741280902159, guid: d525b1448670b80ff989c06e77c6df71, type: 3}
       propertyPath: m_Name
       value: IceFlyer
@@ -5433,6 +5561,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: ed9348b7db8a175f138d5646fc3a29cb, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: ed9348b7db8a175f138d5646fc3a29cb, type: 3}
       propertyPath: m_Name
       value: WinterScarecrow
@@ -5534,6 +5666,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: WinterSnowPileBig (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 8356187983370366094, guid: 91744005e97ed454194aa1e417dc04fc, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5547,6 +5683,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: c07ee6d7411e37ebc7ae50386cf3ff25, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: c07ee6d7411e37ebc7ae50386cf3ff25, type: 3}
       propertyPath: m_Name
       value: WinterChoppingBlockAxe (2)
@@ -5669,6 +5809,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 558233e1e8b5338dcf2c3c01e4952c52, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 558233e1e8b5338dcf2c3c01e4952c52, type: 3}
       propertyPath: m_Name
       value: WinterChoppingBlockCleaver
@@ -5726,6 +5870,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 9744cbf1b6d0c3b6c6a3764d46e751a0, type: 3}
+      propertyPath: m_SortingOrder
+      value: -5
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 9744cbf1b6d0c3b6c6a3764d46e751a0, type: 3}
       propertyPath: m_Name
       value: WinterClayPot (1)
@@ -5880,6 +6028,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4163024106665479907, guid: 0f1056fbff971d244ba2f40f3a016818, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5104012959671997465, guid: 0f1056fbff971d244ba2f40f3a016818, type: 3}
       propertyPath: m_Name
       value: WinterRocksGrass
@@ -5972,6 +6124,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 5.6
       objectReference: {fileID: 0}
+    - target: {fileID: 6485718271810049029, guid: d30005f0ac219474e88aa88d1cf5d0d7, type: 3}
+      propertyPath: m_SortingOrder
+      value: -2
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5985,6 +6141,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 4e5863296e9769ad7cf861219ffb78bc, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 4e5863296e9769ad7cf861219ffb78bc, type: 3}
       propertyPath: m_Name
       value: WinterGrave1
@@ -6105,7 +6265,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 799320015270731, guid: 24bcdb38501f6e847bf31a2b5682722a, type: 3}
       propertyPath: m_SortingOrder
-      value: -8
+      value: -13
       objectReference: {fileID: 0}
     - target: {fileID: 5047217188700732453, guid: 24bcdb38501f6e847bf31a2b5682722a, type: 3}
       propertyPath: m_Name
@@ -6164,6 +6324,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 17518d27f715d4eb1a37f70382efd933, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 17518d27f715d4eb1a37f70382efd933, type: 3}
       propertyPath: m_Name
       value: WinterBucketSmall
@@ -6444,6 +6608,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5848470043313060995, guid: a5048f9ad891cbd43b985715286dba7b, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 7280926871812240815, guid: a5048f9ad891cbd43b985715286dba7b, type: 3}
       propertyPath: m_Name
       value: WinterFern (1)
@@ -6461,6 +6629,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: a9704d4cbc91526df8a09eee405958ae, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: a9704d4cbc91526df8a09eee405958ae, type: 3}
       propertyPath: m_Name
       value: WinterTable (1)
@@ -6604,7 +6776,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -5
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 5c518bebed7ff66459979c488fbe223a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -6664,6 +6836,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4163024106665479907, guid: 0f1056fbff971d244ba2f40f3a016818, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5104012959671997465, guid: 0f1056fbff971d244ba2f40f3a016818, type: 3}
       propertyPath: m_Name
       value: WinterRocksGrass (1)
@@ -6681,6 +6857,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 400098121406285535, guid: a1581270bdd553340a986875fd95ccb1, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 926926574229928200, guid: a1581270bdd553340a986875fd95ccb1, type: 3}
       propertyPath: m_Name
       value: WinterRockSmall (1)
@@ -6782,6 +6962,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7956545332491674211, guid: a853acc4fd7004c428d6a2634d996033, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6795,6 +6979,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: e20b375a99001e9446de836aa1ec2a8c, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: e20b375a99001e9446de836aa1ec2a8c, type: 3}
       propertyPath: m_Name
       value: WinterPumpkinFaceSmall (1)
@@ -6909,6 +7097,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1404850656059201275, guid: b27438215db1b4b41ba1ba29c347de8f, type: 3}
+      propertyPath: m_SortingOrder
+      value: -7
+      objectReference: {fileID: 0}
     - target: {fileID: 5842167044946062912, guid: b27438215db1b4b41ba1ba29c347de8f, type: 3}
       propertyPath: m_Name
       value: WinterWillow (1)
@@ -7144,6 +7336,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3156561855768217409, guid: 2fd99aa4f9f02f840a832ab1893cbdc8, type: 3}
+      propertyPath: m_SortingOrder
+      value: -5
+      objectReference: {fileID: 0}
     - target: {fileID: 3434218751547745035, guid: 2fd99aa4f9f02f840a832ab1893cbdc8, type: 3}
       propertyPath: m_Name
       value: Campfire sheet_0 (3)
@@ -7308,7 +7504,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -5
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 159412b48c7fb8f44aad1f9ade263549, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -7389,6 +7585,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: cd6a49961ecefc16ccf9e15995025e95, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: cd6a49961ecefc16ccf9e15995025e95, type: 3}
       propertyPath: m_Name
       value: WinterCratesStacked (3)
@@ -7448,7 +7648,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 875375015294129578, guid: cd6a49961ecefc16ccf9e15995025e95, type: 3}
       propertyPath: m_SortingOrder
-      value: -8
+      value: -13
       objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: cd6a49961ecefc16ccf9e15995025e95, type: 3}
       propertyPath: m_Name
@@ -7507,6 +7707,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 17dcc433b75600abd224040b6f8350bd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 17dcc433b75600abd224040b6f8350bd, type: 3}
       propertyPath: m_Name
       value: WinterCrate (1)
@@ -7610,7 +7814,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3505990647487939199, guid: ea79b84df952015418a6f45fc3e3187b, type: 3}
       propertyPath: m_SortingOrder
-      value: -1
+      value: -6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -7679,6 +7883,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 671c23b5fea5ccdf325757652abe08f0, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 671c23b5fea5ccdf325757652abe08f0, type: 3}
       propertyPath: m_Name
       value: WinterPlantUrn
@@ -7824,6 +8032,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 2db18a43d8dd2337ec625f6ded5aba87, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 2db18a43d8dd2337ec625f6ded5aba87, type: 3}
       propertyPath: m_Name
       value: WinterIronPot (1)
@@ -7969,6 +8181,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 9744cbf1b6d0c3b6c6a3764d46e751a0, type: 3}
+      propertyPath: m_SortingOrder
+      value: -5
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 9744cbf1b6d0c3b6c6a3764d46e751a0, type: 3}
       propertyPath: m_Name
       value: WinterClayPot
@@ -8066,6 +8282,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3156561855768217409, guid: 2fd99aa4f9f02f840a832ab1893cbdc8, type: 3}
+      propertyPath: m_SortingOrder
+      value: -5
+      objectReference: {fileID: 0}
     - target: {fileID: 3434218751547745035, guid: 2fd99aa4f9f02f840a832ab1893cbdc8, type: 3}
       propertyPath: m_Name
       value: Campfire sheet_0 (2)
@@ -8083,6 +8303,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: a73ed91ae05c3e5d8d452dff32ac2ab9, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: a73ed91ae05c3e5d8d452dff32ac2ab9, type: 3}
       propertyPath: m_Name
       value: WinterStool
@@ -8142,7 +8366,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 875375015294129578, guid: e20b375a99001e9446de836aa1ec2a8c, type: 3}
       propertyPath: m_SortingOrder
-      value: 1
+      value: -4
       objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: e20b375a99001e9446de836aa1ec2a8c, type: 3}
       propertyPath: m_Name
@@ -8245,6 +8469,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7956545332491674211, guid: a853acc4fd7004c428d6a2634d996033, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -8258,6 +8486,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 7f1f3e852196d355bfe52b27eb5d57b1, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 7f1f3e852196d355bfe52b27eb5d57b1, type: 3}
       propertyPath: m_Name
       value: WinterPumpkinFaceBig
@@ -8372,6 +8604,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: a73ed91ae05c3e5d8d452dff32ac2ab9, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: a73ed91ae05c3e5d8d452dff32ac2ab9, type: 3}
       propertyPath: m_Name
       value: WinterStool (2)
@@ -8534,6 +8770,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5738820054528235888, guid: 63208e3699c04694c82c1d92cd6a4b32, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -8547,6 +8787,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 4876621079092884214, guid: eaaf20af0fcc8d940bfb791475a7fcec, type: 3}
+      propertyPath: m_SortingOrder
+      value: -5
+      objectReference: {fileID: 0}
     - target: {fileID: 6143455661290297730, guid: eaaf20af0fcc8d940bfb791475a7fcec, type: 3}
       propertyPath: m_Name
       value: Portal
@@ -8608,6 +8852,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 17dcc433b75600abd224040b6f8350bd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 17dcc433b75600abd224040b6f8350bd, type: 3}
       propertyPath: m_Name
       value: WinterCrate
@@ -8665,6 +8913,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: d343306932186a8291003ba756d399fe, type: 3}
+      propertyPath: m_SortingOrder
+      value: -8
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: d343306932186a8291003ba756d399fe, type: 3}
       propertyPath: m_Name
       value: WinterTallTrunk2
@@ -8762,6 +9014,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5848470043313060995, guid: a5048f9ad891cbd43b985715286dba7b, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 7280926871812240815, guid: a5048f9ad891cbd43b985715286dba7b, type: 3}
       propertyPath: m_Name
       value: WinterFern (4)
@@ -8779,6 +9035,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 799320015270731, guid: 24bcdb38501f6e847bf31a2b5682722a, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5047217188700732453, guid: 24bcdb38501f6e847bf31a2b5682722a, type: 3}
       propertyPath: m_Name
       value: WinterBushBig
@@ -8891,6 +9151,10 @@ PrefabInstance:
     - target: {fileID: 1281332068721713229, guid: 1540aacbede44514e94f21dcc847cba4, type: 3}
       propertyPath: m_Name
       value: WinterBigTree (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1560425815871381234, guid: 1540aacbede44514e94f21dcc847cba4, type: 3}
+      propertyPath: m_SortingOrder
+      value: -7
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -9023,7 +9287,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -5
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 5c518bebed7ff66459979c488fbe223a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -9072,6 +9336,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 274bb4c4a9c1df5260c507f9f6255c6c, type: 3}
+      propertyPath: m_SortingOrder
+      value: -7
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 274bb4c4a9c1df5260c507f9f6255c6c, type: 3}
       propertyPath: m_Name
       value: WinterTentSmall
@@ -9129,6 +9397,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 6081ca6c741ed0adf76325ba6908da9b, type: 3}
+      propertyPath: m_SortingOrder
+      value: -8
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 6081ca6c741ed0adf76325ba6908da9b, type: 3}
       propertyPath: m_Name
       value: WinterTallTrunk1
@@ -9304,6 +9576,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 4f5200c655a58f536518a9f01a2d0572, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 4f5200c655a58f536518a9f01a2d0572, type: 3}
       propertyPath: m_Name
       value: WinterAngelStatue (2)
@@ -9447,7 +9723,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -5
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 159412b48c7fb8f44aad1f9ade263549, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -9467,6 +9743,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 027f2b672825834fe56768979de06bf1, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 027f2b672825834fe56768979de06bf1, type: 3}
       propertyPath: m_Name
       value: WinterGraveTilted
@@ -9524,6 +9804,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 4f5200c655a58f536518a9f01a2d0572, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 4f5200c655a58f536518a9f01a2d0572, type: 3}
       propertyPath: m_Name
       value: WinterAngelStatue (3)
@@ -9581,6 +9865,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 2db18a43d8dd2337ec625f6ded5aba87, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 2db18a43d8dd2337ec625f6ded5aba87, type: 3}
       propertyPath: m_Name
       value: WinterIronPot
@@ -9699,6 +9987,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2641269633564850830, guid: dbf5c663f3320f344b063827b5c98f88, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 6120241789627128135, guid: dbf5c663f3320f344b063827b5c98f88, type: 3}
       propertyPath: m_Name
       value: WinterRock (4)
@@ -9756,6 +10048,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 799320015270731, guid: 24bcdb38501f6e847bf31a2b5682722a, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5047217188700732453, guid: 24bcdb38501f6e847bf31a2b5682722a, type: 3}
       propertyPath: m_Name
       value: WinterBushBig (4)
@@ -9859,7 +10155,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1560425815871381234, guid: 1540aacbede44514e94f21dcc847cba4, type: 3}
       propertyPath: m_SortingOrder
-      value: -7
+      value: -12
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -10036,6 +10332,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5738820054528235888, guid: 63208e3699c04694c82c1d92cd6a4b32, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -10211,6 +10511,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7956545332491674211, guid: a853acc4fd7004c428d6a2634d996033, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -10224,6 +10528,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2641269633564850830, guid: dbf5c663f3320f344b063827b5c98f88, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 6120241789627128135, guid: dbf5c663f3320f344b063827b5c98f88, type: 3}
       propertyPath: m_Name
       value: WinterRock (1)
@@ -10578,6 +10886,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: a9704d4cbc91526df8a09eee405958ae, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: a9704d4cbc91526df8a09eee405958ae, type: 3}
       propertyPath: m_Name
       value: WinterTable
@@ -10692,6 +11004,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 99eeb705d3bfc5e0c5bef29bfeba37f1, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 99eeb705d3bfc5e0c5bef29bfeba37f1, type: 3}
       propertyPath: m_Name
       value: WinterBarrel (1)
@@ -10810,6 +11126,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: e1002106be2c062b06db48cfc9594024, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: e1002106be2c062b06db48cfc9594024, type: 3}
       propertyPath: m_Name
       value: WinterFallenLogs
@@ -10867,6 +11187,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 400098121406285535, guid: a1581270bdd553340a986875fd95ccb1, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 926926574229928200, guid: a1581270bdd553340a986875fd95ccb1, type: 3}
       propertyPath: m_Name
       value: WinterRockSmall
@@ -10962,6 +11286,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 167502097734904762, guid: d525b1448670b80ff989c06e77c6df71, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 821223852664787881, guid: d525b1448670b80ff989c06e77c6df71, type: 3}
+      propertyPath: m_SortingOrder
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2513682741280902159, guid: d525b1448670b80ff989c06e77c6df71, type: 3}
@@ -11097,6 +11425,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 197387779536870263, guid: 1f65f13e3c78634429d8bd4c97e5335d, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5512079597857696186, guid: 1f65f13e3c78634429d8bd4c97e5335d, type: 3}
       propertyPath: m_Name
       value: WinterRocksLow (1)
@@ -11257,7 +11589,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5738820054528235888, guid: 63208e3699c04694c82c1d92cd6a4b32, type: 3}
       propertyPath: m_SortingOrder
-      value: 3
+      value: -2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -11315,6 +11647,10 @@ PrefabInstance:
     - target: {fileID: 5071174369082255044, guid: 91744005e97ed454194aa1e417dc04fc, type: 3}
       propertyPath: m_Name
       value: WinterSnowPileBig (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8356187983370366094, guid: 91744005e97ed454194aa1e417dc04fc, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -11386,7 +11722,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -5
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 159412b48c7fb8f44aad1f9ade263549, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -11582,7 +11918,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -5
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 155247828a506904c8f43b1d3ece89d5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -11646,6 +11982,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5738820054528235888, guid: 63208e3699c04694c82c1d92cd6a4b32, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -11659,6 +11999,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 400098121406285535, guid: a1581270bdd553340a986875fd95ccb1, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 926926574229928200, guid: a1581270bdd553340a986875fd95ccb1, type: 3}
       propertyPath: m_Name
       value: WinterRockSmall (5)
@@ -11996,6 +12340,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: WinterSnowPileBig (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 8356187983370366094, guid: 91744005e97ed454194aa1e417dc04fc, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -12105,6 +12453,10 @@ PrefabInstance:
     - target: {fileID: 4699458972644331830, guid: a5048f9ad891cbd43b985715286dba7b, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5848470043313060995, guid: a5048f9ad891cbd43b985715286dba7b, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
       objectReference: {fileID: 0}
     - target: {fileID: 7280926871812240815, guid: a5048f9ad891cbd43b985715286dba7b, type: 3}
       propertyPath: m_Name
@@ -12268,7 +12620,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: -30
+  m_SortingOrder: -35
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: dc644168cde4b434587248c90163aeb4, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -12507,6 +12859,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: cd6a49961ecefc16ccf9e15995025e95, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: cd6a49961ecefc16ccf9e15995025e95, type: 3}
       propertyPath: m_Name
       value: WinterCratesStacked (4)
@@ -12667,7 +13023,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7956545332491674211, guid: a853acc4fd7004c428d6a2634d996033, type: 3}
       propertyPath: m_SortingOrder
-      value: 3
+      value: -2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -12857,6 +13213,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: cd6a49961ecefc16ccf9e15995025e95, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: cd6a49961ecefc16ccf9e15995025e95, type: 3}
       propertyPath: m_Name
       value: WinterCratesStacked (2)
@@ -13000,7 +13360,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -5
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 5c518bebed7ff66459979c488fbe223a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -13066,7 +13426,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7951545322340897465, guid: 67530b2c0f625e84385160e667cf837d, type: 3}
       propertyPath: m_SortingOrder
-      value: -26
+      value: -31
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -13081,6 +13441,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: a73ed91ae05c3e5d8d452dff32ac2ab9, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: a73ed91ae05c3e5d8d452dff32ac2ab9, type: 3}
       propertyPath: m_Name
       value: WinterStool (1)
@@ -13195,6 +13559,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 400098121406285535, guid: a1581270bdd553340a986875fd95ccb1, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 926926574229928200, guid: a1581270bdd553340a986875fd95ccb1, type: 3}
       propertyPath: m_Name
       value: WinterRockSmall (4)
@@ -13292,6 +13660,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5848470043313060995, guid: a5048f9ad891cbd43b985715286dba7b, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 7280926871812240815, guid: a5048f9ad891cbd43b985715286dba7b, type: 3}
       propertyPath: m_Name
       value: WinterFern
@@ -13366,6 +13738,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 3620de239b29341b4e448a7d2e3a1568, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 3620de239b29341b4e448a7d2e3a1568, type: 3}
       propertyPath: m_Name
       value: WinterTableWithFood (1)
@@ -13480,6 +13856,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 799320015270731, guid: 24bcdb38501f6e847bf31a2b5682722a, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5047217188700732453, guid: 24bcdb38501f6e847bf31a2b5682722a, type: 3}
       propertyPath: m_Name
       value: WinterBushBig (3)
@@ -13581,6 +13961,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: WinterPine (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 6743053473784856623, guid: cd43c5749cfe0d94fb15deaaacab68bc, type: 3}
+      propertyPath: m_SortingOrder
+      value: -7
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -13638,6 +14022,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6485718271810049029, guid: d30005f0ac219474e88aa88d1cf5d0d7, type: 3}
+      propertyPath: m_SortingOrder
+      value: -2
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -13651,6 +14039,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 9744cbf1b6d0c3b6c6a3764d46e751a0, type: 3}
+      propertyPath: m_SortingOrder
+      value: -5
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 9744cbf1b6d0c3b6c6a3764d46e751a0, type: 3}
       propertyPath: m_Name
       value: WinterClayPot (2)
@@ -13765,6 +14157,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 67d0352a8d39c750e5ce0610826051bd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -5
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 67d0352a8d39c750e5ce0610826051bd, type: 3}
       propertyPath: m_Name
       value: WinterWorkbench
@@ -13952,6 +14348,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: dc960ac8e44252469592c0ebee7c8d96, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: dc960ac8e44252469592c0ebee7c8d96, type: 3}
       propertyPath: m_Name
       value: WinterLogPile
@@ -14009,6 +14409,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 302e124810576ae8fe73626fac1c6e8f, type: 3}
+      propertyPath: m_SortingOrder
+      value: -7
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 302e124810576ae8fe73626fac1c6e8f, type: 3}
       propertyPath: m_Name
       value: WinterTent
@@ -14213,7 +14617,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -5
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 4bd85ff5d9bd58b4d8922861124563e3, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -14294,6 +14698,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 06013fa0d3d909e73163fe8f61151d8e, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 06013fa0d3d909e73163fe8f61151d8e, type: 3}
       propertyPath: m_Name
       value: WinterPumpkin
@@ -14392,6 +14800,7 @@ MonoBehaviour:
   winHerbsText: {fileID: 0}
   nextLevelButton: {fileID: 0}
   mainMenuScene: MainMenu
+  endingScene: Ending
 --- !u!1001 &1995090116
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -14457,6 +14866,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 799320015270731, guid: 24bcdb38501f6e847bf31a2b5682722a, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5047217188700732453, guid: 24bcdb38501f6e847bf31a2b5682722a, type: 3}
       propertyPath: m_Name
       value: WinterBushBig (2)
@@ -14558,6 +14971,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7211872497183749553, guid: cd22206f3d400604289bf159d0eeaa97, type: 3}
+      propertyPath: m_SortingOrder
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7741138206602764859, guid: cd22206f3d400604289bf159d0eeaa97, type: 3}
+      propertyPath: m_SortingOrder
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -14628,6 +15049,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 4f5200c655a58f536518a9f01a2d0572, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 4f5200c655a58f536518a9f01a2d0572, type: 3}
       propertyPath: m_Name
       value: WinterAngelStatue (1)
@@ -14796,7 +15221,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7956545332491674211, guid: a853acc4fd7004c428d6a2634d996033, type: 3}
       propertyPath: m_SortingOrder
-      value: 1
+      value: -4
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -14994,6 +15419,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 197387779536870263, guid: 1f65f13e3c78634429d8bd4c97e5335d, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5512079597857696186, guid: 1f65f13e3c78634429d8bd4c97e5335d, type: 3}
       propertyPath: m_Name
       value: WinterRocksLow
@@ -15166,7 +15595,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8177554971090385248, guid: 204bb07023982a053c9b8c077e49b480, type: 3}
       propertyPath: m_SortingOrder
-      value: 5
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -15181,6 +15610,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 9db849456c24359dc9048874e022b2d6, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 9db849456c24359dc9048874e022b2d6, type: 3}
       propertyPath: m_Name
       value: WinterStatueBust
@@ -15238,6 +15671,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 339de6b9282686046291600bac1f1ba0, type: 3}
+      propertyPath: m_SortingOrder
+      value: -5
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 339de6b9282686046291600bac1f1ba0, type: 3}
       propertyPath: m_Name
       value: WinterCypress
@@ -15364,6 +15801,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 799320015270731, guid: 24bcdb38501f6e847bf31a2b5682722a, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5047217188700732453, guid: 24bcdb38501f6e847bf31a2b5682722a, type: 3}
       propertyPath: m_Name
       value: WinterBushBig (6)
@@ -15421,6 +15862,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: c07ee6d7411e37ebc7ae50386cf3ff25, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: c07ee6d7411e37ebc7ae50386cf3ff25, type: 3}
       propertyPath: m_Name
       value: WinterChoppingBlockAxe (1)
@@ -15525,6 +15970,10 @@ PrefabInstance:
     - target: {fileID: 4689110923174731202, guid: bda1dbfb6e4eea84caa4877a9e6395a1, type: 3}
       propertyPath: m_Enabled
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4689110923174731202, guid: bda1dbfb6e4eea84caa4877a9e6395a1, type: 3}
+      propertyPath: m_SortingOrder
+      value: -10
       objectReference: {fileID: 0}
     - target: {fileID: 8388624973390458175, guid: bda1dbfb6e4eea84caa4877a9e6395a1, type: 3}
       propertyPath: m_Name

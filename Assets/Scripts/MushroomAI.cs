@@ -244,7 +244,7 @@ public class MushroomAI : MonoBehaviour
             float length = Mathf.Abs(player.position.x - head.x) + 1.5f;
             IceSpikes.CreateLine(iceSpikesPrefab, head, direction, length, groundLayer);
             Effects.IceSplash(head, 10);
-            AudioManager.Play(Sound.Land);
+            AudioManager.Play(Sound.IceBreak);
             return;
         }
 
@@ -265,6 +265,7 @@ public class MushroomAI : MonoBehaviour
 
         anim.Play("Attack", 0, 0f);
         currentState = "Attack";
+        AudioManager.Play(Sound.EnemyAttack);
     }
 
     void TryHitPlayer()

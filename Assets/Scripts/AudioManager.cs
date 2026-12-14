@@ -6,7 +6,12 @@ using UnityEngine.InputSystem;
 // Press M to mute / unmute. The volume is saved between games.
 // Put ONE AudioManager in the MainMenu scene and one in the level.
 // It stays alive when the scene changes, so the music doesn't restart.
-public enum Sound { Jump, Land, Collect, Hurt, Swing, EnemyHit, Win, Checkpoint, Death }
+public enum Sound
+{
+    Jump, Land, Collect, Hurt, Swing, EnemyHit, Win, Checkpoint, Death,
+    // these are in the folder Resources/Sounds, the file has the same name
+    Explosion, Splash, IceBreak, EnemyAttack, EnemyDie, FireThrow
+}
 
 public class AudioManager : MonoBehaviour
 {
@@ -88,7 +93,8 @@ public class AudioManager : MonoBehaviour
         }
 
         // small random pitch change so repeated sounds (jump, swing) don't sound robotic
-        bool vary = sound == Sound.Jump || sound == Sound.Land || sound == Sound.Swing || sound == Sound.EnemyHit;
+        bool vary = sound == Sound.Jump || sound == Sound.Land || sound == Sound.Swing || sound == Sound.EnemyHit
+                 || sound >= Sound.Explosion; // all the enemy sounds
         sfxSource.pitch = vary ? Random.Range(0.93f, 1.07f) : 1f;
         sfxSource.PlayOneShot(clip);
     }
@@ -107,7 +113,7 @@ public class AudioManager : MonoBehaviour
             case Sound.Checkpoint: return checkpoint;
             case Sound.Death: return death;
         }
-        return null;
+        return Resources.Load<AudioClip>("Sounds/" + sound);
     }
 
     // ----- music -----

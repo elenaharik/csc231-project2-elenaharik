@@ -224,6 +224,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5391684802879262190, guid: 304d6bfd5b2cf5c4f893a5f2972c47f5, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 7178630200480787459, guid: 304d6bfd5b2cf5c4f893a5f2972c47f5, type: 3}
       propertyPath: m_Name
       value: OldTentLeft
@@ -570,6 +574,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 821223852664787881, guid: f2d746e9f4b1d7645b573c95d94249c1, type: 3}
+      propertyPath: m_SortingOrder
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2513682741280902159, guid: f2d746e9f4b1d7645b573c95d94249c1, type: 3}
       propertyPath: m_Name
       value: AutumnFlyer (2)
@@ -629,7 +637,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7731500473720945851, guid: 9f9cad6450ef87045a0f5093e9284d8f, type: 3}
       propertyPath: m_SortingOrder
-      value: -19
+      value: -24
       objectReference: {fileID: 0}
     - target: {fileID: 9084496309802061160, guid: 9f9cad6450ef87045a0f5093e9284d8f, type: 3}
       propertyPath: m_Name
@@ -687,6 +695,10 @@ PrefabInstance:
     - target: {fileID: 409218572033791688, guid: 5e46b5f7bf4e4394e80076aafbf72540, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5161342777647943274, guid: 5e46b5f7bf4e4394e80076aafbf72540, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
       objectReference: {fileID: 0}
     - target: {fileID: 8337896442490543649, guid: 5e46b5f7bf4e4394e80076aafbf72540, type: 3}
       propertyPath: m_Name
@@ -796,6 +808,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7670037007055650708, guid: a909f244d4fea1c4188d37e506c44474, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 8205074648404625105, guid: a909f244d4fea1c4188d37e506c44474, type: 3}
       propertyPath: m_Name
       value: ChoppingBlockCleaver
@@ -877,6 +893,10 @@ PrefabInstance:
     - target: {fileID: 1765397700351303108, guid: 4b6019e622143a74e931c6a16c77e213, type: 3}
       propertyPath: m_Name
       value: AutumnBush (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4279119734312473391, guid: 4b6019e622143a74e931c6a16c77e213, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
       objectReference: {fileID: 0}
     - target: {fileID: 6705079854882403807, guid: 4b6019e622143a74e931c6a16c77e213, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1050,6 +1070,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3156561855768217409, guid: 2fd99aa4f9f02f840a832ab1893cbdc8, type: 3}
+      propertyPath: m_SortingOrder
+      value: -5
+      objectReference: {fileID: 0}
     - target: {fileID: 3434218751547745035, guid: 2fd99aa4f9f02f840a832ab1893cbdc8, type: 3}
       propertyPath: m_Name
       value: Campfire sheet_0 (3)
@@ -1107,6 +1131,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1983324296265992982, guid: 5548ab35b0418e54b80e1f4ebc94d119, type: 3}
+      propertyPath: m_SortingOrder
+      value: -5
+      objectReference: {fileID: 0}
     - target: {fileID: 5260065505633801362, guid: 5548ab35b0418e54b80e1f4ebc94d119, type: 3}
       propertyPath: m_Name
       value: Pine forest sheet_6 (1)
@@ -1127,6 +1155,10 @@ PrefabInstance:
     - target: {fileID: 1765397700351303108, guid: 4b6019e622143a74e931c6a16c77e213, type: 3}
       propertyPath: m_Name
       value: AutumnBush
+      objectReference: {fileID: 0}
+    - target: {fileID: 4279119734312473391, guid: 4b6019e622143a74e931c6a16c77e213, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
       objectReference: {fileID: 0}
     - target: {fileID: 6705079854882403807, guid: 4b6019e622143a74e931c6a16c77e213, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1461,7 +1493,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -5
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 155247828a506904c8f43b1d3ece89d5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -1521,6 +1553,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1584761545141612029, guid: b2a17005839913b4db03d6b5075181de, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 7206995642180561538, guid: b2a17005839913b4db03d6b5075181de, type: 3}
       propertyPath: m_Name
       value: CookingArea
@@ -1577,6 +1613,10 @@ PrefabInstance:
     - target: {fileID: 351663296875686155, guid: 2fd99aa4f9f02f840a832ab1893cbdc8, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3156561855768217409, guid: 2fd99aa4f9f02f840a832ab1893cbdc8, type: 3}
+      propertyPath: m_SortingOrder
+      value: -5
       objectReference: {fileID: 0}
     - target: {fileID: 3434218751547745035, guid: 2fd99aa4f9f02f840a832ab1893cbdc8, type: 3}
       propertyPath: m_Name
@@ -1841,7 +1881,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -5
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 155247828a506904c8f43b1d3ece89d5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -1941,6 +1981,10 @@ PrefabInstance:
     - target: {fileID: 3954035298764058130, guid: 60e36cc945dd1fa42b147b71530801e1, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6596378150775075667, guid: 60e36cc945dd1fa42b147b71530801e1, type: 3}
+      propertyPath: m_SortingOrder
+      value: -7
       objectReference: {fileID: 0}
     - target: {fileID: 8575165156516287379, guid: 60e36cc945dd1fa42b147b71530801e1, type: 3}
       propertyPath: m_Name
@@ -2045,7 +2089,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -5
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 4bd85ff5d9bd58b4d8922861124563e3, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -2360,9 +2404,13 @@ MonoBehaviour:
   groundLayer:
     serializedVersion: 2
     m_Bits: 64
+  iceGrip: 8
+  iceAirGrip: 20
   coyoteTime: 0.1
   jumpBufferTime: 0.1
   canMove: 1
+  isFrozen: 0
+  isSlippery: 0
 --- !u!50 &277073105
 Rigidbody2D:
   serializedVersion: 5
@@ -2474,7 +2522,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 3244099481481404330, guid: caffd5a3fd162c545a7031f8bca50c03, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -2555,6 +2603,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 128
   damage: 1
+  fireDamage: 2
   parryDistance: 1.3
   parryWindow: 0.15
   missedParryDelay: 0.8
@@ -2645,6 +2694,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 264891105155542805, guid: 7cd678bcab883f048997e8de1cbc5067, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 1109301072977609292, guid: 7cd678bcab883f048997e8de1cbc5067, type: 3}
       propertyPath: m_Name
       value: Barrel (3)
@@ -2930,6 +2983,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AutumnBush (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 4279119734312473391, guid: 4b6019e622143a74e931c6a16c77e213, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 6705079854882403807, guid: 4b6019e622143a74e931c6a16c77e213, type: 3}
       propertyPath: m_LocalPosition.x
       value: 16.142796
@@ -3025,7 +3082,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7731500473720945851, guid: 9f9cad6450ef87045a0f5093e9284d8f, type: 3}
       propertyPath: m_SortingOrder
-      value: -43
+      value: -48
       objectReference: {fileID: 0}
     - target: {fileID: 9084496309802061160, guid: 9f9cad6450ef87045a0f5093e9284d8f, type: 3}
       propertyPath: m_Name
@@ -3036,32 +3093,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 9f9cad6450ef87045a0f5093e9284d8f, type: 3}
---- !u!1 &324242696 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 3145511355123550529, guid: ea79b84df952015418a6f45fc3e3187b, type: 3}
-  m_PrefabInstance: {fileID: 728149642}
-  m_PrefabAsset: {fileID: 0}
---- !u!135 &324242700
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 324242696}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 0.421875
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1001 &336421993
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3070,6 +3101,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1763710563310167896, guid: d9cf4b89ab9419548bf3daa9967cbe8d, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 2436924562906574482, guid: d9cf4b89ab9419548bf3daa9967cbe8d, type: 3}
       propertyPath: m_LocalPosition.x
       value: 35.079674
@@ -3223,6 +3258,10 @@ PrefabInstance:
     - target: {fileID: 351663296875686155, guid: 2fd99aa4f9f02f840a832ab1893cbdc8, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3156561855768217409, guid: 2fd99aa4f9f02f840a832ab1893cbdc8, type: 3}
+      propertyPath: m_SortingOrder
+      value: -5
       objectReference: {fileID: 0}
     - target: {fileID: 3434218751547745035, guid: 2fd99aa4f9f02f840a832ab1893cbdc8, type: 3}
       propertyPath: m_Name
@@ -3445,7 +3484,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -5
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 4bd85ff5d9bd58b4d8922861124563e3, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -3656,6 +3695,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8989674119675049564, guid: 2da5b5141ad9d9f4db803d8bb204ce14, type: 3}
+      propertyPath: m_SortingOrder
+      value: -7
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3708,6 +3751,10 @@ PrefabInstance:
     - target: {fileID: 1135169298545814739, guid: aee0a08da2fdcf64c84febc7cece2167, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2121947958114292725, guid: aee0a08da2fdcf64c84febc7cece2167, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
       objectReference: {fileID: 0}
     - target: {fileID: 3650199427469737043, guid: aee0a08da2fdcf64c84febc7cece2167, type: 3}
       propertyPath: m_Name
@@ -3981,6 +4028,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 530550340088657276, guid: 94dfb88988772024bb4418f27cc4d3f0, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 3801695113107752122, guid: 94dfb88988772024bb4418f27cc4d3f0, type: 3}
       propertyPath: m_Name
       value: Pumpkin (1)
@@ -4081,6 +4132,10 @@ PrefabInstance:
     - target: {fileID: 4288859418476310055, guid: 40ad46fc595af8047a4b6ba880206244, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6815280436839290679, guid: 40ad46fc595af8047a4b6ba880206244, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -4192,6 +4247,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2121947958114292725, guid: aee0a08da2fdcf64c84febc7cece2167, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 3650199427469737043, guid: aee0a08da2fdcf64c84febc7cece2167, type: 3}
       propertyPath: m_Name
       value: AutumnLeafPile (3)
@@ -4287,6 +4346,10 @@ PrefabInstance:
     - target: {fileID: 1765397700351303108, guid: 4b6019e622143a74e931c6a16c77e213, type: 3}
       propertyPath: m_Name
       value: AutumnBush (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4279119734312473391, guid: 4b6019e622143a74e931c6a16c77e213, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
       objectReference: {fileID: 0}
     - target: {fileID: 6705079854882403807, guid: 4b6019e622143a74e931c6a16c77e213, type: 3}
       propertyPath: m_LocalPosition.x
@@ -4459,6 +4522,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 4189695321332164984, guid: 69ec371d8a2150d41ad6be36ab238f6c, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5066831980550772248, guid: 69ec371d8a2150d41ad6be36ab238f6c, type: 3}
       propertyPath: m_Name
       value: Scarecrow (1)
@@ -4573,6 +4640,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 530550340088657276, guid: 94dfb88988772024bb4418f27cc4d3f0, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 3801695113107752122, guid: 94dfb88988772024bb4418f27cc4d3f0, type: 3}
       propertyPath: m_Name
       value: Pumpkin (2)
@@ -4705,6 +4776,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 4189695321332164984, guid: 69ec371d8a2150d41ad6be36ab238f6c, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5066831980550772248, guid: 69ec371d8a2150d41ad6be36ab238f6c, type: 3}
       propertyPath: m_Name
       value: Scarecrow
@@ -5057,6 +5132,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6395454082827274551, guid: 524c57a4b7c764d42a548183836e4ac8, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5112,7 +5191,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6794938951867579416, guid: 7b19540d20c41ae46b675bc224838a04, type: 3}
       propertyPath: m_SortingOrder
-      value: 3
+      value: -2
       objectReference: {fileID: 0}
     - target: {fileID: 7746018413657718077, guid: 7b19540d20c41ae46b675bc224838a04, type: 3}
       propertyPath: m_Name
@@ -5175,6 +5254,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8421930057533008233, guid: d65dd7bb7c424f84abe61afc503ecabc, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5230,7 +5313,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8001849045483071192, guid: d194ea4348d7d624582fdb5f81aecffe, type: 3}
       propertyPath: m_SortingOrder
-      value: 3
+      value: -2
       objectReference: {fileID: 0}
     - target: {fileID: 8745782989295505430, guid: d194ea4348d7d624582fdb5f81aecffe, type: 3}
       propertyPath: m_Name
@@ -5288,6 +5371,10 @@ PrefabInstance:
     - target: {fileID: 916321733829557633, guid: 1b0f5c84d5a35894385917cb9c2060bd, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1805413278820113550, guid: 1b0f5c84d5a35894385917cb9c2060bd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
       objectReference: {fileID: 0}
     - target: {fileID: 3018696883389387129, guid: 1b0f5c84d5a35894385917cb9c2060bd, type: 3}
       propertyPath: m_Name
@@ -5530,6 +5617,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3fd78ccf18918aa47841662824f67db7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ForestAmbience
+  isWinter: 0
+  maxFlakes: 90
+  flakesPerSecond: 14
   maxLeaves: 14
   leavesPerSecond: 1.2
   leafColors:
@@ -5590,6 +5680,10 @@ PrefabInstance:
     - target: {fileID: 4811836679240816044, guid: 33504621364a34d4face50d240563a23, type: 3}
       propertyPath: m_Name
       value: AngelStatue
+      objectReference: {fileID: 0}
+    - target: {fileID: 7208452271163772286, guid: 33504621364a34d4face50d240563a23, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -6482,6 +6576,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: HotAirBalloon
       objectReference: {fileID: 0}
+    - target: {fileID: 7860734702076096619, guid: f3620b84268a37d418865a4be7cec650, type: 3}
+      propertyPath: m_SortingOrder
+      value: -25
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6771,6 +6869,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 264891105155542805, guid: 7cd678bcab883f048997e8de1cbc5067, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 1109301072977609292, guid: 7cd678bcab883f048997e8de1cbc5067, type: 3}
       propertyPath: m_Name
       value: Barrel (1)
@@ -6867,6 +6969,10 @@ PrefabInstance:
     - target: {fileID: 1135169298545814739, guid: aee0a08da2fdcf64c84febc7cece2167, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2121947958114292725, guid: aee0a08da2fdcf64c84febc7cece2167, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
       objectReference: {fileID: 0}
     - target: {fileID: 3650199427469737043, guid: aee0a08da2fdcf64c84febc7cece2167, type: 3}
       propertyPath: m_Name
@@ -7119,6 +7225,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4046320306080789507, guid: 6413797e3e2a35b44afef2c920d6ed09, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 6438171459456407694, guid: 6413797e3e2a35b44afef2c920d6ed09, type: 3}
       propertyPath: m_Name
       value: PumpkinFaceBig (1)
@@ -7174,6 +7284,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 167502097734904762, guid: f2d746e9f4b1d7645b573c95d94249c1, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 821223852664787881, guid: f2d746e9f4b1d7645b573c95d94249c1, type: 3}
+      propertyPath: m_SortingOrder
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2513682741280902159, guid: f2d746e9f4b1d7645b573c95d94249c1, type: 3}
@@ -7232,6 +7346,10 @@ PrefabInstance:
     - target: {fileID: 1797646088024104933, guid: ad671e1c762d21e48be0881dde1f9bf0, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4021598604110591166, guid: ad671e1c762d21e48be0881dde1f9bf0, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
       objectReference: {fileID: 0}
     - target: {fileID: 4807942510134409312, guid: ad671e1c762d21e48be0881dde1f9bf0, type: 3}
       propertyPath: m_Name
@@ -7307,6 +7425,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 875375015294129578, guid: 1655749929aae4844a8144e18416cc78, type: 3}
+      propertyPath: m_SortingOrder
+      value: -7
+      objectReference: {fileID: 0}
     - target: {fileID: 5097941789091067187, guid: 1655749929aae4844a8144e18416cc78, type: 3}
       propertyPath: m_Name
       value: LargeTent
@@ -7421,6 +7543,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3869960717195379836, guid: 809d22372b5434749b49c2096f1c1a75, type: 3}
+      propertyPath: m_SortingOrder
+      value: -7
+      objectReference: {fileID: 0}
     - target: {fileID: 4067426297025707209, guid: 809d22372b5434749b49c2096f1c1a75, type: 3}
       propertyPath: m_LocalPosition.x
       value: 70.962364
@@ -7712,6 +7838,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6596378150775075667, guid: 60e36cc945dd1fa42b147b71530801e1, type: 3}
+      propertyPath: m_SortingOrder
+      value: -7
+      objectReference: {fileID: 0}
     - target: {fileID: 8575165156516287379, guid: 60e36cc945dd1fa42b147b71530801e1, type: 3}
       propertyPath: m_Name
       value: AutumnCypress
@@ -7800,6 +7930,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7731500473720945851, guid: 9f9cad6450ef87045a0f5093e9284d8f, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 9084496309802061160, guid: 9f9cad6450ef87045a0f5093e9284d8f, type: 3}
       propertyPath: m_Name
       value: PumpkinFaceSmall (1)
@@ -7857,6 +7991,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6434538238465010983, guid: 3f6bd982748f9164f823a605f98773ed, type: 3}
+      propertyPath: m_SortingOrder
+      value: -7
+      objectReference: {fileID: 0}
     - target: {fileID: 7745276435228038114, guid: 3f6bd982748f9164f823a605f98773ed, type: 3}
       propertyPath: m_Name
       value: AutumnRoundTree
@@ -7866,66 +8004,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 3f6bd982748f9164f823a605f98773ed, type: 3}
---- !u!1001 &728149642
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 1690844916115896888, guid: ea79b84df952015418a6f45fc3e3187b, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 50.14
-      objectReference: {fileID: 0}
-    - target: {fileID: 1690844916115896888, guid: ea79b84df952015418a6f45fc3e3187b, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -3.69
-      objectReference: {fileID: 0}
-    - target: {fileID: 1690844916115896888, guid: ea79b84df952015418a6f45fc3e3187b, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1690844916115896888, guid: ea79b84df952015418a6f45fc3e3187b, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1690844916115896888, guid: ea79b84df952015418a6f45fc3e3187b, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1690844916115896888, guid: ea79b84df952015418a6f45fc3e3187b, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1690844916115896888, guid: ea79b84df952015418a6f45fc3e3187b, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1690844916115896888, guid: ea79b84df952015418a6f45fc3e3187b, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1690844916115896888, guid: ea79b84df952015418a6f45fc3e3187b, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1690844916115896888, guid: ea79b84df952015418a6f45fc3e3187b, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3145511355123550529, guid: ea79b84df952015418a6f45fc3e3187b, type: 3}
-      propertyPath: m_Name
-      value: herb in pot 1 (4)
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 3145511355123550529, guid: ea79b84df952015418a6f45fc3e3187b, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 324242700}
-  m_SourcePrefab: {fileID: 100100000, guid: ea79b84df952015418a6f45fc3e3187b, type: 3}
 --- !u!1001 &731962258
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7977,6 +8055,10 @@ PrefabInstance:
     - target: {fileID: 893392996800518107, guid: 847b926f3f750a74fad2573d49934ca2, type: 3}
       propertyPath: m_Name
       value: AutumnRockPileGrass
+      objectReference: {fileID: 0}
+    - target: {fileID: 2487963777563209051, guid: 847b926f3f750a74fad2573d49934ca2, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -8437,6 +8519,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7731500473720945851, guid: 9f9cad6450ef87045a0f5093e9284d8f, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 9084496309802061160, guid: 9f9cad6450ef87045a0f5093e9284d8f, type: 3}
       propertyPath: m_Name
       value: PumpkinFaceSmall
@@ -8540,7 +8626,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -5
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 5c518bebed7ff66459979c488fbe223a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -8563,6 +8649,10 @@ PrefabInstance:
     - target: {fileID: 1765397700351303108, guid: 4b6019e622143a74e931c6a16c77e213, type: 3}
       propertyPath: m_Name
       value: AutumnBush (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4279119734312473391, guid: 4b6019e622143a74e931c6a16c77e213, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
       objectReference: {fileID: 0}
     - target: {fileID: 6705079854882403807, guid: 4b6019e622143a74e931c6a16c77e213, type: 3}
       propertyPath: m_LocalPosition.x
@@ -8714,6 +8804,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6596378150775075667, guid: 60e36cc945dd1fa42b147b71530801e1, type: 3}
+      propertyPath: m_SortingOrder
+      value: -7
+      objectReference: {fileID: 0}
     - target: {fileID: 8575165156516287379, guid: 60e36cc945dd1fa42b147b71530801e1, type: 3}
       propertyPath: m_Name
       value: AutumnCypress (1)
@@ -8770,6 +8864,10 @@ PrefabInstance:
     - target: {fileID: 696405014661742928, guid: 7b19540d20c41ae46b675bc224838a04, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6794938951867579416, guid: 7b19540d20c41ae46b675bc224838a04, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
       objectReference: {fileID: 0}
     - target: {fileID: 7746018413657718077, guid: 7b19540d20c41ae46b675bc224838a04, type: 3}
       propertyPath: m_Name
@@ -8834,7 +8932,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2805435042774596399, guid: 50b65fe4cdf912d458270933bfe52655, type: 3}
       propertyPath: m_SortingOrder
-      value: 2
+      value: -3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -9178,7 +9276,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -5
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 159412b48c7fb8f44aad1f9ade263549, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -9236,6 +9334,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 167502097734904762, guid: f2d746e9f4b1d7645b573c95d94249c1, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 821223852664787881, guid: f2d746e9f4b1d7645b573c95d94249c1, type: 3}
+      propertyPath: m_SortingOrder
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2513682741280902159, guid: f2d746e9f4b1d7645b573c95d94249c1, type: 3}
@@ -9504,7 +9606,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4279119734312473391, guid: 4b6019e622143a74e931c6a16c77e213, type: 3}
       propertyPath: m_SortingOrder
-      value: 1
+      value: -4
       objectReference: {fileID: 0}
     - target: {fileID: 6705079854882403807, guid: 4b6019e622143a74e931c6a16c77e213, type: 3}
       propertyPath: m_LocalPosition.x
@@ -9559,6 +9661,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 959902331068707358, guid: e4d29f500e8a17642b98f93bf1262a5b, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 3241205285724820386, guid: e4d29f500e8a17642b98f93bf1262a5b, type: 3}
       propertyPath: m_Name
       value: BottlesMany
@@ -9716,6 +9822,10 @@ PrefabInstance:
     - target: {fileID: 4288859418476310055, guid: 40ad46fc595af8047a4b6ba880206244, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6815280436839290679, guid: 40ad46fc595af8047a4b6ba880206244, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -9963,6 +10073,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 264891105155542805, guid: 7cd678bcab883f048997e8de1cbc5067, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 1109301072977609292, guid: 7cd678bcab883f048997e8de1cbc5067, type: 3}
       propertyPath: m_Name
       value: Barrel (2)
@@ -10081,6 +10195,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AutumnFern (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 4311706585229078336, guid: 6e2db568cc9458f49b159d92101ca1a7, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 7421373207138263559, guid: 6e2db568cc9458f49b159d92101ca1a7, type: 3}
       propertyPath: m_LocalPosition.x
       value: 109.32662
@@ -10178,6 +10296,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: herb in pot 1 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 3505990647487939199, guid: ea79b84df952015418a6f45fc3e3187b, type: 3}
+      propertyPath: m_SortingOrder
+      value: -5
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -10257,7 +10379,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2452394187836197755, guid: 73b51f46abd858043859f8cf96b4f1c8, type: 3}
       propertyPath: m_SortingOrder
-      value: -24
+      value: -29
       objectReference: {fileID: 0}
     - target: {fileID: 9012895116627429373, guid: 73b51f46abd858043859f8cf96b4f1c8, type: 3}
       propertyPath: m_LocalPosition.x
@@ -10613,7 +10735,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8864626957719916122, guid: 7238ae4d1cf60f74c9f48cf24f1a4c73, type: 3}
       propertyPath: m_SortingOrder
-      value: -1
+      value: -6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -10631,6 +10753,10 @@ PrefabInstance:
     - target: {fileID: 3990787673925169472, guid: 6e2db568cc9458f49b159d92101ca1a7, type: 3}
       propertyPath: m_Name
       value: AutumnFern
+      objectReference: {fileID: 0}
+    - target: {fileID: 4311706585229078336, guid: 6e2db568cc9458f49b159d92101ca1a7, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
       objectReference: {fileID: 0}
     - target: {fileID: 7421373207138263559, guid: 6e2db568cc9458f49b159d92101ca1a7, type: 3}
       propertyPath: m_LocalPosition.x
@@ -10685,6 +10811,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 450081143997568670, guid: e4e201bca457a1c4cb59c06354562b72, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 7694014635021729559, guid: e4e201bca457a1c4cb59c06354562b72, type: 3}
       propertyPath: m_LocalPosition.x
       value: 71.42569
@@ -10845,7 +10975,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8177554971090385248, guid: c39b6f6fc42ed044ea16e136d8b0ec18, type: 3}
       propertyPath: m_SortingOrder
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -11039,6 +11169,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1983324296265992982, guid: 5548ab35b0418e54b80e1f4ebc94d119, type: 3}
+      propertyPath: m_SortingOrder
+      value: -5
+      objectReference: {fileID: 0}
     - target: {fileID: 5260065505633801362, guid: 5548ab35b0418e54b80e1f4ebc94d119, type: 3}
       propertyPath: m_Name
       value: Pine forest sheet_6 (5)
@@ -11056,6 +11190,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3662134355427312622, guid: cb5f72801194b5a488a9a4f4ba25a6c5, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 8066710006176188216, guid: cb5f72801194b5a488a9a4f4ba25a6c5, type: 3}
       propertyPath: m_Name
       value: AutumnLeafPileBig
@@ -11214,6 +11352,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8989674119675049564, guid: 2da5b5141ad9d9f4db803d8bb204ce14, type: 3}
+      propertyPath: m_SortingOrder
+      value: -7
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -11284,7 +11426,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -5
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 5c518bebed7ff66459979c488fbe223a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -11433,6 +11575,10 @@ PrefabInstance:
     - target: {fileID: 3145511355123550529, guid: ea79b84df952015418a6f45fc3e3187b, type: 3}
       propertyPath: m_Name
       value: herb in pot 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3505990647487939199, guid: ea79b84df952015418a6f45fc3e3187b, type: 3}
+      propertyPath: m_SortingOrder
+      value: -5
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -11631,6 +11777,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3285157380967231375, guid: 2f584ef14a1c7324ca33d4eb9a1c88df, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -11684,6 +11834,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7731500473720945851, guid: 9f9cad6450ef87045a0f5093e9284d8f, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 9084496309802061160, guid: 9f9cad6450ef87045a0f5093e9284d8f, type: 3}
       propertyPath: m_Name
       value: PumpkinFaceSmall (4)
@@ -11707,7 +11861,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1564554601450630617, guid: 0797991bc97321c48a340b6aa3c678e1, type: 3}
       propertyPath: m_SortingOrder
-      value: 2
+      value: -3
       objectReference: {fileID: 0}
     - target: {fileID: 2363124525937509114, guid: 0797991bc97321c48a340b6aa3c678e1, type: 3}
       propertyPath: m_LocalPosition.x
@@ -11805,6 +11959,10 @@ PrefabInstance:
     - target: {fileID: 3145511355123550529, guid: ea79b84df952015418a6f45fc3e3187b, type: 3}
       propertyPath: m_Name
       value: herb in pot 1 (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3505990647487939199, guid: ea79b84df952015418a6f45fc3e3187b, type: 3}
+      propertyPath: m_SortingOrder
+      value: -5
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -11974,6 +12132,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AngelStatue (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 7208452271163772286, guid: 33504621364a34d4face50d240563a23, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -12109,7 +12271,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -5
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 159412b48c7fb8f44aad1f9ade263549, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -12277,6 +12439,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4046320306080789507, guid: 6413797e3e2a35b44afef2c920d6ed09, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 6438171459456407694, guid: 6413797e3e2a35b44afef2c920d6ed09, type: 3}
       propertyPath: m_Name
       value: PumpkinFaceBig (2)
@@ -12334,6 +12500,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1983324296265992982, guid: 5548ab35b0418e54b80e1f4ebc94d119, type: 3}
+      propertyPath: m_SortingOrder
+      value: -5
+      objectReference: {fileID: 0}
     - target: {fileID: 5260065505633801362, guid: 5548ab35b0418e54b80e1f4ebc94d119, type: 3}
       propertyPath: m_Name
       value: Pine forest sheet_6 (2)
@@ -12351,6 +12521,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 450081143997568670, guid: e4e201bca457a1c4cb59c06354562b72, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 7694014635021729559, guid: e4e201bca457a1c4cb59c06354562b72, type: 3}
       propertyPath: m_LocalPosition.x
       value: 12.6443615
@@ -12410,7 +12584,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 264891105155542805, guid: 7cd678bcab883f048997e8de1cbc5067, type: 3}
       propertyPath: m_SortingOrder
-      value: 3
+      value: -2
       objectReference: {fileID: 0}
     - target: {fileID: 1109301072977609292, guid: 7cd678bcab883f048997e8de1cbc5067, type: 3}
       propertyPath: m_Name
@@ -12513,6 +12687,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Grave3
       objectReference: {fileID: 0}
+    - target: {fileID: 8045104818660184582, guid: 60e4f75d0773fd44c979997e4bf3fa49, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -12565,6 +12743,10 @@ PrefabInstance:
     - target: {fileID: 1939588520641355908, guid: 5548ab35b0418e54b80e1f4ebc94d119, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1983324296265992982, guid: 5548ab35b0418e54b80e1f4ebc94d119, type: 3}
+      propertyPath: m_SortingOrder
+      value: -5
       objectReference: {fileID: 0}
     - target: {fileID: 5260065505633801362, guid: 5548ab35b0418e54b80e1f4ebc94d119, type: 3}
       propertyPath: m_Name
@@ -12625,7 +12807,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4046320306080789507, guid: 6413797e3e2a35b44afef2c920d6ed09, type: 3}
       propertyPath: m_SortingOrder
-      value: -43
+      value: -48
       objectReference: {fileID: 0}
     - target: {fileID: 6438171459456407694, guid: 6413797e3e2a35b44afef2c920d6ed09, type: 3}
       propertyPath: m_Name
@@ -12892,6 +13074,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AutumnRockPileGrass (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 2487963777563209051, guid: 847b926f3f750a74fad2573d49934ca2, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -12905,6 +13091,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 25528999080325015, guid: af283ec704b420c4e9081ec9fe28a00a, type: 3}
+      propertyPath: m_SortingOrder
+      value: -8
+      objectReference: {fileID: 0}
     - target: {fileID: 1798501752018315656, guid: af283ec704b420c4e9081ec9fe28a00a, type: 3}
       propertyPath: m_Name
       value: TallTrunk1
@@ -12962,6 +13152,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2873041342034335191, guid: 76b52d9cc6fb0694eb6fddbd340694c0, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 5504541264158673389, guid: 76b52d9cc6fb0694eb6fddbd340694c0, type: 3}
       propertyPath: m_Name
       value: Grave1
@@ -13063,6 +13257,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7892903595780014448, guid: 5bb946584a884c0478bc2fde8395dacd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -13078,7 +13276,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2970727035600350134, guid: 092fa80dea4807a408607ec9d52da926, type: 3}
       propertyPath: m_SortingOrder
-      value: -8
+      value: -13
       objectReference: {fileID: 0}
     - target: {fileID: 3539539376847727533, guid: 092fa80dea4807a408607ec9d52da926, type: 3}
       propertyPath: m_Name
@@ -13143,7 +13341,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4523289227518332048, guid: 55ba1927476c4fd40aa5376396695402, type: 3}
       propertyPath: m_SortingOrder
-      value: -7
+      value: -12
       objectReference: {fileID: 0}
     - target: {fileID: 5044813120350402859, guid: 55ba1927476c4fd40aa5376396695402, type: 3}
       propertyPath: m_LocalPosition.x
@@ -13263,6 +13461,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: GraveCross
       objectReference: {fileID: 0}
+    - target: {fileID: 1868778051947532885, guid: 42449dbda1ec9074bafe9db26b200ca0, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 2582875870978417326, guid: 42449dbda1ec9074bafe9db26b200ca0, type: 3}
       propertyPath: m_LocalPosition.x
       value: 107.57727
@@ -13354,6 +13556,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 167502097734904762, guid: f2d746e9f4b1d7645b573c95d94249c1, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 821223852664787881, guid: f2d746e9f4b1d7645b573c95d94249c1, type: 3}
+      propertyPath: m_SortingOrder
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2513682741280902159, guid: f2d746e9f4b1d7645b573c95d94249c1, type: 3}
@@ -13538,6 +13744,10 @@ PrefabInstance:
     - target: {fileID: 3954035298764058130, guid: 60e36cc945dd1fa42b147b71530801e1, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6596378150775075667, guid: 60e36cc945dd1fa42b147b71530801e1, type: 3}
+      propertyPath: m_SortingOrder
+      value: -7
       objectReference: {fileID: 0}
     - target: {fileID: 8575165156516287379, guid: 60e36cc945dd1fa42b147b71530801e1, type: 3}
       propertyPath: m_Name
@@ -13735,7 +13945,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6794938951867579416, guid: 7b19540d20c41ae46b675bc224838a04, type: 3}
       propertyPath: m_SortingOrder
-      value: 2
+      value: -3
       objectReference: {fileID: 0}
     - target: {fileID: 7746018413657718077, guid: 7b19540d20c41ae46b675bc224838a04, type: 3}
       propertyPath: m_Name
@@ -13793,6 +14003,10 @@ PrefabInstance:
     - target: {fileID: 351663296875686155, guid: 2fd99aa4f9f02f840a832ab1893cbdc8, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3156561855768217409, guid: 2fd99aa4f9f02f840a832ab1893cbdc8, type: 3}
+      propertyPath: m_SortingOrder
+      value: -5
       objectReference: {fileID: 0}
     - target: {fileID: 3434218751547745035, guid: 2fd99aa4f9f02f840a832ab1893cbdc8, type: 3}
       propertyPath: m_Name
@@ -13854,6 +14068,10 @@ PrefabInstance:
     - target: {fileID: 3975656294503410973, guid: 3b56beebc8bef3d4dbe2061eaf9f16e9, type: 3}
       propertyPath: m_Name
       value: Pine Trees_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7446454691559740900, guid: 3b56beebc8bef3d4dbe2061eaf9f16e9, type: 3}
+      propertyPath: m_SortingOrder
+      value: -5
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -14059,6 +14277,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Stool
       objectReference: {fileID: 0}
+    - target: {fileID: 3242849214848889149, guid: 91973d7459855f54c974dc9c1a1b1f4f, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 3836456338376508971, guid: 91973d7459855f54c974dc9c1a1b1f4f, type: 3}
       propertyPath: m_LocalPosition.x
       value: 10.546718
@@ -14169,7 +14391,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -5
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 159412b48c7fb8f44aad1f9ade263549, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -14218,6 +14440,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 530550340088657276, guid: 94dfb88988772024bb4418f27cc4d3f0, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 3801695113107752122, guid: 94dfb88988772024bb4418f27cc4d3f0, type: 3}
       propertyPath: m_Name
       value: Pumpkin (4)
@@ -14433,6 +14659,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7892903595780014448, guid: 5bb946584a884c0478bc2fde8395dacd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -14532,7 +14762,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -5
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 155247828a506904c8f43b1d3ece89d5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -14552,6 +14782,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3662134355427312622, guid: cb5f72801194b5a488a9a4f4ba25a6c5, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 8066710006176188216, guid: cb5f72801194b5a488a9a4f4ba25a6c5, type: 3}
       propertyPath: m_Name
       value: AutumnLeafPileBig (1)
@@ -14724,6 +14958,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6794938951867579416, guid: 7b19540d20c41ae46b675bc224838a04, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 7746018413657718077, guid: 7b19540d20c41ae46b675bc224838a04, type: 3}
       propertyPath: m_Name
       value: AutumnBushBig (4)
@@ -14892,6 +15130,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AutumnBush (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 4279119734312473391, guid: 4b6019e622143a74e931c6a16c77e213, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 6705079854882403807, guid: 4b6019e622143a74e931c6a16c77e213, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.19079718
@@ -14985,6 +15227,10 @@ PrefabInstance:
     - target: {fileID: 3990787673925169472, guid: 6e2db568cc9458f49b159d92101ca1a7, type: 3}
       propertyPath: m_Name
       value: AutumnFern (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4311706585229078336, guid: 6e2db568cc9458f49b159d92101ca1a7, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
       objectReference: {fileID: 0}
     - target: {fileID: 7421373207138263559, guid: 6e2db568cc9458f49b159d92101ca1a7, type: 3}
       propertyPath: m_LocalPosition.x
@@ -15489,7 +15735,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4311706585229078336, guid: 6e2db568cc9458f49b159d92101ca1a7, type: 3}
       propertyPath: m_SortingOrder
-      value: 3
+      value: -2
       objectReference: {fileID: 0}
     - target: {fileID: 7421373207138263559, guid: 6e2db568cc9458f49b159d92101ca1a7, type: 3}
       propertyPath: m_LocalPosition.x
@@ -15645,6 +15891,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: herb in pot 1 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 3505990647487939199, guid: ea79b84df952015418a6f45fc3e3187b, type: 3}
+      propertyPath: m_SortingOrder
+      value: -5
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -15797,6 +16047,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AutumnFern (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 4311706585229078336, guid: 6e2db568cc9458f49b159d92101ca1a7, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 7421373207138263559, guid: 6e2db568cc9458f49b159d92101ca1a7, type: 3}
       propertyPath: m_LocalPosition.x
       value: 44.925518
@@ -15890,6 +16144,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2121947958114292725, guid: aee0a08da2fdcf64c84febc7cece2167, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 3650199427469737043, guid: aee0a08da2fdcf64c84febc7cece2167, type: 3}
       propertyPath: m_Name
       value: AutumnLeafPile
@@ -15950,6 +16208,10 @@ PrefabInstance:
     - target: {fileID: 2553145491073601578, guid: 007efe71074fec74dbd3d47ab3f0bae9, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4556887450183379830, guid: 007efe71074fec74dbd3d47ab3f0bae9, type: 3}
+      propertyPath: m_SortingOrder
+      value: -5
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -16052,7 +16314,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: -30
+  m_SortingOrder: -35
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 9e64fe803212799479315089318c0376, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -16226,6 +16488,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 450081143997568670, guid: e4e201bca457a1c4cb59c06354562b72, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 7694014635021729559, guid: e4e201bca457a1c4cb59c06354562b72, type: 3}
       propertyPath: m_LocalPosition.x
       value: -3.680934
@@ -16322,6 +16588,10 @@ PrefabInstance:
     - target: {fileID: 4560435777556037612, guid: a1ba65066f889134cb45d933eeed721c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7535020658913683471, guid: a1ba65066f889134cb45d933eeed721c, type: 3}
+      propertyPath: m_SortingOrder
+      value: -7
       objectReference: {fileID: 0}
     - target: {fileID: 8687379506774995947, guid: a1ba65066f889134cb45d933eeed721c, type: 3}
       propertyPath: m_Name
@@ -16498,6 +16768,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AutumnFern (6)
       objectReference: {fileID: 0}
+    - target: {fileID: 4311706585229078336, guid: 6e2db568cc9458f49b159d92101ca1a7, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 7421373207138263559, guid: 6e2db568cc9458f49b159d92101ca1a7, type: 3}
       propertyPath: m_LocalPosition.x
       value: 107.638985
@@ -16551,6 +16825,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2970727035600350134, guid: 092fa80dea4807a408607ec9d52da926, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 3539539376847727533, guid: 092fa80dea4807a408607ec9d52da926, type: 3}
       propertyPath: m_Name
       value: CratesStacked
@@ -16725,6 +17003,10 @@ PrefabInstance:
     - target: {fileID: 1090903444684124343, guid: 73b51f46abd858043859f8cf96b4f1c8, type: 3}
       propertyPath: m_Name
       value: ClothesLine
+      objectReference: {fileID: 0}
+    - target: {fileID: 2452394187836197755, guid: 73b51f46abd858043859f8cf96b4f1c8, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
       objectReference: {fileID: 0}
     - target: {fileID: 9012895116627429373, guid: 73b51f46abd858043859f8cf96b4f1c8, type: 3}
       propertyPath: m_LocalPosition.x
@@ -17014,6 +17296,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7731500473720945851, guid: 9f9cad6450ef87045a0f5093e9284d8f, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 9084496309802061160, guid: 9f9cad6450ef87045a0f5093e9284d8f, type: 3}
       propertyPath: m_Name
       value: PumpkinFaceSmall (5)
@@ -17202,7 +17488,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -5
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 5c518bebed7ff66459979c488fbe223a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -17224,7 +17510,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 530550340088657276, guid: 94dfb88988772024bb4418f27cc4d3f0, type: 3}
       propertyPath: m_SortingOrder
-      value: -43
+      value: -48
       objectReference: {fileID: 0}
     - target: {fileID: 3801695113107752122, guid: 94dfb88988772024bb4418f27cc4d3f0, type: 3}
       propertyPath: m_Name
@@ -17283,6 +17569,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 4876621079092884214, guid: eaaf20af0fcc8d940bfb791475a7fcec, type: 3}
+      propertyPath: m_SortingOrder
+      value: -5
+      objectReference: {fileID: 0}
     - target: {fileID: 6143455661290297730, guid: eaaf20af0fcc8d940bfb791475a7fcec, type: 3}
       propertyPath: m_Name
       value: Portal
@@ -17384,6 +17674,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6434538238465010983, guid: 3f6bd982748f9164f823a605f98773ed, type: 3}
+      propertyPath: m_SortingOrder
+      value: -7
+      objectReference: {fileID: 0}
     - target: {fileID: 7745276435228038114, guid: 3f6bd982748f9164f823a605f98773ed, type: 3}
       propertyPath: m_Name
       value: AutumnRoundTree (1)
@@ -17444,6 +17738,10 @@ PrefabInstance:
     - target: {fileID: 7958927360687856884, guid: d65dd7bb7c424f84abe61afc503ecabc, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8421930057533008233, guid: d65dd7bb7c424f84abe61afc503ecabc, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -17554,6 +17852,10 @@ PrefabInstance:
     - target: {fileID: 1939588520641355908, guid: 5548ab35b0418e54b80e1f4ebc94d119, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1983324296265992982, guid: 5548ab35b0418e54b80e1f4ebc94d119, type: 3}
+      propertyPath: m_SortingOrder
+      value: -5
       objectReference: {fileID: 0}
     - target: {fileID: 5260065505633801362, guid: 5548ab35b0418e54b80e1f4ebc94d119, type: 3}
       propertyPath: m_Name
@@ -17780,6 +18082,10 @@ PrefabInstance:
     - target: {fileID: 3990787673925169472, guid: 6e2db568cc9458f49b159d92101ca1a7, type: 3}
       propertyPath: m_Name
       value: AutumnFern (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4311706585229078336, guid: 6e2db568cc9458f49b159d92101ca1a7, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
       objectReference: {fileID: 0}
     - target: {fileID: 7421373207138263559, guid: 6e2db568cc9458f49b159d92101ca1a7, type: 3}
       propertyPath: m_LocalPosition.x
@@ -18132,6 +18438,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 450081143997568670, guid: e4e201bca457a1c4cb59c06354562b72, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 7694014635021729559, guid: e4e201bca457a1c4cb59c06354562b72, type: 3}
       propertyPath: m_LocalPosition.x
       value: 29.081812
@@ -18487,7 +18797,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -5
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 4bd85ff5d9bd58b4d8922861124563e3, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -18512,6 +18822,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 450081143997568670, guid: e4e201bca457a1c4cb59c06354562b72, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 7694014635021729559, guid: e4e201bca457a1c4cb59c06354562b72, type: 3}
       propertyPath: m_LocalPosition.x
       value: 115.97051
@@ -18613,6 +18927,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7357862047484735825, guid: 687e8983aa082a44c9bfa4b160644382, type: 3}
+      propertyPath: m_SortingOrder
+      value: -7
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -18665,6 +18983,10 @@ PrefabInstance:
     - target: {fileID: 1219543406408424588, guid: aab3e1c461900654fb34430b56e8e453, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2869234409031814867, guid: aab3e1c461900654fb34430b56e8e453, type: 3}
+      propertyPath: m_SortingOrder
+      value: -7
       objectReference: {fileID: 0}
     - target: {fileID: 6563820839272831358, guid: aab3e1c461900654fb34430b56e8e453, type: 3}
       propertyPath: m_Name
@@ -18861,6 +19183,7 @@ MonoBehaviour:
   winHerbsText: {fileID: 872085121}
   nextLevelButton: {fileID: 949476148}
   mainMenuScene: MainMenu
+  endingScene: Ending
 --- !u!1001 &1977138650
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -18908,6 +19231,10 @@ PrefabInstance:
     - target: {fileID: 4346893721319363194, guid: 0c27a4792174a514d8a709fdacfb549f, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6418818934113306080, guid: 0c27a4792174a514d8a709fdacfb549f, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
       objectReference: {fileID: 0}
     - target: {fileID: 6714986869399697258, guid: 0c27a4792174a514d8a709fdacfb549f, type: 3}
       propertyPath: m_Name
@@ -18969,6 +19296,10 @@ PrefabInstance:
     - target: {fileID: 2106855566793015403, guid: 9d747d9ff7dcfd247b898bd75ff3437e, type: 3}
       propertyPath: m_Name
       value: CampfireWithPot
+      objectReference: {fileID: 0}
+    - target: {fileID: 2855041517019146850, guid: 9d747d9ff7dcfd247b898bd75ff3437e, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -19227,6 +19558,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4046320306080789507, guid: 6413797e3e2a35b44afef2c920d6ed09, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 6438171459456407694, guid: 6413797e3e2a35b44afef2c920d6ed09, type: 3}
       propertyPath: m_Name
       value: PumpkinFaceBig (4)
@@ -19393,6 +19728,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 167502097734904762, guid: f2d746e9f4b1d7645b573c95d94249c1, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 821223852664787881, guid: f2d746e9f4b1d7645b573c95d94249c1, type: 3}
+      propertyPath: m_SortingOrder
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2513682741280902159, guid: f2d746e9f4b1d7645b573c95d94249c1, type: 3}
@@ -19622,6 +19961,10 @@ PrefabInstance:
     - target: {fileID: 2337739494292699833, guid: 6413797e3e2a35b44afef2c920d6ed09, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4046320306080789507, guid: 6413797e3e2a35b44afef2c920d6ed09, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
       objectReference: {fileID: 0}
     - target: {fileID: 6438171459456407694, guid: 6413797e3e2a35b44afef2c920d6ed09, type: 3}
       propertyPath: m_Name
@@ -19918,6 +20261,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: PumpkinPile (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 2129110979963440978, guid: 4498dd84b4b391b47ad0033123f8923f, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 7507575911085704339, guid: 4498dd84b4b391b47ad0033123f8923f, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.554868
@@ -20013,7 +20360,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6794938951867579416, guid: 7b19540d20c41ae46b675bc224838a04, type: 3}
       propertyPath: m_SortingOrder
-      value: 1
+      value: -4
       objectReference: {fileID: 0}
     - target: {fileID: 7746018413657718077, guid: 7b19540d20c41ae46b675bc224838a04, type: 3}
       propertyPath: m_Name
@@ -20092,6 +20439,10 @@ PrefabInstance:
     - target: {fileID: 405071208822218654, guid: 0797991bc97321c48a340b6aa3c678e1, type: 3}
       propertyPath: m_Name
       value: AutumnWillow
+      objectReference: {fileID: 0}
+    - target: {fileID: 1564554601450630617, guid: 0797991bc97321c48a340b6aa3c678e1, type: 3}
+      propertyPath: m_SortingOrder
+      value: -7
       objectReference: {fileID: 0}
     - target: {fileID: 2363124525937509114, guid: 0797991bc97321c48a340b6aa3c678e1, type: 3}
       propertyPath: m_LocalPosition.x
@@ -20185,6 +20536,10 @@ PrefabInstance:
     - target: {fileID: 1939588520641355908, guid: 5548ab35b0418e54b80e1f4ebc94d119, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1983324296265992982, guid: 5548ab35b0418e54b80e1f4ebc94d119, type: 3}
+      propertyPath: m_SortingOrder
+      value: -5
       objectReference: {fileID: 0}
     - target: {fileID: 5260065505633801362, guid: 5548ab35b0418e54b80e1f4ebc94d119, type: 3}
       propertyPath: m_Name
@@ -20390,6 +20745,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: PumpkinPile
       objectReference: {fileID: 0}
+    - target: {fileID: 2129110979963440978, guid: 4498dd84b4b391b47ad0033123f8923f, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 7507575911085704339, guid: 4498dd84b4b391b47ad0033123f8923f, type: 3}
       propertyPath: m_LocalPosition.x
       value: 27.03
@@ -20443,6 +20802,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 530550340088657276, guid: 94dfb88988772024bb4418f27cc4d3f0, type: 3}
+      propertyPath: m_SortingOrder
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 3801695113107752122, guid: 94dfb88988772024bb4418f27cc4d3f0, type: 3}
       propertyPath: m_Name
       value: Pumpkin
@@ -20728,6 +21091,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4689110923174731202, guid: bda1dbfb6e4eea84caa4877a9e6395a1, type: 3}
+      propertyPath: m_SortingOrder
+      value: -10
+      objectReference: {fileID: 0}
     - target: {fileID: 8388624973390458175, guid: bda1dbfb6e4eea84caa4877a9e6395a1, type: 3}
       propertyPath: m_Name
       value: floor
@@ -20945,7 +21312,6 @@ SceneRoots:
   - {fileID: 1404004981}
   - {fileID: 346664488}
   - {fileID: 133112249}
-  - {fileID: 728149642}
   - {fileID: 620655558}
   - {fileID: 286588045}
   - {fileID: 926933462}

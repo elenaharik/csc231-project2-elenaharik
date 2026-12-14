@@ -27,7 +27,7 @@ public class IceWall : MonoBehaviour
     public void Hit(bool withFire, Vector2 point)
     {
         shakeTimer = 0.2f;
-        AudioManager.Play(Sound.EnemyHit);
+        AudioManager.Play(Sound.IceBreak);
         Effects.IceSplash(point, 10);
 
         if (!withFire)
