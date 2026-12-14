@@ -2,13 +2,14 @@ using UnityEngine;
 
 // Put this on any projectile (spore, bomb...) so she can parry it:
 // swinging the sword when it is close sends it back to the enemy that threw it.
+// Ice is special: without a burning sword it only breaks in the air and hurts nobody.
 // The projectile needs a Rigidbody2D, a collider with "Is Trigger" ticked, and the Enemy layer.
 public class Parry : MonoBehaviour
 {
     public int damage = 1;              // damage to the enemy when it is sent back
     public float returnSpeed = 12f;
     public int fireDamage = 2;          // damage when she parries it with a burning sword
-    public bool isIce;                  // ticked = ice splash, unticked = poison splash
+    public bool isIce;                  // ticked = it needs a burning sword to send it back
 
     private EnemyHealth thrower;        // the enemy that threw it
     private bool wasParried;
@@ -55,8 +56,17 @@ public class Parry : MonoBehaviour
     {
         wasParried = true;
 
+        // ice without fire: it just breaks
+        if (isIce && !onFire)
+        {
+            Effects.IceSplash(transform.position, 16);
+            AudioManager.Play(Sound.Land);
+            Destroy(gameObject);
+            return;
+        }
+
         // a burning sword turns an ice bomb into a fireball
-        if (onFire && isIce)
+        if (isIce)
         {
             isFireball = true;
             damage = fireDamage;
@@ -97,10 +107,6 @@ public class Parry : MonoBehaviour
             if (isFireball)
             {
                 Effects.Flames(transform.position, 16);
-            }
-            else if (isIce)
-            {
-                Effects.IceSplash(transform.position, 10);
             }
             else
             {

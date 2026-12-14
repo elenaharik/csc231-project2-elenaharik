@@ -12,6 +12,15 @@ public class HUD : MonoBehaviour
     public TMP_Text livesText;  // next to her face, e.g. "x 3"
     public float popSize = 1.2f; // the number jumps to this size when it changes
 
+    void Start()
+    {
+        // the UI prefab doesn't know the player, so it looks for her
+        if (player == null)
+        {
+            player = GameObject.FindGameObjectWithTag("Player").GetComponent<PlayerHealth>();
+        }
+    }
+
     void Update()
     {
         if (player != null && healthFill != null)

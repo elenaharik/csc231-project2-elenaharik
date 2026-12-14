@@ -1,7 +1,7 @@
 using UnityEngine;
 
 // The bomb that the ice flyer throws. It bursts into a cold cloud (see ColdCloud).
-// She can parry it with her sword (see Parry). With a burning sword it becomes a fireball.
+// Parry (see Parry): a normal sword breaks it in the air, a burning sword sends it back as a fireball.
 // The collider on this object must have "Is Trigger" ticked.
 public class IceBomb : MonoBehaviour
 {

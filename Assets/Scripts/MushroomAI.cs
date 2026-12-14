@@ -7,7 +7,8 @@ using UnityEngine;
 // The autumn mushroom uses this script too, with "Poisonous" ticked:
 // - its hits also poison her
 // - from far away it throws poison spores (she can parry them, see Parry)
-// The ice mushroom has an "Ice Spikes Prefab": from far away it makes ice spikes under her (see IceSpikes)
+// The ice mushroom has an "Ice Spikes Prefab": it hits the ground with its head,
+// and a line of ice spikes runs to her (see IceSpikes)
 // Needs: Rigidbody2D, Animator (Idle, Run, Attack, Hit, Die), EnemyHealth
 public class MushroomAI : MonoBehaviour
 {
@@ -225,6 +226,11 @@ public class MushroomAI : MonoBehaviour
         {
             return false;
         }
+        // the ice spikes run on the floor, so she must be at about the same height
+        if (iceSpikesPrefab != null && Mathf.Abs(player.position.y - transform.position.y) > 2f)
+        {
+            return false;
+        }
         float distance = Vector2.Distance(player.position, transform.position);
         return distance < throwRange && distance > throwMinDistance;
     }
@@ -233,7 +239,12 @@ public class MushroomAI : MonoBehaviour
     {
         if (iceSpikesPrefab != null)
         {
-            IceSpikes.Create(iceSpikesPrefab, player.position, groundLayer);
+            // the line starts at its head and goes a little further than where she stands
+            Vector2 head = new Vector2(transform.position.x + direction * 0.9f, body.bounds.min.y);
+            float length = Mathf.Abs(player.position.x - head.x) + 1.5f;
+            IceSpikes.CreateLine(iceSpikesPrefab, head, direction, length, groundLayer);
+            Effects.IceSplash(head, 10);
+            AudioManager.Play(Sound.Land);
             return;
         }
 

@@ -26,6 +26,21 @@ public class GameManager : MonoBehaviour
     void Awake()
     {
         instance = this;
+
+        // no UI in this scene? Then make it from the prefab
+        if (winScreen == null)
+        {
+            MakeUI();
+        }
+    }
+
+    void MakeUI()
+    {
+        GameUI ui = Instantiate(Resources.Load<GameUI>("GameUI"));
+        winScreen = ui.winScreen;
+        gameOverScreen = ui.gameOverScreen;
+        winHerbsText = ui.winHerbsText;
+        nextLevelButton = ui.nextLevelButton;
     }
 
     void Start()
